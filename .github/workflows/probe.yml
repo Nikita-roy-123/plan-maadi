@@ -1,13 +1,20 @@
-name: Probe listing sites
+name: Try the collector
 on:
   push:
     branches: [updater-test]
+    paths: ["updater/collect.py"]
 permissions:
-  contents: read
+  contents: write
 jobs:
-  probe:
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
-      - run: python3 probe/probe.py
+      - uses: actions/checkout@v5
+      - run: python3 updater/collect.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add updater/cache
+          git diff --cached --quiet || git commit -m "Collected listings (test)"
+          git push
