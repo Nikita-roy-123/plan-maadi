@@ -16,7 +16,7 @@ Every morning at about 4 am, GitHub Actions runs [`update-events.yml`](.github/w
 2. `updater/build.py` labels each listing (kind, who it suits, time of day, area) and writes `events.json`. It drops dates that have passed, trips out of the city, online classes and repeats.
 3. The result is saved to the repository and the site is republished.
 
-If a source can't be read, its last good copy stays in use and GitHub emails the repository's owner. If the listings suddenly shrink or look broken, nothing is published.
+If HighApe can't be read, its last good copy stays in use and the run shows as failed on the Actions tab (GitHub usually emails about that too). If the listings suddenly shrink or look broken, nothing is published.
 
 **To run it now:** Actions tab → "Update the listings" → Run workflow. **To pause it:** the same page → ⋯ → Disable workflow.
 
