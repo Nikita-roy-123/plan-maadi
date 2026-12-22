@@ -1,20 +1,14 @@
-name: Try the collector
+name: Look at sources (temporary)
 on:
   push:
     branches: [updater-test]
-    paths: ["updater/collect.py"]
+    paths: ["probe/**"]
 permissions:
-  contents: write
+  contents: read
 jobs:
-  collect:
+  look:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
-      - run: python3 updater/collect.py
-      - run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add updater/cache
-          git diff --cached --quiet || git commit -m "Collected listings (test)"
-          git push
+      - run: python3 probe/look.py
