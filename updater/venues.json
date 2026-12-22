@@ -1,0 +1,5442 @@
+{
+"1 MG Lido Mall rooftop": {
+"area": "Ulsoor",
+"ll": [
+12.976,
+77.622
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"1 MG-Lido Mall rooftop": {
+"area": "Ulsoor",
+"ll": [
+12.976,
+77.622
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"153 Biere Street": {
+"area": "Whitefield",
+"ll": [
+12.979,
+77.756
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"2gethr @ ORR": {
+"area": "Bellandur",
+"ll": [
+12.93,
+77.68
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"403 Forbidden Bar": {
+"area": "Indiranagar",
+"ll": [
+12.97033,
+77.64072
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "C"
+},
+"ABV – Artisanal Bier Village": {
+"area": "Whitefield",
+"ll": [
+12.9698,
+77.75
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"ActiveGrid": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Algorythm by Forum Shantiniketan": {
+"area": "Whitefield",
+"ll": [
+12.9897,
+77.7281
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Alliance Française de Bangalore": {
+"area": "Vasanth Nagar",
+"ll": [
+12.9905,
+77.5918
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "n"
+},
+"z": "C"
+},
+"Anantya, Palace Grounds": {
+"area": "Palace Grounds",
+"ll": [
+12.999,
+77.591
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Angala": {
+"area": "Cox Town",
+"ll": [
+12.999,
+77.62
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Arena Brewhouse": {
+"area": "Indiranagar",
+"ll": [
+12.9768,
+77.6411
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Artkhoj": {
+"area": "JP Nagar",
+"ll": [
+12.9147,
+77.587
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "S"
+},
+"Atal Bihari Vajpayee Stadium": {
+"area": "HSR Layout",
+"ll": [
+12.911,
+77.6447
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Atlantis": {
+"area": "HSR Layout",
+"ll": [
+12.9116,
+77.6474
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Atta Galatta": {
+"area": "Indiranagar",
+"ll": [
+12.98011,
+77.63935
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "y"
+},
+"z": "E"
+},
+"BLR Brewing Co.": {
+"area": "HSR Layout",
+"ll": [
+12.9122,
+77.6416
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "y",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"BLURRED": {
+"area": "Koramangala",
+"ll": [
+12.93412,
+77.61579
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Babylonia – Global Food and Cocktails": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Badmaash Koramangala": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Badmaash Lounge": {
+"area": "Koramangala",
+"ll": [
+12.93479,
+77.61393
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Badmaash Sarjapur": {
+"area": "Sarjapur Road",
+"ll": [
+12.9094,
+77.6873
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Bangalore International Centre": {
+"area": "Domlur",
+"ll": [
+12.9603,
+77.6416
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "E"
+},
+"Basava Samithi": {
+"area": "Basaveshwara Circle",
+"ll": [
+12.9921,
+77.5853
+],
+"x": {
+"ki": "p",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Bastian Garden City": {
+"area": "Ashok Nagar",
+"ll": [
+12.96968,
+77.60024
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "C"
+},
+"Bellandur SOCIAL": {
+"area": "Bellandur",
+"ll": [
+12.93679,
+77.69334
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Bengaluru Umbaa 2.0 Pub & Kitchen": {
+"area": "Kadugodi",
+"ll": [
+12.9834,
+77.75289
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Bhagavathi Temple, Hulimavu": {
+"area": "Bannerghatta Road",
+"ll": [
+12.8808,
+77.603
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"Bhartiya Mall of Bengaluru": {
+"area": "Thanisandra",
+"ll": [
+13.0596,
+77.637
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "n"
+},
+"z": "N"
+},
+"Biere Kraft": {
+"area": "Whitefield",
+"ll": [
+12.9698,
+77.75
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Big Bean Cafe": {
+"area": "HSR Layout",
+"ll": [
+12.91814,
+77.64505
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Big Pitcher": {
+"area": "Old Airport Road",
+"ll": [
+12.96,
+77.648
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Big Pitcher Indiranagar": {
+"area": "Old Airport Road",
+"ll": [
+12.96,
+77.648
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Big Pitcher, Sarjapur Road": {
+"area": "Sarjapur Road",
+"ll": [
+12.9098,
+77.6885
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Bits Club, Doddagubbi": {
+"area": "Hennur",
+"ll": [
+13.075,
+77.68
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "N"
+},
+"Blah Bla": {
+"area": "Koramangala",
+"ll": [
+12.9331,
+77.6139
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Blah Bla X, Phoenix Mall of Asia": {
+"area": "Hebbal",
+"ll": [
+13.061,
+77.599
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "N"
+},
+"Bloom Creative Zone": {
+"area": "HSR Layout",
+"ll": [
+12.9116,
+77.6474
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Bloom Creative Zone – Indiranagar": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "p",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Bloom Creative Zone – Whitefield": {
+"area": "Whitefield",
+"ll": [
+12.9687,
+77.746
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Bloom Creative Zone, Sarjapura": {
+"area": "Sarjapur Road",
+"ll": [
+12.9028,
+77.709
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Boche & Shakesbierre Brewpub": {
+"area": "Ashok Nagar",
+"ll": [
+12.9709,
+77.6073
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "C"
+},
+"Bohemians": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Bramble Kitchen & Bar": {
+"area": "Jayanagar",
+"ll": [
+12.917,
+77.5793
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "y",
+"wc": "u"
+},
+"z": "S"
+},
+"Brick & Brew": {
+"area": "Kalyan Nagar",
+"ll": [
+13.026,
+77.642
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "N"
+},
+"Brik Oven": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "n",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"BudBee 104 Resto Bar": {
+"area": "Koramangala",
+"ll": [
+12.936,
+77.612
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"BudBee Restobar 104": {
+"area": "Koramangala",
+"ll": [
+12.936,
+77.612
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Buddiezz Cafe": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Butterfly Talent Academy": {
+"area": "Banaswadi",
+"ll": [
+13.014,
+77.651
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "N"
+},
+"Byg Brewski Brewing Co.": {
+"area": "Sarjapur Road",
+"ll": [
+12.91,
+77.685
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Byg Brewski Brewing Co., Hennur": {
+"area": "Hennur",
+"ll": [
+13.07094,
+77.65183
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "N"
+},
+"CBD – Central Bar District": {
+"area": "MG Road",
+"ll": [
+12.975,
+77.607
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "n",
+"pk": "n",
+"sm": "y",
+"wc": "u"
+},
+"z": "C"
+},
+"Cafe De Verde": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "y",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Cafe Reset": {
+"area": "Bengaluru",
+"ll": [
+12.939,
+77.623
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "X"
+},
+"Cave Temple / Sri Ramalingeshwara Temple": {
+"area": "Hulimavu",
+"ll": [
+12.8771,
+77.5996
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"Chai Theatre": {
+"area": "Koramangala",
+"ll": [
+12.93923,
+77.62579
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Chairman's Jade Garden Resort": {
+"area": "Sadahalli (Airport Road)",
+"ll": [
+13.168,
+77.648
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "N"
+},
+"Chamara Vajra": {
+"area": "Jayamahal",
+"ll": [
+13.00072,
+77.59355
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "y"
+},
+"z": "C"
+},
+"Chandrodaya Convention Centre": {
+"area": "Dairy Circle",
+"ll": [
+12.93124,
+77.60157
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Chelvies Coffee Roastery": {
+"area": "Jeevan Bima Nagar",
+"ll": [
+12.9678,
+77.6528
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "n",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Chianti": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Chin Lung Brewery": {
+"area": "Marathahalli",
+"ll": [
+12.93985,
+77.69582
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Chowdiah Memorial Hall": {
+"area": "Malleshwaram",
+"ll": [
+13.0005,
+77.5713
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "N"
+},
+"Citrus, The Leela Palace": {
+"area": "Old Airport Road",
+"ll": [
+12.9602,
+77.6485
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Classic Indian Cricket Academy": {
+"area": "KR Puram",
+"ll": [
+13.01475,
+77.72312
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Colive Jasper": {
+"area": "Kadubeesanahalli",
+"ll": [
+12.9417,
+77.6985
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Comedy Square": {
+"area": "HSR Layout",
+"ll": [
+12.9116,
+77.6474
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Cortis Medtech Pvt Ltd": {
+"area": "Sahakar Nagar",
+"ll": [
+13.05871,
+77.59232
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Costa Coffee": {
+"area": "AECS Layout",
+"ll": [
+12.963,
+77.715
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Costa Coffee, Jayanagar 4th Block": {
+"area": "Jayanagar",
+"ll": [
+12.9259,
+77.5838
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"Cubbon Park": {
+"area": "Cubbon Park",
+"ll": [
+12.9763,
+77.5929
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "C"
+},
+"DND – The Venue": {
+"area": "Bellandur",
+"ll": [
+12.923,
+77.67
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"DROMI": {
+"area": "CV Raman Nagar",
+"ll": [
+12.98366,
+77.6628
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"DSSS pandal, Doddabanahalli": {
+"area": "Whitefield",
+"ll": [
+13.03,
+77.765
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Decathlon Sports – Indiranagar": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Depot18 – Sports": {
+"area": "Jayamahal",
+"ll": [
+12.997,
+77.5957
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Dhaatu Puppet Museum": {
+"area": "Banashankari",
+"ll": [
+12.9255,
+77.5468
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"Dhurii Academy of Arts": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"District Arena @ Terraform": {
+"area": "Yelahanka",
+"ll": [
+13.1748,
+77.5989
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "y",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "N"
+},
+"Drava": {
+"area": "Koramangala",
+"ll": [
+12.93462,
+77.61575
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"EBCA Durga Puja pandal": {
+"area": "Whitefield",
+"ll": [
+12.97,
+77.75
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Essensai067": {
+"area": "Kannamangala",
+"ll": [
+13.02544,
+77.76162
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"EuroSchool Gunjur": {
+"area": "Gunjur (Varthur)",
+"ll": [
+12.934,
+77.739
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"FLO Church Street": {
+"area": "Church Street",
+"ll": [
+12.9753,
+77.6045
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "C"
+},
+"Fabrizo – Creative Art Craft & Bake Lounge": {
+"area": "BTM Layout",
+"ll": [
+12.9112,
+77.60656
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "S"
+},
+"Fan Park, Phoenix Mall of Asia": {
+"area": "Hebbal",
+"ll": [
+13.061,
+77.599
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "N"
+},
+"Flux": {
+"area": "Indiranagar",
+"ll": [
+12.97045,
+77.64475
+],
+"x": {
+"ki": "p",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Forum South Bengaluru": {
+"area": "Kanakapura Road",
+"ll": [
+12.882,
+77.557
+],
+"x": {
+"ki": "u",
+"lo": "u",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "S"
+},
+"Founder Startup House": {
+"area": "Koramangala",
+"ll": [
+12.93546,
+77.61339
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"FoxFire Dance Studio": {
+"area": "Brookefield",
+"ll": [
+12.95591,
+77.71656
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Freedom International School grounds": {
+"area": "HSR Layout",
+"ll": [
+12.906,
+77.646
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"GToxe": {
+"area": "Koramangala",
+"ll": [
+12.93326,
+77.61379
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"GULP Pub": {
+"area": "Banashankari",
+"ll": [
+12.9255,
+77.5468
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "S"
+},
+"Gandhi Krishi Vignana Kendra (GKVK)": {
+"area": "GKVK, Hebbal",
+"ll": [
+13.077,
+77.577
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "N"
+},
+"Gatsby Cocktails & Cuisines": {
+"area": "Arekere",
+"ll": [
+12.8858,
+77.5966
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "S"
+},
+"Ginza": {
+"area": "Koramangala",
+"ll": [
+12.93306,
+77.61385
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Glens BakeHouse": {
+"area": "Kalyan Nagar",
+"ll": [
+13.026,
+77.642
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "n",
+"sm": "n",
+"wc": "u"
+},
+"z": "N"
+},
+"Global Malls (Sattva Divinity Mall)": {
+"area": "Mysore Road",
+"ll": [
+12.946,
+77.523
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "W"
+},
+"Glorify Pub & Kitchen": {
+"area": "Koramangala",
+"ll": [
+12.9345,
+77.618
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Gold Coins Club Restaurant, Gold Coins Resort": {
+"area": "Electronic City",
+"ll": [
+12.8285,
+77.7024
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "p",
+"wc": "y"
+},
+"z": "SE"
+},
+"Good Shepherd Hall": {
+"area": "Convent Road",
+"ll": [
+12.969,
+77.599
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "C"
+},
+"Gsuper Club & GToxe": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Gypsy Tower": {
+"area": "Koramangala",
+"ll": [
+12.93409,
+77.61571
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "X"
+},
+"HOD – House of Dopamine": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "y",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"HSR Layout": {
+"area": "HSR Layout",
+"ll": [
+12.9116,
+77.6474
+],
+"x": {
+"ki": "u",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"HYP3 Nightclub": {
+"area": "HSR Layout",
+"ll": [
+12.912,
+77.639
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Halasuru": {
+"area": "Ulsoor",
+"ll": [
+12.9817,
+77.6286
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Hamilton Cocktail Bar": {
+"area": "Hoodi, Whitefield",
+"ll": [
+12.992,
+77.714
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Happy Brew – Bar & Kitchen": {
+"area": "Koramangala",
+"ll": [
+12.9345,
+77.618
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Hard Rock Cafe, St Marks Road": {
+"area": "St Marks Road",
+"ll": [
+12.9738,
+77.6013
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "C"
+},
+"Hard Rock Cafe, Whitefield": {
+"area": "Whitefield",
+"ll": [
+12.9855,
+77.733
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Hashtag 88 Taproom": {
+"area": "Marathahalli",
+"ll": [
+12.9482,
+77.6987
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Helen & Lorena's Place": {
+"area": "Sarjapur Road",
+"ll": [
+12.8977,
+77.7166
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Helen's Place": {
+"area": "Marathahalli",
+"ll": [
+12.9509,
+77.6999
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Hidden Bunker Pub": {
+"area": "Marathahalli",
+"ll": [
+12.942,
+77.6971
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Highgarten Pub": {
+"area": "Ashok Nagar",
+"ll": [
+12.97,
+77.61
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "n",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Hobby Ghar": {
+"area": "Seshadripuram",
+"ll": [
+13.0095,
+77.551
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "W"
+},
+"Hoola Health Akshayanagar": {
+"area": "Hulimavu",
+"ll": [
+12.877,
+77.603
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"Hotel Royal Orchid": {
+"area": "Domlur",
+"ll": [
+12.959,
+77.646
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "p",
+"wc": "p"
+},
+"z": "E"
+},
+"Hub@Bengaluru, 27th Main": {
+"area": "HSR Layout",
+"ll": [
+12.912,
+77.645
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Hungry Hippie": {
+"area": "Koramangala",
+"ll": [
+12.93459,
+77.61611
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Hyatt Centric MG Road": {
+"area": "MG Road",
+"ll": [
+12.974,
+77.617
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "p",
+"wc": "y"
+},
+"z": "C"
+},
+"Hydra Club & Kitchen": {
+"area": "Koramangala",
+"ll": [
+12.93468,
+77.61458
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"ICB Indian Craft Brewery": {
+"area": "Nagawara",
+"ll": [
+13.045,
+77.622
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "N"
+},
+"ICB Indian Craft Brewery, Manyata Tech Park": {
+"area": "Nagawara",
+"ll": [
+13.048,
+77.62
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "N"
+},
+"IISc Dept of Design & Manufacturing": {
+"area": "IISc / Malleshwaram",
+"ll": [
+13.01509,
+77.5681
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "N"
+},
+"IKOI Tokyo": {
+"area": "JP Nagar",
+"ll": [
+12.9063,
+77.5857
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "S"
+},
+"ITPB": {
+"area": "Whitefield",
+"ll": [
+12.9856,
+77.7359
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Indian School of Sports": {
+"area": "Bellandur",
+"ll": [
+12.926,
+77.6762
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Indiranagar SOCIAL": {
+"area": "Indiranagar",
+"ll": [
+12.9708,
+77.6475
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"International Tech Park Bangalore (ITPB)": {
+"area": "Whitefield",
+"ll": [
+12.98612,
+77.73551
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Ironhill Bengaluru": {
+"area": "Marathahalli",
+"ll": [
+12.9507,
+77.6993
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"JB Arena (Just BLR)": {
+"area": "Ashok Nagar",
+"ll": [
+12.97326,
+77.60738
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "y",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "C"
+},
+"JGI – Jain Center for Management Studies": {
+"area": "Lalbagh Road",
+"ll": [
+12.956,
+77.588
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "C"
+},
+"JNCASR Auditorium": {
+"area": "Jakkur",
+"ll": [
+13.073,
+77.605
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "N"
+},
+"JNR Convention Hall": {
+"area": "Dommasandra (Sarjapur)",
+"ll": [
+12.89254,
+77.727
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"JP Nagara Social": {
+"area": "JP Nagar",
+"ll": [
+12.9063,
+77.5857
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "S"
+},
+"JW Marriott Bengaluru": {
+"area": "Vittal Mallya Road",
+"ll": [
+12.9718,
+77.595
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "C"
+},
+"Jagriti Theatre": {
+"area": "Whitefield",
+"ll": [
+12.96,
+77.75
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "E"
+},
+"Jamavar, The Leela Palace": {
+"area": "Old Airport Road",
+"ll": [
+12.96023,
+77.64852
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Jango Cafe & Cocktail": {
+"area": "Sahakar Nagar",
+"ll": [
+13.0633,
+77.5919
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Jayamahal Palace Exhibition Center": {
+"area": "Jayamahal",
+"ll": [
+12.999,
+77.6
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Jeff's": {
+"area": "Domlur",
+"ll": [
+12.9574,
+77.644
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "X"
+},
+"Jetlag Bar and Grill": {
+"area": "Rajajinagar",
+"ll": [
+13.01229,
+77.5541
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "W"
+},
+"Jolly Johnny's Bar": {
+"area": "Whitefield",
+"ll": [
+12.9698,
+77.75
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Jollygunj": {
+"area": "Whitefield",
+"ll": [
+12.9698,
+77.75
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Just BLR (JB Arena)": {
+"area": "Ashok Nagar",
+"ll": [
+12.97346,
+77.60731
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "C"
+},
+"Just BLR Comedy Club": {
+"area": "Ashok Nagar",
+"ll": [
+12.97326,
+77.60738
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "y",
+"pk": "u",
+"sm": "y",
+"wc": "u"
+},
+"z": "C"
+},
+"KESARI – The Memory Studio": {
+"area": "Koramangala",
+"ll": [
+12.9359,
+77.6217
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"KESARI: The Memory Studio": {
+"area": "Koramangala",
+"ll": [
+12.9359,
+77.6217
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "X"
+},
+"KMM Royal Convention Centre": {
+"area": "Kattanallur (Hoskote Rd)",
+"ll": [
+13.05007,
+77.76132
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"KOKO": {
+"area": "Old Airport Road",
+"ll": [
+12.96044,
+77.64794
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"KTPO Ground": {
+"area": "Whitefield",
+"ll": [
+12.9811,
+77.7186
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Kaarya Shared Workspaces, 15th Cross Road": {
+"area": "South Bengaluru",
+"ll": [
+12.91,
+77.59
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"Kalyani Kala Mandir": {
+"area": "Bengaluru",
+"ll": [
+12.895,
+77.601
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"Karnataka Chitrakala Parishath": {
+"area": "Kumara Krupa Road",
+"ll": [
+12.991,
+77.58
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "C"
+},
+"Karnataka Digital Economy Mission (KDEM)": {
+"area": "HSR Layout",
+"ll": [
+12.92015,
+77.65109
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "X"
+},
+"Kick On Sweat On": {
+"area": "HSR Layout",
+"ll": [
+12.9116,
+77.6474
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Kings Court": {
+"area": "Palace Grounds",
+"ll": [
+13.001,
+77.59
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Kittyko, The Lalit Ashok": {
+"area": "Seshadripuram",
+"ll": [
+12.992,
+77.5815
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "C"
+},
+"Knowhere": {
+"area": "Bengaluru",
+"ll": [
+13.013,
+77.651
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "n",
+"pk": "n",
+"sm": "n",
+"wc": "u"
+},
+"z": "X"
+},
+"Koramangala SOCIAL": {
+"area": "Koramangala",
+"ll": [
+12.9355,
+77.6145
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Koramangala Social": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Legacy Brewing Company": {
+"area": "Rajarajeshwari Nagar",
+"ll": [
+12.925,
+77.519
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "W"
+},
+"Legends Microbrewery": {
+"area": "Varthur",
+"ll": [
+12.93946,
+77.73388
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Lemon Tree Suites": {
+"area": "Whitefield",
+"ll": [
+12.975,
+77.728
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "y",
+"pk": "y",
+"sm": "p",
+"wc": "y"
+},
+"z": "E"
+},
+"Little Sprouts": {
+"area": "Gunjur",
+"ll": [
+12.9213,
+77.7353
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Loco Lane": {
+"area": "Ashok Nagar",
+"ll": [
+12.9713,
+77.60541
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "y",
+"wc": "y"
+},
+"z": "X"
+},
+"Lola's, Manyata Tech Park": {
+"area": "Nagawara",
+"ll": [
+13.048,
+77.62
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "N"
+},
+"Lourd Vijay's Dance Studio": {
+"area": "Vasanth Nagar",
+"ll": [
+12.9866,
+77.595
+],
+"x": {
+"ki": "u",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Lulu Global Mall": {
+"area": "Rajajinagar",
+"ll": [
+12.9937,
+77.5533
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "W"
+},
+"MAP": {
+"area": "Kasturba Road",
+"ll": [
+12.9745,
+77.5965
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "C"
+},
+"MLR Convention Centre": {
+"area": "Whitefield",
+"ll": [
+12.967,
+77.716
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"MLR Cultural Centre": {
+"area": "Whitefield",
+"ll": [
+12.9991,
+77.702
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Macaw By Stories": {
+"area": "Bommanahalli",
+"ll": [
+12.8843,
+77.6434
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Magique": {
+"area": "Koramangala",
+"ll": [
+12.9377,
+77.627
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Mantri Commercio": {
+"area": "Bellandur",
+"ll": [
+12.9275,
+77.6725
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Mantri Square Mall": {
+"area": "Malleshwaram",
+"ll": [
+12.9916,
+77.5712
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "y"
+},
+"z": "N"
+},
+"Medai – The Stage": {
+"area": "Richmond Town",
+"ll": [
+12.9704,
+77.6045
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Meenakshi Rangamancha Auditorium": {
+"area": "Kanakapura Road",
+"ll": [
+12.88,
+77.555
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"Meeting point near Dodda Basavanna Temple": {
+"area": "Basavanagudi",
+"ll": [
+12.942,
+77.569
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "n"
+},
+"z": "S"
+},
+"Meetup point near Cubbon Park metro": {
+"area": "Cubbon Park",
+"ll": [
+12.981,
+77.597
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Milana Greens": {
+"area": "Begur",
+"ll": [
+12.86562,
+77.62313
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "y",
+"pk": "y",
+"sm": "u",
+"wc": "y"
+},
+"z": "X"
+},
+"Minibe": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Ministry of Comedy": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "SE"
+},
+"Mirage": {
+"area": "Ashok Nagar",
+"ll": [
+12.9753,
+77.60249
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "y",
+"wc": "u"
+},
+"z": "C"
+},
+"Mirror Pub": {
+"area": "Koramangala",
+"ll": [
+12.93297,
+77.61339
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Mosque Road": {
+"area": "Fraser Town",
+"ll": [
+12.9987,
+77.6154
+],
+"x": {
+"ki": "u",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Mugabu Sports": {
+"area": "Kommasandra",
+"ll": [
+12.81,
+77.69
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Museum of Art & Photography (MAP)": {
+"area": "Kasturba Road",
+"ll": [
+12.9745,
+77.596
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "C"
+},
+"Mushroom Studio": {
+"area": "Ambalipura",
+"ll": [
+12.918,
+77.68
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"My Place – Gokulam Grand Hotel & Spa": {
+"area": "Yeshwantpur",
+"ll": [
+13.033,
+77.556
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "p",
+"wc": "y"
+},
+"z": "W"
+},
+"NICE Road": {
+"area": "NICE Road (south-west)",
+"ll": [
+12.905,
+77.515
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Namma Ashram": {
+"area": "Whitefield (Siddapura)",
+"ll": [
+12.9602,
+77.7327
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "y",
+"pk": "y",
+"sm": "n",
+"wc": "p"
+},
+"z": "E"
+},
+"Nandi Link Grounds": {
+"area": "Mysore Road",
+"ll": [
+12.946,
+77.525
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "W"
+},
+"Native Bar and Coastal Kitchen": {
+"area": "Indiranagar",
+"ll": [
+12.978,
+77.638
+],
+"x": {
+"ki": "u",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"New Acropolis Jayanagar": {
+"area": "Jayanagar",
+"ll": [
+12.93754,
+77.58563
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"New Horizon College grounds": {
+"area": "Kasturinagar",
+"ll": [
+13.003,
+77.662
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"New York Dance Classes": {
+"area": "Munivenkatappa Layout",
+"ll": [
+12.90339,
+77.6037
+],
+"x": {
+"ki": "u",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Nexus Shantiniketan Mall": {
+"area": "Whitefield",
+"ll": [
+12.9897,
+77.728
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Nirantara Resort & Spa": {
+"area": "Electronic City",
+"ll": [
+12.8258,
+77.6492
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "p",
+"wc": "u"
+},
+"z": "X"
+},
+"Nolimmits Lounge & Club": {
+"area": "MG Road",
+"ll": [
+12.9757,
+77.6055
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "C"
+},
+"Nusa, Varthur Main Road": {
+"area": "Whitefield",
+"ll": [
+12.955,
+77.735
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Obeya Nest": {
+"area": "HSR Layout",
+"ll": [
+12.9116,
+77.6474
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "X"
+},
+"Odyssey Vibes": {
+"area": "Jayanagar",
+"ll": [
+12.925,
+77.5938
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "S"
+},
+"Offbeat Cafe": {
+"area": "Bengaluru",
+"ll": [
+12.929,
+77.583
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "X"
+},
+"Oia": {
+"area": "Hennur",
+"ll": [
+13.045,
+77.645
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "N"
+},
+"Old Mill Brewing Co": {
+"area": "Varthur",
+"ll": [
+12.93,
+77.74
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "y",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Old Mill Brewing Co.": {
+"area": "Varthur",
+"ll": [
+12.93,
+77.74
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "y",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Orion Mall": {
+"area": "Rajajinagar",
+"ll": [
+13.011,
+77.555
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "p"
+},
+"z": "W"
+},
+"Palace Grounds": {
+"area": "Palace Grounds",
+"ll": [
+13.0,
+77.592
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Palace Sheesh Mahal": {
+"area": "Palace Grounds",
+"ll": [
+13.0066,
+77.5842
+],
+"x": {
+"ki": "u",
+"lo": "u",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Phoenix Mall of Asia": {
+"area": "Hebbal",
+"ll": [
+13.061,
+77.599
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "N"
+},
+"Phoenix Marketcity Courtyard": {
+"area": "Whitefield",
+"ll": [
+12.9975,
+77.6966
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Pinball": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Pixi": {
+"area": "Church Street",
+"ll": [
+12.9753,
+77.6045
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "C"
+},
+"Prabhath Kaladwaraka Auditorium": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Prestige Centre for Performing Arts": {
+"area": "Kanakapura Road",
+"ll": [
+12.887,
+77.563
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "n",
+"sm": "n",
+"wc": "n"
+},
+"z": "S"
+},
+"Publik": {
+"area": "Bellandur",
+"ll": [
+12.9299,
+77.6858
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "n",
+"sm": "y",
+"wc": "u"
+},
+"z": "X"
+},
+"Queen – The Club": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"RISM The Luxury Club": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Radisson Blu Atria": {
+"area": "Palace Road",
+"ll": [
+12.99,
+77.585
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "p",
+"wc": "y"
+},
+"z": "C"
+},
+"Rage Room Bangalore": {
+"area": "Basavanagudi",
+"ll": [
+12.942,
+77.569
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "n"
+},
+"z": "S"
+},
+"Ranga Shankara": {
+"area": "JP Nagar",
+"ll": [
+12.9105,
+77.5855
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "y"
+},
+"z": "S"
+},
+"Rizz Pub": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"SMOOR Lounge": {
+"area": "Indiranagar",
+"ll": [
+12.9699,
+77.6418
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "E"
+},
+"SOHO Cafe, Pub & Grill": {
+"area": "Basavanagudi",
+"ll": [
+12.94465,
+77.57296
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "S"
+},
+"SOL55 – Community Bar": {
+"area": "Koramangala",
+"ll": [
+12.9331,
+77.63079
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Sabha Blr": {
+"area": "Shivajinagar",
+"ll": [
+12.985,
+77.605
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "n",
+"sm": "n",
+"wc": "y"
+},
+"z": "C"
+},
+"Sable Cafe": {
+"area": "Indiranagar",
+"ll": [
+12.969,
+77.638
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "y",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Saki – Pan Asian Kitchen": {
+"area": "Koramangala",
+"ll": [
+12.9332,
+77.6307
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Samagata Foundation": {
+"area": "Church Street",
+"ll": [
+12.97562,
+77.60276
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "X"
+},
+"Samarthanam Auditorium (TheatreNama)": {
+"area": "HSR Layout",
+"ll": [
+12.912,
+77.638
+],
+"x": {
+"ki": "p",
+"lo": "p",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "y"
+},
+"z": "SE"
+},
+"Sanchez": {
+"area": "UB City",
+"ll": [
+12.9719,
+77.5962
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "y"
+},
+"z": "X"
+},
+"Sanctuary Creative Studio": {
+"area": "HSR Layout",
+"ll": [
+12.9116,
+77.6474
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Saraswath Bhavan": {
+"area": "Nyanappanahalli",
+"ll": [
+12.87976,
+77.61204
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Sarjapur Road (venue not named)": {
+"area": "Sarjapur Road",
+"ll": [
+12.91,
+77.685
+],
+"x": {
+"ki": "u",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Science Gallery Bengaluru": {
+"area": "Hebbal (Bellary Road)",
+"ll": [
+13.0123,
+77.5826
+],
+"x": {
+"ki": "u",
+"lo": "u",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "y"
+},
+"z": "N"
+},
+"Secret Story Bar & Kitchen": {
+"area": "Indiranagar",
+"ll": [
+12.96996,
+77.63919
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Servira Cafe": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Seva Sadana": {
+"area": "Malleshwaram",
+"ll": [
+13.00442,
+77.57029
+],
+"x": {
+"ki": "y",
+"lo": "p",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "N"
+},
+"ShakesBierre Brewpub, Eva Mall": {
+"area": "Ashok Nagar",
+"ll": [
+12.9709,
+77.6073
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "C"
+},
+"ShakesBierre, Eva Mall": {
+"area": "Brigade Road",
+"ll": [
+12.9709,
+77.6072
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "C"
+},
+"Shift Lounge & Bar, HSR": {
+"area": "HSR Layout",
+"ll": [
+12.9119,
+77.6388
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Shift Lounge & Bar, Marathahalli": {
+"area": "Marathahalli",
+"ll": [
+12.9468,
+77.699
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Shift Lounge – Marathahalli": {
+"area": "Marathahalli",
+"ll": [
+12.94676,
+77.69902
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Shoonya – Centre for Art and Somatic Practices": {
+"area": "Lalbagh Road",
+"ll": [
+12.9596,
+77.5874
+],
+"x": {
+"ki": "u",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Shringar Palace Garden": {
+"area": "Palace Grounds",
+"ll": [
+13.0059,
+77.5865
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Shringar Palace Garden, Palace Grounds": {
+"area": "Palace Grounds",
+"ll": [
+13.0,
+77.592
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Shubh Royale": {
+"area": "JP Nagar",
+"ll": [
+12.9063,
+77.5857
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "S"
+},
+"SkyDeck by Sherlock's": {
+"area": "MG Road",
+"ll": [
+12.975,
+77.608
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Skygarden Bar & Kitchen": {
+"area": "Koramangala",
+"ll": [
+12.9337,
+77.6222
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Skylime – Happy Minds": {
+"area": "JP Nagar",
+"ll": [
+12.91072,
+77.5838
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "X"
+},
+"Smoor": {
+"area": "Lavelle Road",
+"ll": [
+12.973,
+77.6004
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "y",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "C"
+},
+"Solbrew Cafe": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Soul Staje": {
+"area": "HSR Layout",
+"ll": [
+12.91273,
+77.65254
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Splashit Studio": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Sri Kanteerava Stadium": {
+"area": "Kasturba Road",
+"ll": [
+12.9697,
+77.5934
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "p",
+"sm": "n",
+"wc": "n"
+},
+"z": "C"
+},
+"St Joseph's School (CBSE)": {
+"area": "Vittal Mallya Road",
+"ll": [
+12.97062,
+77.5944
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "C"
+},
+"St. Joseph's Indian High School": {
+"area": "Vittal Mallya Road",
+"ll": [
+12.96972,
+77.595
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Stories Brewery & Kitchen": {
+"area": "BTM Layout",
+"ll": [
+12.90553,
+77.60844
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "S"
+},
+"Story Coffee House & Bistro": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Sugar Factory Reloaded": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"Sunburn Union": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Sundown Pub": {
+"area": "Electronic City",
+"ll": [
+12.82585,
+77.64798
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Suvi Retreat": {
+"area": "Jigani",
+"ll": [
+12.80931,
+77.60717
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "y",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"TAG Comedy Club": {
+"area": "Koramangala",
+"ll": [
+12.9307,
+77.6331
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"TYD": {
+"area": "Hennur",
+"ll": [
+13.0544,
+77.6464
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "y",
+"wc": "u"
+},
+"z": "X"
+},
+"Taj MG Road": {
+"area": "MG Road",
+"ll": [
+12.974,
+77.617
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Taj Yeshwantpur": {
+"area": "Yeshwantpur",
+"ll": [
+13.0225,
+77.544
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "p",
+"wc": "p"
+},
+"z": "W"
+},
+"Tealogy Cafe (Neo)": {
+"area": "Koramangala",
+"ll": [
+12.9337,
+77.6302
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"The Bangalore Room": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "p",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"The Bay at Ecoworld": {
+"area": "Bellandur",
+"ll": [
+12.927,
+77.682
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "y"
+},
+"z": "SE"
+},
+"The Big Barn Taproom": {
+"area": "Banashankari",
+"ll": [
+12.893,
+77.515
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "S"
+},
+"The Boardgame Den": {
+"area": "Ashok Nagar",
+"ll": [
+12.97,
+77.61
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "C"
+},
+"The Circular Square": {
+"area": "Konanakunte",
+"ll": [
+12.884,
+77.562
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "S"
+},
+"The Coffee Theatre": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"The Comedy Theatre": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "p"
+},
+"z": "E"
+},
+"The Comedy Theatre, Church Street": {
+"area": "Church Street",
+"ll": [
+12.9755,
+77.604
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "C"
+},
+"The Dual Room": {
+"area": "Indiranagar",
+"ll": [
+12.9705,
+77.64604
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "X"
+},
+"The FarmHouse": {
+"area": "Yelahanka",
+"ll": [
+13.099,
+77.596
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"The Fit Ground": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"The Galleria Mall": {
+"area": "Yelahanka",
+"ll": [
+13.099,
+77.596
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "N"
+},
+"The Golden Circle Brewery": {
+"area": "Sarjapur Road",
+"ll": [
+12.91,
+77.685
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"The Groove Company": {
+"area": "Whitefield",
+"ll": [
+12.9698,
+77.75
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"The Gypsy Pub & Kitchen": {
+"area": "Koramangala",
+"ll": [
+12.9341,
+77.6157
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "y",
+"wc": "y"
+},
+"z": "SE"
+},
+"The Humming Tree": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"The Lalit Ashok": {
+"area": "Kumara Krupa Road",
+"ll": [
+12.992,
+77.585
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"The Laugh Junction": {
+"area": "HSR Layout",
+"ll": [
+12.9116,
+77.6474
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"The Nexus Mall": {
+"area": "Koramangala",
+"ll": [
+12.9345,
+77.6113
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "y"
+},
+"z": "SE"
+},
+"The Ritz-Carlton": {
+"area": "Residency Road",
+"ll": [
+12.9667,
+77.6008
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "n",
+"pk": "y",
+"sm": "p",
+"wc": "y"
+},
+"z": "C"
+},
+"The Royal Dance Space": {
+"area": "Jayanagar",
+"ll": [
+12.9309,
+77.58197
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"The Soda Factory": {
+"area": "Nagarbhavi",
+"ll": [
+12.96,
+77.512
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "W"
+},
+"The Stage Cafe": {
+"area": "New BEL Road",
+"ll": [
+13.0275,
+77.577
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "N"
+},
+"The Studs Sports Bar & Grill": {
+"area": "Sahakara Nagar",
+"ll": [
+13.062,
+77.589
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "N"
+},
+"The Underground Comedy Club": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "n"
+},
+"z": "SE"
+},
+"The White Pearl Suites": {
+"area": "Whitefield",
+"ll": [
+12.9832,
+77.7529
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "p",
+"wc": "u"
+},
+"z": "E"
+},
+"The Yard": {
+"area": "Whitefield",
+"ll": [
+12.97783,
+77.70734
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Third Wave Coffee": {
+"area": "Whitefield",
+"ll": [
+12.9698,
+77.75
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Third Wave Coffee – Whitefield": {
+"area": "Whitefield",
+"ll": [
+12.9573,
+77.73678
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "E"
+},
+"Third Wave Coffee, Church Street": {
+"area": "Church Street",
+"ll": [
+12.9747,
+77.6067
+],
+"x": {
+"ki": "p",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Third Wave Coffee, Indiranagar": {
+"area": "Indiranagar",
+"ll": [
+12.97022,
+77.63867
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Tijouri, Radisson Blu Atria": {
+"area": "Palace Road",
+"ll": [
+12.99,
+77.585
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "C"
+},
+"Tim Hortons, HSR": {
+"area": "HSR Layout",
+"ll": [
+12.9116,
+77.6474
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "n",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Toca Brigade": {
+"area": "Brigade Road",
+"ll": [
+12.9719,
+77.607
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "C"
+},
+"Toca Koramangala": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Toffee And Talk": {
+"area": "Jayanagar",
+"ll": [
+12.9232,
+77.5907
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "n",
+"sm": "n",
+"wc": "u"
+},
+"z": "S"
+},
+"Torye – Drink Dine & Dance": {
+"area": "Rajarajeshwari Nagar",
+"ll": [
+12.90596,
+77.51216
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "W"
+},
+"TreeHouse": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Tripura Vasini White Petals, Palace Grounds": {
+"area": "Palace Grounds",
+"ll": [
+13.006,
+77.588
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "y",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "C"
+},
+"Tripura Vasini, Palace Grounds (Gate 2)": {
+"area": "Palace Grounds",
+"ll": [
+13.006,
+77.588
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "C"
+},
+"TurfKlub Sporting Arena": {
+"area": "Rajarajeshwari Nagar",
+"ll": [
+12.913,
+77.5283
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Tyla Brewery & Kitchen": {
+"area": "JP Nagar",
+"ll": [
+12.9077,
+77.5994
+],
+"x": {
+"ki": "n",
+"lo": "u",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "X"
+},
+"UB City Amphitheatre": {
+"area": "UB City, Vittal Mallya Road",
+"ll": [
+12.9716,
+77.596
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "y"
+},
+"z": "C"
+},
+"URU": {
+"area": "JP Nagar",
+"ll": [
+12.9063,
+77.5857
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "S"
+},
+"URU Brewpark": {
+"area": "JP Nagar",
+"ll": [
+12.889,
+77.597
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "S"
+},
+"URU, Brookefield": {
+"area": "Brookefield",
+"ll": [
+12.9616,
+77.7326
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Umbaa 2.0 Pub & Kitchen": {
+"area": "Whitefield",
+"ll": [
+12.98342,
+77.75286
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Unalii Brewpark": {
+"area": "Bannerghatta Road",
+"ll": [
+12.87611,
+77.6094
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "S"
+},
+"Underdoggs Hebbal": {
+"area": "Sahakara Nagar",
+"ll": [
+13.062,
+77.589
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "y",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "N"
+},
+"Underdoggs Whitefield": {
+"area": "Whitefield",
+"ll": [
+12.9698,
+77.75
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "E"
+},
+"Underline Center": {
+"area": "Indiranagar",
+"ll": [
+12.971,
+77.64
+],
+"x": {
+"ki": "n",
+"lo": "n",
+"pe": "y",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"UrbanVault HSR Layout 477": {
+"area": "HSR Layout",
+"ll": [
+12.91127,
+77.65082
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"VIBE Koramangala": {
+"area": "Koramangala",
+"ll": [
+12.93396,
+77.61504
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Vapour Brewpub and Diner, Sarjapur Road": {
+"area": "Sarjapur Road",
+"ll": [
+12.91437,
+77.67738
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "SE"
+},
+"Vapour Pub & Restaurant": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "n",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Velammal Vidyalaya": {
+"area": "Yelahanka",
+"ll": [
+13.1,
+77.596
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "N"
+},
+"Venue off Magadi Road, Chikkakodigehalli": {
+"area": "Magadi Road",
+"ll": [
+12.97091,
+77.46751
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "W"
+},
+"Venue to be announced": {
+"area": "Bengaluru",
+"ll": [
+12.9716,
+77.5946
+],
+"x": {
+"ki": "n",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "X"
+},
+"Vesparo – Pulse": {
+"area": "Indiranagar",
+"ll": [
+12.9719,
+77.6412
+],
+"x": {
+"ki": "u",
+"lo": "y",
+"pe": "u",
+"pk": "u",
+"sm": "y",
+"wc": "u"
+},
+"z": "E"
+},
+"Vijaya Bank Layout grounds": {
+"area": "Bannerghatta Road",
+"ll": [
+12.8909,
+77.6077
+],
+"x": {
+"ki": "y",
+"lo": "u",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "S"
+},
+"Vin's Dance Company": {
+"area": "Koramangala",
+"ll": [
+12.9352,
+77.6245
+],
+"x": {
+"ki": "y",
+"lo": "n",
+"pe": "n",
+"pk": "u",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Vistar Resort, Electronic City Phase 1": {
+"area": "Electronic City",
+"ll": [
+12.8436,
+77.6123
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "SE"
+},
+"Whispers Pub (Big Barn)": {
+"area": "Banashankari",
+"ll": [
+12.876,
+77.5299
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "y",
+"wc": "y"
+},
+"z": "S"
+},
+"White Feather": {
+"area": "Electronic City",
+"ll": [
+12.846,
+77.664
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "n",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "SE"
+},
+"Whitefield Convention Centre & Hotel": {
+"area": "Whitefield",
+"ll": [
+12.98,
+77.74
+],
+"x": {
+"ki": "y",
+"lo": "y",
+"pe": "u",
+"pk": "y",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Wild Rabbit Cafe and Bakehouse": {
+"area": "Brookefield",
+"ll": [
+12.966,
+77.717
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "u",
+"sm": "u",
+"wc": "u"
+},
+"z": "E"
+},
+"Yeda Republic": {
+"area": "Koramangala",
+"ll": [
+12.9344,
+77.6155
+],
+"x": {
+"ki": "p",
+"lo": "y",
+"pe": "y",
+"pk": "y",
+"sm": "y",
+"wc": "u"
+},
+"z": "X"
+},
+"Zieers Systems Pvt Ltd": {
+"area": "Babusapalya",
+"ll": [
+13.02264,
+77.64897
+],
+"x": {
+"ki": "u",
+"lo": "n",
+"pe": "u",
+"pk": "y",
+"sm": "n",
+"wc": "u"
+},
+"z": "X"
+}
+}

@@ -1,12 +1,36 @@
 # Plan Maadi data files
 
-The website reads two files from this folder:
+The website reads three files from this folder:
 
 | File | What's in it | Who updates it |
 |---|---|---|
-| `events.json` | Everything that's on: events, plus the metro stations, extra food spots and road-distance table the planner uses | The scraper, rebuilt every day |
-| `festivals.json` | Festival specials: dates, the best places to go, timings, tips and sources | Kept by hand and topped up by the scraper. **Merged, never overwritten.** |
-| `food.json` | Restaurants, cafés and eateries the planner uses for meal stops | Researched from Reddit and Bengaluru food guides; re-checked by hand or scraper. **Merged, never overwritten.** |
+| `events.json` | Everything that's on: events, plus the metro stations, extra food spots and road-distance table the planner uses | Rebuilt every morning by the updater (below). **Don't edit it by hand.** |
+| `festivals.json` | Festival specials: dates, the best places to go, timings, tips and sources | Kept by hand. The updater never touches it. |
+| `food.json` | Restaurants, cafés and eateries the planner uses for meal stops | Researched from Reddit and Bengaluru food guides; re-checked by hand. **Merged, never overwritten.** |
+
+## How the listings stay fresh
+
+Every morning at about 4 am, GitHub Actions runs [`update-events.yml`](.github/workflows/update-events.yml):
+
+1. `updater/collect.py` reads HighApe's Bengaluru page and Bangalore International Centre's events feed, and saves what it finds in `updater/cache/`. It opens a listing's own page only if the listing is new, has changed or hasn't been checked for six days, with a pause between pages.
+2. `updater/build.py` labels each listing (kind, who it suits, time of day, area) and writes `events.json`. It drops dates that have passed, trips out of the city, online classes and repeats.
+3. The result is saved to the repository and the site is republished.
+
+If a source can't be read, its last good copy stays in use and GitHub emails the repository's owner. If the listings suddenly shrink or look broken, nothing is published.
+
+**To run it now:** Actions tab → "Update the listings" → Run workflow. **To pause it:** the same page → ⋯ → Disable workflow.
+
+**To add a listing by hand:** add a line to `updater/extra.json`. It shows until its last date has passed.
+
+```json
+{"t": "Title", "dates": ["2027-01-09"], "time": "8:00 PM", "venue": "The Comedy Theatre", "cat": "comedy", "p": 499, "src": "District", "u": "https://…"}
+```
+
+`p` is the lowest price (0 = free, null = not known). For something that runs for weeks, use `"from"` and `"to"` instead of `dates`, and `"closed": [1]` for days it's shut (0 = Sunday). If the venue isn't in `updater/venues.json`, add its `area` and `ll`.
+
+**Only use sources that allow it.** HighApe's robots.txt allows reading its public pages and its terms don't rule it out, and Bangalore International Centre publishes its feed. District, allevents and Explocity don't allow automated copying, so their events are only ever added by hand, a few at a time, with a link to the listing.
+
+---
 
 `festivals.json` and `food.json` are optional. If either is missing or broken, the site still works, just without festival specials or with only its built-in eateries.
 
@@ -19,7 +43,7 @@ From two weeks before a festival (or from `showFrom`) until its last day, if the
 - moves the dates to the festival if they were outside it
 - shows a short line of context (on for these days only, `about`, and a "Good to know" fold with `tips` and `sources`)
 - asks "Which day?" (the `days`), plus the festival's own follow-up questions (`facets`)
-- plans with the festival's places, plus any listing in `events.json` for it. A listing belongs to the festival if the scraper sets `"festival": "<festival id>"` on it, if its title matches one of the festival's `keywords`, or if its category is in the festival's `cats`. For example, Navratri takes in the "navratri" garba and dandiya listings, and while it's on, the separate "Navratri and garba" button steps aside.
+- plans with the festival's places, plus any listing in `events.json` for it. A listing belongs to the festival if it has `"festival": "<festival id>"`, if its title matches one of the festival's `keywords`, or if its category is in the festival's `cats`. For example, Navratri takes in the "navratri" garba and dandiya listings, and while it's on, the separate "Navratri and garba" button steps aside.
 
 Up to two festival buttons show at once: the one with the higher `priority` first, otherwise the soonest. A festival marked `"draft": true` is in the calendar but never shown. Use that for future festivals whose places haven't been checked for that year yet.
 
@@ -50,6 +74,7 @@ Up to two festival buttons show at once: the one with the higher `priority` firs
       "status": "confirmed",               // or "expected" while the date isn't announced (the site says "expected date")
       "draft": false,                      // true = in the calendar only, not shown yet
       "priority": 1,                       // optional; higher shows first when two festivals overlap
+      "keepListings": true,                // optional: keep listings that share a word with one of its places ("Christmas party", "Christmas market")
       "days": [ { "date": "2026-10-19", "label": "Ashtami" } ],
       "about": "One or two plain sentences of context, shown when the festival is picked.",
       "teaser": "One short line for its card in What's the hype this week.",
@@ -79,7 +104,7 @@ Up to two festival buttons show at once: the one with the higher `priority` firs
           "src": "Deccan Herald",
           "checked": "2026-10-10",
           "year_of_info": 2026,
-          "curated": true                        // checked by a person: the scraper must not change or remove it
+          "curated": true                        // checked by a person: don't change or remove it without checking again
         }
       ]
     }
@@ -87,9 +112,9 @@ Up to two festival buttons show at once: the one with the higher `priority` firs
 }
 ```
 
-### Rules for the scraper
+### Rules for keeping it up to date
 
-1. **Merge, don't replace.** Match festivals and places by `id`. Update only the fields you actually scraped and keep everything else. Never delete a festival, and never change or remove a place marked `"curated": true`.
+1. **Merge, don't replace.** Match festivals and places by `id`. Change only what you've checked and keep everything else. Never delete a festival, and never change or remove a place marked `"curated": true`.
 2. **Keep the calendar a year ahead.** Every major festival in the next 12 months should have an entry with `from` and `to` (`"status": "expected"` until the date is announced). A festival without places stays invisible on the site, so the calendar is safe to fill early.
 3. **Start collecting about three weeks before** each festival, from **this year's** sources only: news (Deccan Herald, The Hindu, Times of India, Bangalore Mirror, The News Minute), organisers' own websites, Facebook and Instagram pages, and listings (HighApe, District, LBB, allevents). Put `u`, `src`, `checked` and `year_of_info` on every place.
 4. **Re-check every day while it's on.** Timings and ritual times change at short notice. Update `checked` on the festival each run, even when nothing changed.
@@ -144,8 +169,8 @@ Meal stops (breakfast, lunch, coffee, dinner, late-night bites) are chosen from 
 - `attrs`: venue facts for built-in places, keyed by name
 - `metro`: stations with name, line, lat, lng
 - `roads`: the pre-computed road distance and drive-time table between known points
-- `highlights` (optional): event ids to show in "What's the hype this week" ahead of the automatic picks. Keep this list when you rebuild the file.
-- `pop` (optional, on any event): how many people the listing shows as interested or going. It's the strongest sign that something is worth highlighting, so capture it wherever a source shows it.
+- `highlights` (optional): event ids to show in "What's the hype this week" ahead of the automatic picks. The updater keeps this list.
+- `pop` (optional, on any event): how popular the listing is. For HighApe it's a tenth of the listing's page views. It's a strong sign that something is worth highlighting.
 
 ### How "What's the hype this week" chooses
 

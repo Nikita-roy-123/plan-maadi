@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-10",
+ "updated": "2026-12-22",
  "festivals": [
   {
    "id": "navaratri-dasara-2026",
@@ -2115,7 +2115,7 @@
     }
    ],
    "about": "Bengaluru's large Christian community fills its historic churches for Christmas Eve midnight Mass. Brigade Road, MG Road and Commercial Street are lit up, malls run Christmas markets, and Shivajinagar sells decorations and plum cake.",
-   "teaser": "Midnight Mass at the historic churches, plum cake from Shivajinagar and the lights on Brigade Road and MG Road.",
+   "teaser": "Midnight Mass at the old churches, the Annual Cake Show, Christmas markets and the lights on Brigade Road.",
    "keywords": [
     "christmas",
     "xmas",
@@ -2136,10 +2136,15 @@
      "name": "Dates: sakshipost.com",
      "url": "https://www.sakshipost.com/news/national/karnataka-releases-2026-holiday-calendar-full-list-general-and-restricted-holidays",
      "date": "2026-10-10"
+    },
+    {
+     "name": "Places: The Daily Jagran",
+     "url": "https://www.thedailyjagran.com/lifestyle/news/christmas-2026-in-bengaluru-7-markets-bakeries-and-places-to-explore-10340690",
+     "date": "2026-12-21"
     }
    ],
-   "dateNote": "Fixed date. Karnataka Govt 2026: Christmas Fri 25 Dec is a general holiday and Christmas Eve Thu 24 Dec a restricted holiday (https://www.sakshipost.com/news/national/karnataka-releases-2026-holiday-calendar-full-list-general-and-restricted-holidays). Churches usually post Mass times about a week ahead; none published as of 10 Oct 2026.",
-   "checked": "2026-10-10",
+   "dateNote": "Fixed date. Karnataka Govt 2026: Christmas Fri 25 Dec is a general holiday and Christmas Eve Thu 24 Dec a restricted holiday (https://www.sakshipost.com/news/national/karnataka-releases-2026-holiday-calendar-full-list-general-and-restricted-holidays). Re-checked 22 Dec 2026: St Mary's Basilica and St Patrick's have Christmas Eve Mass; St Mark's 2026 service time wasn't published.",
+   "checked": "2026-12-22",
    "places": [
     {
      "id": "st-mary-s-basilica",
@@ -2156,10 +2161,10 @@
      "hoursText": "Midnight Mass on 24 Dec",
      "p": 0,
      "about": "Historic basilica with the city's biggest Christmas Eve crowds: queues and security checks on 24 Dec",
-     "u": "https://www.indiatvnews.com/lifestyle/events/christmas-in-bengaluru-churches-celebration-guide-2025-12-24-1023113",
-     "src": "indiatvnews.com",
-     "checked": "2026-10-10",
-     "year_of_info": 2025
+     "u": "https://www.thedailyjagran.com/lifestyle/news/christmas-2026-in-bengaluru-7-markets-bakeries-and-places-to-explore-10340690",
+     "src": "The Daily Jagran",
+     "checked": "2026-12-22",
+     "year_of_info": 2026
     },
     {
      "id": "shivajinagar-christmas-stalls-russell-market",
@@ -2178,7 +2183,8 @@
      "about": "December pop-up stalls near St Mary's selling stars, tinsel and nativity sets. Plum-cake traders",
      "u": "https://magicpin.com/blog/india/bangalore/Travel/christmas-decor-shopping-in-bangalore",
      "src": "magicpin.com",
-     "checked": "2026-10-10"
+     "checked": "2026-10-10",
+     "out": 1
     },
     {
      "id": "st-patrick-s-church",
@@ -2189,16 +2195,61 @@
       77.6059
      ],
      "hrs": [
-      18,
-      24.5
+      22,
+      25
      ],
-     "hoursText": "Midnight Mass; arrive by 10:30 pm (2025)",
+     "hoursText": "Carols 11:15 pm, Mass 11:45 pm on 24 Dec",
      "p": 0,
-     "about": "1844 church with a choir; holds about 600, so arrive early",
-     "u": "https://beegru.com/blog/priya-ramachandran/christmas-bangalore-2025-neighborhoods-guide",
-     "src": "beegru.com",
-     "checked": "2026-10-10",
-     "year_of_info": 2025
+     "about": "1844 church with a choir. It holds about 600, so arrive when the doors open",
+     "u": "http://www.stpatricksblr.com/news&eEvents.php",
+     "src": "the parish",
+     "checked": "2026-12-22",
+     "year_of_info": 2026,
+     "rituals": [
+      {
+       "date": "2026-12-24",
+       "time": "10:00 pm",
+       "what": "Church doors open"
+      },
+      {
+       "date": "2026-12-24",
+       "time": "11:15 pm",
+       "what": "Carol singing"
+      },
+      {
+       "date": "2026-12-24",
+       "time": "11:45 pm",
+       "what": "Christmas midnight Mass (timings as listed by the parish)"
+      }
+     ],
+     "dates": [
+      "2026-12-24"
+     ],
+     "h": 2
+    },
+    {
+     "id": "st-patrick-s-church-christmas-day",
+     "t": "St. Patrick's Church on Christmas Day",
+     "area": "Brigade Road / Residency Road",
+     "ll": [
+      12.9705,
+      77.6059
+     ],
+     "hrs": [
+      7,
+      19
+     ],
+     "hoursText": "Masses as on a Sunday; check with the parish",
+     "p": 0,
+     "about": "1844 church near Brigade Road, with its Christmas crib and choir",
+     "u": "http://www.stpatricksblr.com/news&eEvents.php",
+     "src": "the parish",
+     "checked": "2026-12-22",
+     "year_of_info": 2026,
+     "dates": [
+      "2026-12-25"
+     ],
+     "h": 1
     },
     {
      "id": "st-mark-s-cathedral",
@@ -2212,12 +2263,12 @@
       18,
       24.5
      ],
-     "hoursText": "Carols and midnight service; arrive by 9:30 pm (2025)",
+     "hoursText": "Check this year's service time with the cathedral",
      "p": 0,
      "about": "1812 cathedral with carols and candlelight. By 11 pm the crowd spills onto the lawns",
      "u": "https://beegru.com/blog/priya-ramachandran/christmas-bangalore-2025-neighborhoods-guide",
      "src": "beegru.com",
-     "checked": "2026-10-10",
+     "checked": "2026-12-22",
      "year_of_info": 2025
     },
     {
@@ -2252,13 +2303,14 @@
       18,
       26
      ],
-     "hoursText": "Hours not published yet",
+     "hoursText": "After dark",
      "p": 0,
-     "about": "Light tunnels and Christmas crowds. Church Street was barricaded and heavily policed in 2024",
-     "u": "https://www.deccanherald.com/india/karnataka/bengaluru/central-business-district-swamped-by-christmas-traffic-3332105",
-     "src": "deccanherald.com",
-     "checked": "2026-10-10",
-     "year_of_info": 2024
+     "about": "The strip of lights between Brigade Road and Church Street, a short walk from MG Road metro. Expect big crowds",
+     "u": "https://www.thedailyjagran.com/lifestyle/news/christmas-2026-in-bengaluru-7-markets-bakeries-and-places-to-explore-10340690",
+     "src": "The Daily Jagran",
+     "checked": "2026-12-22",
+     "year_of_info": 2026,
+     "out": 1
     },
     {
      "id": "ub-city",
@@ -2299,6 +2351,141 @@
      "src": "beegru.com",
      "checked": "2026-10-10",
      "year_of_info": 2025
+    },
+    {
+     "id": "annual-cake-show-palace-grounds",
+     "t": "52nd Annual Cake Show, Palace Grounds",
+     "venue": "Tripura Vasini, Palace Grounds",
+     "area": "Palace Grounds",
+     "ll": [
+      13.006,
+      77.588
+     ],
+     "hrs": [
+      11,
+      21
+     ],
+     "h": 1.5,
+     "p": null,
+     "about": "Bengaluru's Christmas cake-art show, on till 3 January. Tickets at the venue only",
+     "u": "https://bengalurucakeshow.in/",
+     "src": "the organiser",
+     "tags": [
+      "date",
+      "friends",
+      "solo",
+      "social",
+      "family",
+      "elders",
+      "kids"
+     ],
+     "x": {
+      "ki": "y"
+     },
+     "checked": "2026-12-22",
+     "year_of_info": 2026
+    },
+    {
+     "id": "annual-cake-show-ub-city",
+     "t": "52nd Annual Cake Show, opposite UB City",
+     "venue": "St Joseph’s School Ground",
+     "area": "Vittal Mallya Road",
+     "ll": [
+      12.9705,
+      77.5975
+     ],
+     "hrs": [
+      11,
+      21
+     ],
+     "h": 1.5,
+     "p": null,
+     "about": "The cake show's second venue, on till 4 January. Tickets at the venue only",
+     "u": "https://bengalurucakeshow.in/",
+     "src": "the organiser",
+     "tags": [
+      "date",
+      "friends",
+      "solo",
+      "social",
+      "family",
+      "elders",
+      "kids"
+     ],
+     "x": {
+      "ki": "y"
+     },
+     "checked": "2026-12-22",
+     "year_of_info": 2026
+    },
+    {
+     "id": "four-seasons-christmas-market",
+     "t": "Christmas market at the Four Seasons",
+     "venue": "Four Seasons Hotel, Embassy ONE",
+     "area": "Ganganagar, Bellary Road",
+     "ll": [
+      13.0191,
+      77.5851
+     ],
+     "hrs": [
+      11,
+      21
+     ],
+     "hoursText": "Hours not published yet",
+     "p": 0,
+     "about": "A hotel Christmas market open to visitors till 31 December. The Christmas Day brunch (1 to 4 pm) needs a booking",
+     "u": "https://www.thedailyjagran.com/lifestyle/news/christmas-2026-in-bengaluru-7-markets-bakeries-and-places-to-explore-10340690",
+     "src": "The Daily Jagran",
+     "checked": "2026-12-22",
+     "year_of_info": 2026
+    },
+    {
+     "id": "orion-mall-christmas-castle",
+     "t": "Orion Mall’s Christmas castle",
+     "venue": "Orion Mall",
+     "area": "Rajajinagar",
+     "ll": [
+      13.011,
+      77.555
+     ],
+     "hrs": [
+      11,
+      21
+     ],
+     "hoursText": "Mall hours",
+     "p": 0,
+     "about": "Free to walk around, with live music on 26 and 27 December",
+     "u": "https://www.thedailyjagran.com/lifestyle/news/christmas-2026-in-bengaluru-7-markets-bakeries-and-places-to-explore-10340690",
+     "src": "The Daily Jagran",
+     "x": {
+      "ki": "y"
+     },
+     "checked": "2026-12-22",
+     "year_of_info": 2026
+    },
+    {
+     "id": "forum-south-bliss-bazaar",
+     "t": "Bliss Bazaar at Forum South",
+     "venue": "Forum South Bengaluru",
+     "area": "Kanakapura Road",
+     "ll": [
+      12.882,
+      77.557
+     ],
+     "hrs": [
+      11,
+      21
+     ],
+     "hoursText": "Mall hours",
+     "p": 0,
+     "about": "A free Christmas-week bazaar at the mall on Kanakapura Road",
+     "u": "https://www.thedailyjagran.com/lifestyle/news/christmas-2026-in-bengaluru-7-markets-bakeries-and-places-to-explore-10340690",
+     "src": "The Daily Jagran",
+     "x": {
+      "ki": "y"
+     },
+     "checked": "2026-12-22",
+     "year_of_info": 2026
     }
    ],
    "foodKey": "christmas",
@@ -2307,6 +2494,12 @@
     "anglo-indian",
     "goan",
     "mangalorean"
+   ],
+   "priority": 2,
+   "keepListings": true,
+   "tips": [
+    "Reach the big churches by about 10 pm on Christmas Eve: doors open early and seats go fast.",
+    "Take the metro to MG Road or Cubbon Park. Roads around Brigade Road and Church Street jam up in the evening."
    ]
   },
   {
@@ -2344,8 +2537,8 @@
      "date": "2026-10-10"
     }
    ],
-   "dateNote": "NOT ANNOUNCED as of 10 Oct 2026 (27th edition). The dates assume the recent pattern repeats: 25th edition 27 Dec 2024-5 Jan 2025 (https://thefederal.com/category/features/avarabele-mela-2025-bengalurus-unique-beans-festival-turns-25-158544); 26th edition 27 Dec 2025-4 Jan 2026 (ETV Bharat, 28 Dec 2025: https://www.etvbharat.com/en/state/visitors-flock-to-savour-traditional-new-dishes-at-26th-avarekai-mela-in-bengaluru-enn25122802524). Organiser: Sri Vasavi Condiments.",
-   "checked": "2026-10-10",
+   "dateNote": "NOT ANNOUNCED as of 22 Dec 2026 (27th edition). The dates assume the recent pattern repeats: 25th edition 27 Dec 2024-5 Jan 2025 (https://thefederal.com/category/features/avarabele-mela-2025-bengalurus-unique-beans-festival-turns-25-158544); 26th edition 27 Dec 2025-4 Jan 2026 (ETV Bharat, 28 Dec 2025: https://www.etvbharat.com/en/state/visitors-flock-to-savour-traditional-new-dishes-at-26th-avarekai-mela-in-bengaluru-enn25122802524). Organiser: Sri Vasavi Condiments.",
+   "checked": "2026-12-22",
    "places": [
     {
      "id": "national-college-grounds-mela-venue",
@@ -2391,27 +2584,24 @@
    "cuisine": [
     "karnataka",
     "udupi"
-   ]
+   ],
+   "priority": -1
   },
   {
    "id": "new-years-eve-2026",
    "name": "New Year's Eve",
    "color": "#4A148C",
    "from": "2026-12-31",
-   "to": "2027-01-01",
+   "to": "2026-12-31",
    "status": "confirmed",
    "days": [
     {
      "date": "2026-12-31",
      "label": "New Year's Eve"
-    },
-    {
-     "date": "2027-01-01",
-     "label": "New Year's Day"
     }
    ],
    "about": "Lakhs of people gather on MG Road, Brigade Road and Church Street, and in the pubs of Koramangala and Indiranagar, for the midnight countdown. Police close the CBD to vehicles, shut flyovers and enforce a closing time of about 1 am for venues (2025 rules).",
-   "teaser": "The midnight countdown on MG Road, Brigade Road and Church Street, and in the pubs of Koramangala and Indiranagar.",
+   "teaser": "The midnight countdown on MG Road and Church Street, and over a hundred parties across the city.",
    "keywords": [
     "new year's eve",
     "new years eve",
@@ -2427,8 +2617,8 @@
      "date": "2026-10-10"
     }
    ],
-   "dateNote": "Fixed date. Police rules for NYE 2026 are not announced yet. The 2025 rules were: venues close by about 1 am, CBD roads vehicle-free 8 pm-2 am, and all flyovers except the airport flyover closed 11 pm-6 am (The News Minute, 29 Dec 2025: https://www.thenewsminute.com/amp/story/karnataka/heading-out-for-new-years-eve-here-are-bengalurus-traffic-restrictions-diversions).",
-   "checked": "2026-10-10",
+   "dateNote": "Fixed date. No police advisory for 31 December 2026 had been found when this was re-checked on 22 Dec 2026. The 2025 rules were: venues close by about 1 am, CBD roads vehicle-free 8 pm-2 am, and all flyovers except the airport flyover closed 11 pm-6 am (The News Minute, 29 Dec 2025: https://www.thenewsminute.com/amp/story/karnataka/heading-out-for-new-years-eve-here-are-bengalurus-traffic-restrictions-diversions).",
+   "checked": "2026-12-22",
    "places": [
     {
      "id": "mg-road",
@@ -2448,7 +2638,8 @@
      "u": "https://www.thenewsminute.com/amp/story/karnataka/heading-out-for-new-years-eve-here-are-bengalurus-traffic-restrictions-diversions",
      "src": "thenewsminute.com",
      "checked": "2026-10-10",
-     "year_of_info": 2025
+     "year_of_info": 2025,
+     "out": 1
     },
     {
      "id": "brigade-road",
@@ -2468,7 +2659,8 @@
      "u": "https://newsfirstprime.com/bengaluru/new-years-eve-in-bengaluru-roads-shut-flyovers-closed-heavy-policing-planned-10958527",
      "src": "newsfirstprime.com",
      "checked": "2026-10-10",
-     "year_of_info": 2025
+     "year_of_info": 2025,
+     "out": 1
     },
     {
      "id": "church-street",
@@ -2488,7 +2680,8 @@
      "u": "https://www.thenewsminute.com/amp/story/karnataka/heading-out-for-new-years-eve-here-are-bengalurus-traffic-restrictions-diversions",
      "src": "thenewsminute.com",
      "checked": "2026-10-10",
-     "year_of_info": 2025
+     "year_of_info": 2025,
+     "out": 1
     },
     {
      "id": "koramangala-pub-belt-80-feet-road",
@@ -2499,8 +2692,8 @@
       77.6221
      ],
      "hrs": [
-      9,
-      21
+      19,
+      25
      ],
      "hoursText": "Venues close by about 1 am (2025 rule)",
      "p": 0,
@@ -2508,7 +2701,8 @@
      "u": "https://www.thenewsminute.com/amp/story/karnataka/heading-out-for-new-years-eve-here-are-bengalurus-traffic-restrictions-diversions",
      "src": "thenewsminute.com",
      "checked": "2026-10-10",
-     "year_of_info": 2025
+     "year_of_info": 2025,
+     "out": 1
     },
     {
      "id": "indiranagar-100-feet-road",
@@ -2519,8 +2713,8 @@
       77.6411
      ],
      "hrs": [
-      9,
-      21
+      19,
+      25
      ],
      "hoursText": "Venues close by about 1 am (2025 rule)",
      "p": 0,
@@ -2528,7 +2722,8 @@
      "u": "https://www.thenewsminute.com/amp/story/karnataka/heading-out-for-new-years-eve-here-are-bengalurus-traffic-restrictions-diversions",
      "src": "thenewsminute.com",
      "checked": "2026-10-10",
-     "year_of_info": 2025
+     "year_of_info": 2025,
+     "out": 1
     },
     {
      "id": "phoenix-marketcity",
@@ -2539,8 +2734,8 @@
       77.6966
      ],
      "hrs": [
-      9,
-      21
+      12,
+      23
      ],
      "hoursText": "Hours not published yet",
      "p": 0,
@@ -2559,8 +2754,8 @@
       77.5903
      ],
      "hrs": [
-      9,
-      21
+      12,
+      23
      ],
      "hoursText": "Hours not published yet",
      "p": 0,
@@ -2571,7 +2766,13 @@
      "year_of_info": 2025
     }
    ],
-   "chip": "Festival: New Year's Eve"
+   "chip": "Festival: New Year's Eve",
+   "priority": 2,
+   "keepListings": true,
+   "tips": [
+    "Police rules for this year weren't out when we last checked. Last year vehicles were barred from MG Road, Brigade Road and Church Street from 8 pm, and most flyovers were shut overnight.",
+    "Plan how you'll get home before you leave. Cabs get hard to find after midnight, and police check for drink-driving across the city."
+   ]
   },
   {
    "id": "chitra-santhe-2027",
@@ -2579,14 +2780,14 @@
    "color": "#AD1457",
    "from": "2027-01-03",
    "to": "2027-01-03",
-   "status": "expected",
+   "status": "confirmed",
    "days": [
     {
      "date": "2027-01-03",
-     "label": "Chitra Santhe (expected)"
+     "label": "Chitra Santhe"
     }
    ],
-   "about": "A one-day open-air art fair run by Karnataka Chitrakala Parishath. About 1,500 artists from around 22 states set up stalls along Kumara Krupa Road, which is closed to traffic, and lakhs of visitors browse and buy art directly from them.",
+   "about": "The 24th edition of a one-day open-air art fair run by Karnataka Chitrakala Parishath. About 1,500 artists from around 22 states set up stalls along Kumara Krupa Road, which is closed to traffic, and lakhs of visitors browse and buy art directly from them.",
    "teaser": "About 1,500 artists line Kumara Krupa Road for one day: browse and buy art straight from them.",
    "keywords": [
     "chitra santhe",
@@ -2604,13 +2805,18 @@
    ],
    "sources": [
     {
-     "name": "Dates: thesouthfirst.com",
-     "url": "https://thesouthfirst.com/featured/streaming-street-art-bengalurus-flagship-art-fair-chithra-santhe-to-honour-indias-space-scientists-this-year",
-     "date": "2026-10-10"
+     "name": "The organiser",
+     "url": "https://www.chitrasanthe.in",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Travel Twosome",
+     "url": "https://traveltwosome.com/india-scrapbook-chitra-santhe/",
+     "date": "2026-12-08"
     }
    ],
-   "dateNote": "NOT ANNOUNCED as of 10 Oct 2026. The official site (chitrasanthe.in) still showed only the 23rd edition (4 Jan 2026) and was under maintenance when re-checked. Recent editions were held on the first Sunday of January: 21st on Sun 7 Jan 2024, 22nd on Sun 5 Jan 2025, 23rd on Sun 4 Jan 2026. That makes Sun 3 Jan 2027 the expected date. Sources: https://thesouthfirst.com/featured/streaming-street-art-bengalurus-flagship-art-fair-chithra-santhe-to-honour-indias-space-scientists-this-year ; https://www.deccanherald.com/india/karnataka/chitra-santhe-on-jan-5-artists-can-submit-entries-by-nov-30-2-3273714 ; https://www.latestly.com/india/news/chitra-santhe-2026-in-bengaluru-bmtc-announces-special-feeder-buses-for-event-organised-by-karnataka-chitrakala-parishath-check-routes-fares-and-traffic-curbs-7262199.html/amp",
-   "checked": "2026-10-10",
+   "dateNote": "Confirmed: the 24th edition is on Sunday 3 January 2027, according to the organiser's site as reported by Travel Twosome and others in December 2026. Visitor timings for 2027 weren't published when checked on 22 Dec 2026.",
+   "checked": "2026-12-22",
    "places": [
     {
      "id": "karnataka-chitrakala-parishath-campus",
@@ -2624,11 +2830,11 @@
       8,
       20
      ],
-     "hoursText": "8 am-8 pm (2026)",
+     "hoursText": "8 am to 8 pm last year",
      "about": "Organiser's campus and galleries. In 2026 it hosted a themed exhibition alongside the fair",
      "u": "https://caleidoscope.in/art-culture/chitrasanthe-2026",
      "src": "caleidoscope.in",
-     "checked": "2026-10-10",
+     "checked": "2026-12-22",
      "year_of_info": 2026
     },
     {
@@ -2648,7 +2854,7 @@
      "about": "About 1 km of artists' stalls: paintings, prints, sculpture and crafts",
      "u": "https://www.deccanherald.com/india/karnataka/bengaluru/chitra-santhe-2026-check-traffic-curbs-on-bengalurus-kumara-krupa-road-3850396",
      "src": "deccanherald.com",
-     "checked": "2026-10-10",
+     "checked": "2026-12-22",
      "year_of_info": 2026
     },
     {
@@ -2805,6 +3011,180 @@
    ]
   },
   {
+   "id": "blr-hubba-2027",
+   "name": "BLR Hubba",
+   "chip": "Festival: BLR Hubba",
+   "color": "#C2185B",
+   "from": "2027-01-15",
+   "to": "2027-01-24",
+   "status": "confirmed",
+   "priority": 1,
+   "keepListings": true,
+   "days": [
+    {
+     "date": "2027-01-15",
+     "label": "Opening day"
+    },
+    {
+     "date": "2027-01-16",
+     "label": "First weekend"
+    },
+    {
+     "date": "2027-01-17",
+     "label": "First weekend"
+    },
+    {
+     "date": "2027-01-23",
+     "label": "Last weekend"
+    },
+    {
+     "date": "2027-01-24",
+     "label": "Closing day"
+    }
+   ],
+   "about": "Bengaluru's ten-day city festival, now in its fourth edition: about 350 music, theatre, dance, art, food and children's events at 29 venues, many of them free.",
+   "teaser": "Ten days of music, theatre, art and food across the city, with Freedom Park at the centre.",
+   "keywords": [
+    "blr hubba",
+    "bengaluru hubba"
+   ],
+   "sources": [
+    {
+     "name": "BLR Hubba",
+     "url": "https://blrhubba.in/",
+     "date": "2026-12-22"
+    }
+   ],
+   "dateNote": "Confirmed on the organiser's site: 15 to 24 January 2027, fourth edition. Venues below are the ones its programme page named on 22 Dec 2026; check it for the day's events.",
+   "checked": "2026-12-22",
+   "places": [
+    {
+     "id": "freedom-park",
+     "t": "BLR Hubba at Freedom Park",
+     "venue": "Freedom Park",
+     "area": "Gandhi Nagar",
+     "ll": [
+      12.97747,
+      77.58215
+     ],
+     "hrs": [
+      11,
+      22
+     ],
+     "hoursText": "See the day's programme on blrhubba.in",
+     "h": 2,
+     "p": null,
+     "about": "The festival's main ground, with installations, food and events through the day",
+     "u": "https://blrhubba.in/events",
+     "src": "BLR Hubba",
+     "tags": [
+      "date",
+      "friends",
+      "solo",
+      "social",
+      "family",
+      "elders",
+      "kids"
+     ],
+     "checked": "2026-12-22",
+     "year_of_info": 2026
+    },
+    {
+     "id": "bangalore-international-centre",
+     "t": "BLR Hubba at Bangalore International Centre",
+     "venue": "Bangalore International Centre",
+     "area": "Domlur",
+     "ll": [
+      12.9603,
+      77.6416
+     ],
+     "hrs": [
+      11,
+      22
+     ],
+     "hoursText": "See the day's programme on blrhubba.in",
+     "h": 2,
+     "p": null,
+     "about": "One of this year's venues, in Domlur",
+     "u": "https://blrhubba.in/events",
+     "src": "BLR Hubba",
+     "tags": [
+      "date",
+      "friends",
+      "solo",
+      "social",
+      "family",
+      "elders",
+      "kids"
+     ],
+     "checked": "2026-12-22",
+     "year_of_info": 2026
+    },
+    {
+     "id": "sabha",
+     "t": "BLR Hubba at Sabha",
+     "venue": "Sabha Blr",
+     "area": "Kamaraj Road",
+     "ll": [
+      12.985,
+      77.605
+     ],
+     "hrs": [
+      11,
+      22
+     ],
+     "hoursText": "See the day's programme on blrhubba.in",
+     "h": 2,
+     "p": null,
+     "about": "One of this year's venues, in a restored heritage building",
+     "u": "https://blrhubba.in/events",
+     "src": "BLR Hubba",
+     "tags": [
+      "date",
+      "friends",
+      "solo",
+      "social",
+      "family",
+      "elders",
+      "kids"
+     ],
+     "checked": "2026-12-22",
+     "year_of_info": 2026
+    },
+    {
+     "id": "prestige-centre",
+     "t": "BLR Hubba at Prestige Centre for Performing Arts",
+     "venue": "Prestige Centre for Performing Arts",
+     "area": "Kanakapura Road",
+     "ll": [
+      12.887,
+      77.563
+     ],
+     "hrs": [
+      11,
+      22
+     ],
+     "hoursText": "See the day's programme on blrhubba.in",
+     "h": 2,
+     "p": null,
+     "about": "One of this year's venues, near Konanakunte Cross metro",
+     "u": "https://blrhubba.in/events",
+     "src": "BLR Hubba",
+     "tags": [
+      "date",
+      "friends",
+      "solo",
+      "social",
+      "family",
+      "elders",
+      "kids"
+     ],
+     "checked": "2026-12-22",
+     "year_of_info": 2026
+    }
+   ]
+  },
+  {
    "id": "lalbagh-republic-day-flower-show-2027",
    "name": "Lalbagh Flower Show",
    "chip": "Festival: Lalbagh Flower Show",
@@ -2840,8 +3220,8 @@
      "date": "2026-10-10"
     }
    ],
-   "dateNote": "NOT ANNOUNCED as of 10 Oct 2026 (no theme or dates yet). The Horticulture Department and Mysore Horticultural Society usually announce them in early January. The 'from' date is a placeholder based on past editions. Jan 2025 (217th): 16-26/27 Jan, theme Adikavi Maharshi Valmiki (https://newskarnataka.com/karnataka/bengaluru/maharishi-valmiki-themed-republic-day-flower-show-at-lalbagh-draws-record-crowd/27012025/). Jan 2026 (219th): 14-26 Jan, theme on K.P. Poornachandra Tejaswi (https://karnatakatourism.org/en/blogs/lalbagh-flower-show-2026).",
-   "checked": "2026-10-10",
+   "dateNote": "NOT ANNOUNCED as of 13 Dec 2026 (https://lalbaghbotanicalgarden.com/lalbagh-flower-show/) (no theme or dates yet). The Horticulture Department and Mysore Horticultural Society usually announce them in early January. The 'from' date is a placeholder based on past editions. Jan 2025 (217th): 16-26/27 Jan, theme Adikavi Maharshi Valmiki (https://newskarnataka.com/karnataka/bengaluru/maharishi-valmiki-themed-republic-day-flower-show-at-lalbagh-draws-record-crowd/27012025/). Jan 2026 (219th): 14-26 Jan, theme on K.P. Poornachandra Tejaswi (https://karnatakatourism.org/en/blogs/lalbagh-flower-show-2026).",
+   "checked": "2026-12-22",
    "places": [
     {
      "id": "lalbagh-glass-house-main-exhibit",

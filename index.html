@@ -421,15 +421,6 @@ details.addcal > summary::-webkit-details-marker { display: none; }
 .fb-status.ok { color: var(--green); }
 .fb-status.err { color: var(--gulmohar); }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-.team { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 28px; }
-@media (max-width: 560px) { .team { grid-template-columns: minmax(0, 1fr); } }
-#aboutStory { max-width: 78ch; }
-.person { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; align-items: start; }
-.person .av { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: var(--purple-soft); color: var(--purple); font-family: var(--font-display); font-weight: 800; font-size: 18px; }
-.person b { display: block; font-size: 16px; }
-.person .role { display: block; font-size: 12.5px; color: var(--muted); }
-.team .todo { margin-top: 4px; display: inline-block; }
-.person p { margin: 4px 0 0; font-size: 14px; }
 .mail { font-size: 17px; font-weight: 600; word-break: break-word; }
 .todo { font-size: 12px; color: var(--gulmohar); background: var(--gulmohar-soft); border-radius: 6px; padding: 2px 8px; align-self: flex-start; }
 /* Follow-up questions for the interests picked (and the festival's context when one is picked). */
@@ -549,28 +540,23 @@ footer details p { margin: 0 0 8px; }
     </div>
   </section>
 
-  <section class="band" id="about" aria-labelledby="aboutTitle">
+  <section class="band" id="contact" aria-labelledby="contactTitle">
     <div class="card">
-      <h3 id="aboutTitle">The people behind Plan Maadi</h3>
-      <p class="sub" id="aboutStory"></p>
-      <div class="team" id="team"></div>
-    </div>
-    <div class="card" id="contact">
-      <h3>Business enquiries</h3>
+      <h3 id="contactTitle">Business enquiries</h3>
       <p class="sub">Venues, organisers and brands: for listings, partnerships or anything else, write to us.</p>
       <div id="mails"></div>
     </div>
   </section>
 
   <footer>
-    <p id="fresh"><strong>Listings</strong> from District, HighApe, allevents and more.</p>
+    <p id="fresh"><strong>Listings</strong> refreshed every morning.</p>
     <details>
       <summary>How Plan Maadi works</summary>
       <p id="freshMore">Every listing links to the page where you book it.</p>
-      <p>Prices are the lowest ticket shown on the listing. Organisers change times and sell out, so check the listing before you go. Distances are measured along real roads, using the quickest usual route by car, and drive times follow Bengaluru's usual traffic for the hour you're travelling (rush hours from TomTom's 2025 Traffic Index). Tap Directions for live traffic in Google Maps. Constraint details (smoking areas, pets, step-free access, noise) come from venue listings and reviews; when a venue doesn't say, the plan flags it so you can call ahead. BookMyShow and most Instagram pages can't be read automatically yet, so their events only appear when they're also listed elsewhere.</p>
+      <p>Prices are the lowest ticket shown on the listing. Organisers change times and sell out, so check the listing before you go. Distances are measured along real roads, using the quickest usual route by car, and drive times follow Bengaluru's usual traffic for the hour you're travelling (rush hours from TomTom's 2025 Traffic Index). Tap Directions for live traffic in Google Maps. Constraint details (smoking areas, pets, step-free access, noise) come from venue listings and reviews; when a venue doesn't say, the plan flags it so you can call ahead. HighApe and Bangalore International Centre are read automatically every morning. Shows from other sites are added by hand, because District, BookMyShow and most Instagram pages can't be read automatically, so there's more on in the city than you'll see here.</p>
       <p class="credit">Road distances are worked out from road data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> and TomTom, via <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps</a>, under the <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener">ODbL</a>. Map tiles © OpenStreetMap contributors; routes drawn with <a href="https://project-osrm.org" target="_blank" rel="noopener">OSRM</a>.</p>
     </details>
-    <p class="foot-links"><a href="#hype">This week</a><a href="#feedback">Feedback</a><a href="#about">About us</a><a href="#contact">Business enquiries</a></p>
+    <p class="foot-links"><a href="#hype">This week</a><a href="#feedback">Feedback</a><a href="#contact">Business enquiries</a></p>
   </footer>
 </div>
 
@@ -592,13 +578,7 @@ footer details p { margin: 0 0 8px; }
     // Visitor counts by GoatCounter (free, no cookies): the site code from https://www.goatcounter.com, e.g. "planmaadi"
     goatcounter: "",
     // Business enquiries, split in two so spam bots can't read the address off the page: [{ user: "hello", domain: "example.com" }]
-    contact: [{ user: "nroy7235", domain: "gmail.com" }],
-    // The people behind Plan Maadi. A person with no name isn't shown.
-    team: [
-      { name: "Nikita Roy", role: "Co-founder", bio: "Management consultant at Accenture Strategy · IIT Delhi" },
-      { name: "Arundhati Dutta", role: "Co-founder", bio: "Management consultant at Monitor Deloitte · ISB" }
-    ],
-    story: "Finding something good to do in Bengaluru is the easy part. Planning a whole day around it isn't: the events are scattered across a dozen sites, and then there's food, distance, traffic and what everyone in the group needs. We kept doing that juggling ourselves, so we built Plan Maadi to do it for you. Tell it who's coming, what you feel like and what matters to you, and it plans the day that fits best."
+    contact: [{ user: "nroy7235", domain: "gmail.com" }]
   };
   var DEV = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
 
@@ -1416,10 +1396,13 @@ footer details p { margin: 0 0 8px; }
     plan.stops.push({ t: opts[0].tt, h: opts[0].x.h, kind: wantOut ? "Get some fresh air" : "Step inside", ev: { e: opts[0].x, date: day } });
   }
 
+  // "Book on District" for a ticketing site. A venue's or organiser's own page is somewhere to read more.
+  var TICKETS = /^(HighApe|District|BookMyShow|allevents|Fever|LBB|Playo|Splashit)$/i;
+  function linkLabel(src) { return TICKETS.test(src) ? "Book on " + src : src === "Instagram" ? "See on Instagram" : "Details from " + src; }
   function bookLink(e) {
     if (e.place) return '<a href="' + esc(e.u) + '" target="_blank" rel="noopener">Open in Google Maps</a>';
     if (e.fest) return e.u ? '<a href="' + esc(e.u) + '" target="_blank" rel="noopener">Details</a>' : "";
-    return '<a href="' + esc(e.u) + '" target="_blank" rel="noopener" data-track="book">' + (e.src === "Instagram" ? "See on Instagram" : "Book on " + esc(e.src)) + "</a>";
+    return '<a href="' + esc(e.u) + '" target="_blank" rel="noopener" data-track="book">' + esc(linkLabel(e.src)) + "</a>";
   }
   function mapLink(q) { return '<a href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q + ", Bengaluru") + '" target="_blank" rel="noopener">Map</a>'; }
 
@@ -1988,7 +1971,7 @@ footer details p { margin: 0 0 8px; }
         f.teaser || x.n + " places and events on the planner this week", '<span class="price">Only on these days</span>' + plan);
       var tm = /\d/.test(e.time) ? " · " + e.time.split(",")[0] : "";
       return card(likeOf[e.cat], dayName(x.d) + tm, e.t, e.venue + (e.area && e.area !== e.venue ? ", " + e.area : ""),
-        '<span class="price">' + price(e.p) + '</span><a href="' + esc(e.u) + '" target="_blank" rel="noopener" data-track="hype-book">Book on ' + esc(e.src) + "</a>" + plan);
+        '<span class="price">' + price(e.p) + '</span><a href="' + esc(e.u) + '" target="_blank" rel="noopener" data-track="hype-book">' + esc(linkLabel(e.src)) + "</a>" + plan);
     }).join("");
     Array.prototype.forEach.call(box.querySelectorAll("[data-day]"), function (btn) {
       btn.onclick = function () {
@@ -2030,24 +2013,14 @@ footer details p { margin: 0 0 8px; }
     });
   }
 
-  // ---------- About us and business enquiries, from CONFIG. Anything missing is left off the live site.
-  function renderAbout() {
-    function todo(t) { return DEV ? '<span class="todo">' + t + "</span>" : ""; }
-    var team = CONFIG.team.filter(function (m) { return m.name; }), mails = CONFIG.contact.filter(function (c) { return c.user && c.domain; });
-    var story = document.getElementById("aboutStory");
-    story.textContent = CONFIG.story; story.hidden = !CONFIG.story;
-    document.getElementById("team").innerHTML = team.map(function (m) {
-      var ini = m.name.split(/\s+/).map(function (w) { return w.charAt(0); }).join("").slice(0, 2).toUpperCase();
-      return '<div class="person"><span class="av" aria-hidden="true">' + esc(ini) + "</span><div><b>" + esc(m.name) + '</b><span class="role">' + esc(m.role || "") + "</span>" + (m.bio ? "<p>" + esc(m.bio) + "</p>" : todo("Add a one-line bio in CONFIG.team")) + "</div></div>";
-    }).join("") + (CONFIG.team.length > team.length ? todo("Add your co-founder's name and bio in CONFIG.team") : "") + (CONFIG.story ? "" : todo("Add a short story in CONFIG.story: why you started Plan Maadi"));
+  // ---------- Business enquiries, from CONFIG. Left off the live site if there's no address.
+  function renderContact() {
+    var mails = CONFIG.contact.filter(function (c) { return c.user && c.domain; }), contact = document.getElementById("contact");
     document.getElementById("mails").innerHTML = mails.length ? mails.map(function (c) {
       var a = c.user + "@" + c.domain;
       return '<a class="mail" href="mailto:' + esc(a) + "?subject=" + encodeURIComponent("Business enquiry via Plan Maadi") + '">' + esc(a) + "</a>";
-    }).join("<br>") : todo("Add your business email address in CONFIG.contact");
-    var aboutCard = document.getElementById("aboutTitle").parentNode, contact = document.getElementById("contact");
-    aboutCard.hidden = !team.length && !DEV; contact.hidden = !mails.length && !DEV;
-    document.getElementById("about").hidden = aboutCard.hidden && contact.hidden;
-    document.querySelector('.foot-links a[href="#about"]').hidden = aboutCard.hidden;
+    }).join("<br>") : '<span class="todo">Add your business email address in CONFIG.contact</span>';
+    contact.hidden = !mails.length && !DEV;
     document.querySelector('.foot-links a[href="#contact"]').hidden = contact.hidden;
   }
 
@@ -2087,7 +2060,8 @@ footer details p { margin: 0 0 8px; }
       var COMMON = /^(the|of|at|and|for|in|sri|shri|shree|maha|durga|puja|pujo|durgotsav|durgotsab|durgotsob|sharod|utsav|festival|celebration|bangalore|bengaluru|\d+(st|nd|rd|th)?|20\d\d)$/;
       function words(s) { return (s || "").toLowerCase().split(/[^a-z0-9]+/).filter(function (w) { return w.length > 2 && !COMMON.test(w); }); }
       function shares(a, b) { return a.some(function (w) { return b.indexOf(w) > -1; }); }
-      DATA.events.forEach(function (e) {
+      // Not for festivals marked "keepListings": every Christmas party shares the word "Christmas" with the Christmas market.
+      if (!f.keepListings) DATA.events.forEach(function (e) {
         if (e.alsoCat !== cat || !e.ll) return;
         var tw = words(e.t);
         if (f.list.some(function (x) {
@@ -2100,6 +2074,8 @@ footer details p { margin: 0 0 8px; }
     });
     // An interest a festival has taken in (e.g. "Navratri and garba") steps aside while the festival's is showing.
     var claimed = {};
+    // Garba nights are only offered while there are some to go to.
+    if (!DATA.events.some(function (e) { return e.cat === "navratri"; })) claimed.navratri = 1;
     FESTS.forEach(function (f) { if (f.shown) (f.cats || []).forEach(function (c) { claimed[c] = 1; }); });
     Q.like = Q.like.filter(function (o) { return /^fest-|^general$/.test(o[0]) || !(LIKE_CATS[o[0]] || []).every(function (c) { return claimed[c]; }); });
   }
@@ -2412,8 +2388,9 @@ footer details p { margin: 0 0 8px; }
     var u = parseDate(data.updated);
     // Count what's still on from today: not listings that have ended, festival venues or listings hidden as duplicates.
     var onNow = data.events.filter(function (e) { return !e.fest && !e.hide && e.dates.some(function (d) { return WIN.indexOf(d) > -1; }); }).length;
-    document.getElementById("fresh").innerHTML = "<strong>" + onNow + " events</strong> from District, HighApe, allevents and more · collected " + u.toLocaleDateString("en-IN", { day: "numeric", month: "short" }) + " · covering " + fmt(WIN[0]) + " to " + fmt(WIN[WIN.length - 1]);
-    document.getElementById("freshMore").textContent = "Events come from " + (data.sources || []).join(", ").replace(/, ([^,]*)$/, " and $1") + ". Date ideas come from Explore Bangalore and Splashit; lakes, parks, sights and cafés are our own picks. Every listing links to the page where you book it.";
+    var from = data.sources || [];
+    document.getElementById("fresh").innerHTML = "<strong>" + onNow + " events</strong> from " + esc(from.slice(0, 2).join(", ")) + (from.length > 2 ? " and more" : "") + " · updated " + u.toLocaleDateString("en-IN", { day: "numeric", month: "short" }) + " · covering " + fmt(WIN[0]) + " to " + fmt(WIN[WIN.length - 1]);
+    document.getElementById("freshMore").textContent = "Events come from " + from.join(", ").replace(/, ([^,]*)$/, " and $1") + ". Date ideas come from Explore Bangalore and Splashit; lakes, parks, sights and cafés are our own picks. Every listing links to the page where you can book it or read more.";
 
     form.addEventListener("change", function (ev) {
       var t = ev.target;
@@ -2496,7 +2473,7 @@ footer details p { margin: 0 0 8px; }
     render();
     renderHype();
     wireForms();
-    renderAbout();
+    renderContact();
     // On phones the plan sits below the questions, so a shortcut goes straight to it.
     if (fromShortcut && window.matchMedia && matchMedia("(max-width: 920px)").matches) planEl.scrollIntoView({ block: "start" });
   }

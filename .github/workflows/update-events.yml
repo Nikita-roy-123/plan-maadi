@@ -1,0 +1,52 @@
+name: Update the listings
+
+on:
+  schedule:
+    - cron: "40 22 * * *"      # 4:10 am in Bengaluru, every day
+  workflow_dispatch:           # or whenever you press "Run workflow"
+
+permissions:
+  contents: write              # to save the new listings
+  pages: write                 # to republish the site
+
+concurrency: update-listings
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Collect today's listings
+        id: collect
+        continue-on-error: true
+        run: python3 updater/collect.py
+
+      - name: Build events.json
+        run: python3 updater/build.py
+
+      - name: Save what changed
+        id: save
+        run: |
+          git add events.json updater/cache
+          if git diff --cached --quiet; then echo "Nothing new today."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Listings for $(TZ=Asia/Kolkata date '+%-d %B %Y')"
+          git pull --rebase
+          git push
+          echo "changed=yes" >> "$GITHUB_OUTPUT"
+
+      # GitHub doesn't rebuild the site for commits made by a workflow, so ask for it.
+      - name: Republish the site
+        if: steps.save.outputs.changed == 'yes'
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Say so if a source couldn't be read
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::HighApe couldn't be read today. The site still has its last good listings."
+          exit 1
