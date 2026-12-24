@@ -1,18 +1,6 @@
 {
-"collected": "2026-12-23",
+"collected": "2026-12-24",
 "events": [
-{
-"title": "Vāhini",
-"url": "https://bangaloreinternationalcentre.org/event/vahini/",
-"start": "2026-12-23 19:00",
-"end": "2026-12-23 20:00",
-"cost": "",
-"kinds": [
-"Dance",
-"Performing Arts"
-],
-"venue": "Bangalore International Centre"
-},
 {
 "title": "Afterlives of Bach: Tracking His Influence Down to the Present Day",
 "url": "https://bangaloreinternationalcentre.org/event/afterlives-of-bach-tracking-his-influence-down-to-the-present-day/",
@@ -77,7 +65,7 @@
 "title": "Small Spaces, Shared Lives",
 "url": "https://bangaloreinternationalcentre.org/event/small-spaces-shared-lives/",
 "start": "2027-01-08 18:30",
-"end": "2027-01-08 20:00",
+"end": "2027-01-08 20:15",
 "cost": "",
 "kinds": [
 "Health &amp; Wellness",
@@ -108,6 +96,15 @@
 "Science",
 "Society"
 ],
+"venue": "Bangalore International Centre"
+},
+{
+"title": "Monsters in Stone",
+"url": "https://bangaloreinternationalcentre.org/event/monsters-in-stone/",
+"start": "2027-01-10 11:00",
+"end": "2027-01-10 12:30",
+"cost": "",
+"kinds": [],
 "venue": "Bangalore International Centre"
 },
 {
