@@ -1,5 +1,5 @@
 {
-"collected": "2026-12-24",
+"collected": "2026-12-25",
 "events": [
 {
 "title": "Afterlives of Bach: Tracking His Influence Down to the Present Day",
@@ -104,7 +104,11 @@
 "start": "2027-01-10 11:00",
 "end": "2027-01-10 12:30",
 "cost": "",
-"kinds": [],
+"kinds": [
+"Around the World in 50 Sundays",
+"Heritage",
+"History"
+],
 "venue": "Bangalore International Centre"
 },
 {
