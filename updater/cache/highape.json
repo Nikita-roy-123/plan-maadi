@@ -1,5 +1,5 @@
 {
-"collected": "2026-12-25",
+"collected": "2026-12-26",
 "events": {
 "2027-new-year-eve-79my33ijnb": {
 "checked": "2026-12-22",
@@ -38,7 +38,7 @@
 "title": "Euphoria 2027 – Exclusive New Year Celebration",
 "url": "https://highape.com/bangalore/events/2027-new-year-eve-79my33ijnb",
 "venue": "153 Biere Street",
-"views": 1197
+"views": 1296
 },
 "2027-new-year-tamil-music-gxbbmocacv": {
 "checked": "2026-12-22",
@@ -73,7 +73,7 @@
 "title": "Kollywood Takeover 2027 – Namma Vibes",
 "url": "https://highape.com/bangalore/events/2027-new-year-tamil-music-gxbbmocacv",
 "venue": "GToxe (The Premium Rooftop Vibe)",
-"views": 353
+"views": 404
 },
 "2027-nye-celebration-non-stop-dj-night-6biyjldk9s": {
 "checked": "2026-12-22",
@@ -107,7 +107,7 @@
 "title": "NEW YEAR PARTY 2027 Celebration: Non-Stop DJ Night",
 "url": "https://highape.com/bangalore/events/2027-nye-celebration-non-stop-dj-night-6biyjldk9s",
 "venue": "Toca Koramangala",
-"views": 516
+"views": 547
 },
 "2027-takeover-nye-party-celebration-dj-non-stop-dj-vinay-music-lzkstk6hed": {
 "checked": "2026-12-22",
@@ -139,7 +139,7 @@
 "title": "The 2027 Takeover – NYE Party ft. DJ Vinay Music",
 "url": "https://highape.com/bangalore/events/2027-takeover-nye-party-celebration-dj-non-stop-dj-vinay-music-lzkstk6hed",
 "venue": "Toca Brigade",
-"views": 211
+"views": 221
 },
 "21st-amendment-new-year-s-eve-2027-the-grand-countdown-r838p4hemy": {
 "checked": "2026-12-22",
@@ -175,7 +175,7 @@
 "title": "21st Amendment New Year’s Eve 2027 – The Grand Countdown",
 "url": "https://highape.com/bangalore/events/21st-amendment-new-year-s-eve-2027-the-grand-countdown-r838p4hemy",
 "venue": "21st Amendment Gastrobar Indiranagar",
-"views": 179
+"views": 196
 },
 "3-new-year-s-eve-dinner-layla-95422m6n3s": {
 "checked": "2026-12-25",
@@ -213,10 +213,10 @@
 "title": "Layla New Year's Eve 2027 – Rooftop Dining & Live Music",
 "url": "https://highape.com/bangalore/events/3-new-year-s-eve-dinner-layla-95422m6n3s",
 "venue": "Layla – An Indian -Terranean Love Story",
-"views": 7
+"views": 16
 },
 "6-days-andaman-tour-package-with-neil-xmas-new-year-xy8vwncj9z": {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "days": 1,
 "lat": null,
 "lng": null,
@@ -244,7 +244,7 @@
 "title": "6 Days Andaman Tour Package With Neil ( Xmas & New Year)",
 "url": "https://highape.com/bangalore/events/6-days-andaman-tour-package-with-neil-xmas-new-year-xy8vwncj9z",
 "venue": "Andaman and Nicobar Islands",
-"views": 240
+"views": 241
 },
 "a-december-to-remember-ft-kevu-at-skyye-ag2y68g5zp": {
 "checked": "2026-12-24",
@@ -278,7 +278,7 @@
 "title": "A December To Remember ft Kevu at Skyye",
 "url": "https://highape.com/bangalore/events/a-december-to-remember-ft-kevu-at-skyye-ag2y68g5zp",
 "venue": "Skyye",
-"views": 10
+"views": 23
 },
 "a-festival-2027-biggest-open-air-nye-celebration-0icwihpqnm": {
 "checked": "2026-12-22",
@@ -316,40 +316,7 @@
 "title": "A Festival 2027 – Biggest Open-Air NYE Celebration",
 "url": "https://highape.com/bangalore/events/a-festival-2027-biggest-open-air-nye-celebration-0icwihpqnm",
 "venue": "Builders' NGV Club",
-"views": 262
-},
-"a-very-lucky-christmas-47vgnbogd9": {
-"checked": "2026-12-24",
-"days": 1,
-"lat": "12.861546",
-"lng": "77.777535",
-"locality": "Sarjapura",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-25T23:59"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"Aditya Verma",
-"bangalore",
-"christmas",
-"christmas2026",
-"Food & Drinks",
-"Guestlist",
-"Lucky Bastard",
-"Lucky Bastard Brewhouse and Kitchen",
-"Regional Music",
-"Sarjapura"
-],
-"times": 1,
-"title": "A Very Lucky Christmas",
-"url": "https://highape.com/bangalore/events/a-very-lucky-christmas-47vgnbogd9",
-"venue": "Lucky Bastard Brewhouse and Kitchen",
-"views": 10
+"views": 290
 },
 "abv-s-christmas-new-year-gala-brunch-nd25a0nuzz": {
 "checked": "2026-12-22",
@@ -385,10 +352,10 @@
 "Whitefield"
 ],
 "times": 1,
-"title": "ABV's Christmas & New Year Gala Brunch",
+"title": "ABV's New Year Gala Brunch",
 "url": "https://highape.com/bangalore/events/abv-s-christmas-new-year-gala-brunch-nd25a0nuzz",
 "venue": "ABV - Artisanal Bier Village",
-"views": 64
+"views": 81
 },
 "abv-s-nye-2027-countdown-on-the-dance-floor-oap9ooly04": {
 "checked": "2026-12-22",
@@ -425,7 +392,7 @@
 "title": "The Pallet Club NYE 2027 – Countdown On The Dance Floor",
 "url": "https://highape.com/bangalore/events/abv-s-nye-2027-countdown-on-the-dance-floor-oap9ooly04",
 "venue": "Pallet By ABV  - Artisnal Bier Village",
-"views": 39
+"views": 51
 },
 "abv-s-nye-2027-countdown-under-the-stars-9h037q8jy7": {
 "checked": "2026-12-22",
@@ -463,7 +430,7 @@
 "title": " ABV's NYE 2027 – Countdown Under The Stars",
 "url": "https://highape.com/bangalore/events/abv-s-nye-2027-countdown-under-the-stars-9h037q8jy7",
 "venue": "ABV - Artisanal Bier Village",
-"views": 52
+"views": 58
 },
 "abv-waterfront-nye-2027-countdown-party-i4gnf7q8c4": {
 "checked": "2026-12-22",
@@ -500,7 +467,7 @@
 "title": "ABV Waterfront NYE 2027 Countdown Party",
 "url": "https://highape.com/bangalore/events/abv-waterfront-nye-2027-countdown-party-i4gnf7q8c4",
 "venue": "ABV - Artisanal Bier Village",
-"views": 177
+"views": 213
 },
 "adiyogi-and-lepakshi-temple-one-day-trip-from-bangalore-by-e2e-6pyv8vzfcc": {
 "checked": "2026-12-22",
@@ -534,7 +501,7 @@
 "title": "Adiyogi and Lepakshi Temple One Day Trip By e2e",
 "url": "https://highape.com/bangalore/events/adiyogi-and-lepakshi-temple-one-day-trip-from-bangalore-by-e2e-6pyv8vzfcc",
 "venue": "Chikkaballapur",
-"views": 156
+"views": 160
 },
 "adiyogi-one-day-trip-by-e2e-kxj5mhf0ii": {
 "checked": "2026-12-22",
@@ -567,7 +534,7 @@
 "title": "Adiyogi One Day Trip By e2e",
 "url": "https://highape.com/bangalore/events/adiyogi-one-day-trip-by-e2e-kxj5mhf0ii",
 "venue": "Nandi Hills Karnataka",
-"views": 136
+"views": 139
 },
 "after-the-eve-r95r2dve89": {
 "checked": "2026-12-24",
@@ -606,7 +573,7 @@
 "title": "After The Eve – New Year Carnival 2027",
 "url": "https://highape.com/bangalore/events/after-the-eve-r95r2dve89",
 "venue": "The Green Pearl",
-"views": 79
+"views": 87
 },
 "airwave-rooftop-biggest-nye-2027-party-dz05owphxh": {
 "checked": "2026-12-22",
@@ -638,7 +605,7 @@
 "title": "Airware Rooftop – Biggest NYE 2027 Party",
 "url": "https://highape.com/bangalore/events/airwave-rooftop-biggest-nye-2027-party-dz05owphxh",
 "venue": "Hungry Hippie",
-"views": 416
+"views": 432
 },
 "akari-lamp-making-workshop-m6khcjogus": {
 "checked": "2026-12-22",
@@ -670,7 +637,7 @@
 "title": "Akari Lamp Making Workshop",
 "url": "https://highape.com/bangalore/events/akari-lamp-making-workshop-m6khcjogus",
 "venue": "Pinball",
-"views": 196
+"views": 230
 },
 "all-that-glitters-nye-2027-jn6xu75fsr": {
 "checked": "2026-12-22",
@@ -703,7 +670,7 @@
 "title": "All That Glitters NYE 2027",
 "url": "https://highape.com/bangalore/events/all-that-glitters-nye-2027-jn6xu75fsr",
 "venue": "The Bier Library Brewery & Kitchen, Koramangala",
-"views": 456
+"views": 487
 },
 "antharagange-trek-3lkzpesf1v": {
 "checked": "2026-12-22",
@@ -738,10 +705,10 @@
 "title": "Antharagange Trek By e2e",
 "url": "https://highape.com/bangalore/events/antharagange-trek-3lkzpesf1v",
 "venue": "Antharagange Trekking Starting Point",
-"views": 210
+"views": 216
 },
 "art-of-life-festival-christmas-edition-5fpd7ntkf1": {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "days": 1,
 "lat": "10.305667",
 "lng": "77.511194",
@@ -770,7 +737,7 @@
 "title": "Art of Life: A Christmas Gathering by Home of Khala",
 "url": "https://highape.com/bangalore/events/art-of-life-festival-christmas-edition-5fpd7ntkf1",
 "venue": "Spice valley camp car park",
-"views": 74
+"views": 76
 },
 "ascend-2027-nye-at-the-golden-circle-sarjapur-ylooy9rwa4": {
 "checked": "2026-12-22",
@@ -802,7 +769,7 @@
 "title": "Ascend 2027 - NYE at The Golden Circle",
 "url": "https://highape.com/bangalore/events/ascend-2027-nye-at-the-golden-circle-sarjapur-ylooy9rwa4",
 "venue": "The Golden Circle Brewery",
-"views": 454
+"views": 477
 },
 "atlantis-experience-nye-2027-ft-le-klown-teefla-upt1uubkwn": {
 "checked": "2026-12-25",
@@ -840,7 +807,7 @@
 "title": "The Other Side 2027 – NYE Ft Le Klown & Teefla ",
 "url": "https://highape.com/bangalore/events/atlantis-experience-nye-2027-ft-le-klown-teefla-upt1uubkwn",
 "venue": "Atlantis",
-"views": 7
+"views": 23
 },
 "atlantis-nye-2027-open-sky-a-night-beyond-imagination-g8gpzw40mc": {
 "checked": "2026-12-22",
@@ -882,7 +849,7 @@
 "title": "Atlantic 2027 – Biggest Open Air Poolside NYE",
 "url": "https://highape.com/bangalore/events/atlantis-nye-2027-open-sky-a-night-beyond-imagination-g8gpzw40mc",
 "venue": "Bhagini Icon Premier Hotel",
-"views": 1097
+"views": 1240
 },
 "aura-2027-new-year-eve-at-courtyard-by-marriott-bellandur-iqx21u1bm0": {
 "checked": "2026-12-22",
@@ -920,7 +887,7 @@
 "title": "AURA 2027 New Year Eve at Courtyard By Marriott, Bellandur",
 "url": "https://highape.com/bangalore/events/aura-2027-new-year-eve-at-courtyard-by-marriott-bellandur-iqx21u1bm0",
 "venue": "Courtyard by Marriott Bengaluru Outer Ring Road",
-"views": 2215
+"views": 2274
 },
 "aurora-27-lantern-festival-p7nqizqxlb": {
 "checked": "2026-12-22",
@@ -953,10 +920,10 @@
 "title": "Aurora ’27 – Lantern Festival",
 "url": "https://highape.com/bangalore/events/aurora-27-lantern-festival-p7nqizqxlb",
 "venue": "Mugabu Sports",
-"views": 66
+"views": 72
 },
 "best-of-spiti-valley-xmas-and-new-year-special-tour-jg0gvlbdmg": {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "days": 1,
 "lat": "31.104829",
 "lng": "77.173390",
@@ -983,7 +950,7 @@
 "title": "Best of Spiti Valley - Xmas and New Year Special Tour",
 "url": "https://highape.com/bangalore/events/best-of-spiti-valley-xmas-and-new-year-special-tour-jg0gvlbdmg",
 "venue": "Spiti Valley",
-"views": 177
+"views": 178
 },
 "beyond-41-north-new-year-eve-2650m75y7w": {
 "checked": "2026-12-22",
@@ -1021,7 +988,7 @@
 "title": "BEYOND 41° – New Year’s Eve 2027",
 "url": "https://highape.com/bangalore/events/beyond-41-north-new-year-eve-2650m75y7w",
 "venue": "Era by Masterpiece",
-"views": 44
+"views": 175
 },
 "beyond-midnight-2027-new-year-rooftop-party-cpebgvalh8": {
 "checked": "2026-12-22",
@@ -1052,7 +1019,7 @@
 "title": "Beyond Midnight 2027 – New Year’s Eve Rooftop Party",
 "url": "https://highape.com/bangalore/events/beyond-midnight-2027-new-year-rooftop-party-cpebgvalh8",
 "venue": "SkyDeck by Sherlock's",
-"views": 473
+"views": 485
 },
 "bierloft-midnight-royale-2027-v8mjlx2bm3": {
 "checked": "2026-12-22",
@@ -1090,7 +1057,7 @@
 "title": "Bierloft Midnight Royale 2027",
 "url": "https://highape.com/bangalore/events/bierloft-midnight-royale-2027-v8mjlx2bm3",
 "venue": "Bier Loft Brewing Company",
-"views": 125
+"views": 145
 },
 "big-bollywood-punjabi-night-at-badmaash-kormangala-kwwf4374da": {
 "checked": "2026-12-22",
@@ -1123,46 +1090,7 @@
 "title": "Big Bollywood Punjabi Night At Badmaash Kormangala",
 "url": "https://highape.com/bangalore/events/big-bollywood-punjabi-night-at-badmaash-kormangala-kwwf4374da",
 "venue": "Badmaash Koramangala",
-"views": 1095
-},
-"biggest-christmas-eve-celebration-zq1awq80up": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.969320",
-"lng": "77.638909",
-"locality": "Indiranagar",
-"min_price": 199,
-"price": "₹199",
-"slots": [
-[
-"2026-12-24T20:00",
-"2026-12-25T01:30"
-],
-[
-"2026-12-25T20:00",
-"2026-12-26T01:30"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"bangalore",
-"christmas",
-"commercial",
-"dj harry",
-"dj night",
-"dj nuthan",
-"Indiranagar",
-"offers",
-"Regional Music",
-"Sky High Entertainment",
-"ticketed",
-"VapourPub and Brewery"
-],
-"times": 1,
-"title": "Biggest Christmas Eve Celebration",
-"url": "https://highape.com/bangalore/events/biggest-christmas-eve-celebration-zq1awq80up",
-"venue": "VapourPub and Brewery",
-"views": 193
+"views": 1106
 },
 "biggest-open-air-new-year-eve-party-2027-rooftop-arena-ys2mnwf5oz": {
 "checked": "2026-12-22",
@@ -1201,7 +1129,7 @@
 "title": "Biggest Open Air New Year Eve Party 2027 | Rooftop Arena ",
 "url": "https://highape.com/bangalore/events/biggest-open-air-new-year-eve-party-2027-rooftop-arena-ys2mnwf5oz",
 "venue": "Bhagini Icon Premier Hotel",
-"views": 90
+"views": 110
 },
 "biggest-open-air-new-year-eve-party-concert-2027-5ibby47cbf": {
 "checked": "2026-12-22",
@@ -1233,7 +1161,7 @@
 "title": "Biggest Open Air New Year Eve Party Concert 2027",
 "url": "https://highape.com/bangalore/events/biggest-open-air-new-year-eve-party-concert-2027-5ibby47cbf",
 "venue": "Sundown Pub",
-"views": 108
+"views": 122
 },
 "biggest-open-air-new-year-party-2027-euphoria-88a0qkt0pq": {
 "checked": "2026-12-22",
@@ -1272,7 +1200,7 @@
 "title": "Biggest Open Air New Year Party 2027 - Euphoria",
 "url": "https://highape.com/bangalore/events/biggest-open-air-new-year-party-2027-euphoria-88a0qkt0pq",
 "venue": "Publik",
-"views": 175
+"views": 203
 },
 "biggest-open-air-poolside-rooftop-nye-party-2027-or7fwilsts": {
 "checked": "2026-12-22",
@@ -1314,7 +1242,7 @@
 "title": "Biggest Open-Air Poolside Rooftop NYE Party 2027",
 "url": "https://highape.com/bangalore/events/biggest-open-air-poolside-rooftop-nye-party-2027-or7fwilsts",
 "venue": "Black Velvet Bar",
-"views": 129
+"views": 156
 },
 "biggest-open-sky-new-year-eve-party-2027-4wx8pehwvu": {
 "checked": "2026-12-22",
@@ -1347,7 +1275,7 @@
 "title": "Biggest Open Sky New Year Eve Party 2027",
 "url": "https://highape.com/bangalore/events/biggest-open-sky-new-year-eve-party-2027-4wx8pehwvu",
 "venue": "Biriyani by Nativity",
-"views": 38
+"views": 40
 },
 "biggest-south-indian-dj-night-at-vapour-pub-indiranagar-g3ri9mdajj": {
 "checked": "2026-12-22",
@@ -1378,7 +1306,7 @@
 "title": "Biggest South Indian DJ Night At Vapour Pub Indiranagar",
 "url": "https://highape.com/bangalore/events/biggest-south-indian-dj-night-at-vapour-pub-indiranagar-g3ri9mdajj",
 "venue": "VapourPub and Brewery",
-"views": 1830
+"views": 1853
 },
 "billionaires-night-28ltdtyn6p": {
 "checked": "2026-12-24",
@@ -1411,7 +1339,7 @@
 "title": "Billionaires Night",
 "url": "https://highape.com/bangalore/events/billionaires-night-28ltdtyn6p",
 "venue": "Bombay Adda",
-"views": 7
+"views": 25
 },
 "block-buster-saturday-night-hydra-club-cw2f19n2ih": {
 "checked": "2026-12-22",
@@ -1445,7 +1373,7 @@
 "title": "Block Buster Saturday Night - Hydra Club",
 "url": "https://highape.com/bangalore/events/block-buster-saturday-night-hydra-club-cw2f19n2ih",
 "venue": "Hydra Club & Kitchen",
-"views": 1111
+"views": 1116
 },
 "blockbuster-2027-new-year-s-eve-ft-ruhi-nolimmits-lounge-hlw04kq359": {
 "checked": "2026-12-22",
@@ -1480,7 +1408,7 @@
 "title": "Blockbuster 2027 New Year’s Eve Ft Ruhi | Nolimmits Lounge",
 "url": "https://highape.com/bangalore/events/blockbuster-2027-new-year-s-eve-ft-ruhi-nolimmits-lounge-hlw04kq359",
 "venue": "NoLimmits Lounge and Club",
-"views": 469
+"views": 492
 },
 "blurred-nye-2027-koramangala-s-biggest-new-year-party-h1w1a69yft": {
 "checked": "2026-12-24",
@@ -1518,7 +1446,7 @@
 "title": "Blurred NYE 2027 – Koramangala’s Biggest New Year Party",
 "url": "https://highape.com/bangalore/events/blurred-nye-2027-koramangala-s-biggest-new-year-party-h1w1a69yft",
 "venue": "BLURRED",
-"views": 34
+"views": 52
 },
 "bolly-budhwar-at-ginza-koramangala-ecssna9xgy": {
 "checked": "2026-12-22",
@@ -1596,7 +1524,7 @@
 "title": "BollyHolly Night",
 "url": "https://highape.com/bangalore/events/bollyholly-night-392dsn05d8",
 "venue": "GNOME",
-"views": 103
+"views": 104
 },
 "bollywood-beyond-w9arpdib4v": {
 "checked": "2026-12-24",
@@ -1633,11 +1561,11 @@
 "title": "Bollywood & Beyond ",
 "url": "https://highape.com/bangalore/events/bollywood-beyond-w9arpdib4v",
 "venue": "NoLimmits Lounge and Club",
-"views": 7
+"views": 17
 },
 "bollywood-friday-hydra-koramangala-i3vrxe30xh": {
 "checked": "2026-12-22",
-"days": 23,
+"days": 22,
 "lat": "12.934683",
 "lng": "77.614583",
 "locality": "Koramangala",
@@ -1685,7 +1613,7 @@
 "2027-02-27T01:00"
 ]
 ],
-"start": "2026-12-25T20:00:00+05:30",
+"start": "2027-01-01T20:00:00+05:30",
 "tags": [
 "bangalore",
 "Bollywood Night",
@@ -1703,6 +1631,37 @@
 "url": "https://highape.com/bangalore/events/bollywood-friday-hydra-koramangala-i3vrxe30xh",
 "venue": "Hydra Club & Kitchen",
 "views": 30
+},
+"bollywood-night-ft-dj-agasya-at-lucky-bastard-9hixdv36el": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.861546",
+"lng": "77.777535",
+"locality": "Sarjapura",
+"min_price": null,
+"price": "Free",
+"slots": [
+[
+"2026-12-26T20:00",
+"2026-12-27T01:00"
+]
+],
+"start": "2026-12-26T20:00:00+05:30",
+"tags": [
+"bangalore",
+"Bollywood Night",
+"DJ Agasya",
+"dj night",
+"Guestlist",
+"Lucky Bastard",
+"Lucky Bastard Brewhouse and Kitchen",
+"Sarjapura"
+],
+"times": 1,
+"title": "Bollywood Night ft. DJ Agasya at Lucky Bastard",
+"url": "https://highape.com/bangalore/events/bollywood-night-ft-dj-agasya-at-lucky-bastard-9hixdv36el",
+"venue": "Lucky Bastard Brewhouse and Kitchen",
+"views": 3
 },
 "bollywood-punjabi-nights-at-don-t-tell-mama-2zh5j65s4e": {
 "checked": "2026-12-22",
@@ -1756,7 +1715,7 @@
 "title": "Bollywood & Punjabi Nights at Don’t Tell Mama",
 "url": "https://highape.com/bangalore/events/bollywood-punjabi-nights-at-don-t-tell-mama-2zh5j65s4e",
 "venue": "Don't Tell Mama - Koramangala",
-"views": 613
+"views": 619
 },
 "bombay-talkies-pm5td0rozm": {
 "checked": "2026-12-24",
@@ -1792,7 +1751,7 @@
 "title": "Bombay Talkies",
 "url": "https://highape.com/bangalore/events/bombay-talkies-pm5td0rozm",
 "venue": "Bombay Adda",
-"views": 10
+"views": 14
 },
 "boxing-day-world-champion-skipster-spins-the-night-at-hod-club-8mh96mrxze": {
 "checked": "2026-12-22",
@@ -1861,7 +1820,7 @@
 "title": "Brewtopia 2027 – The Brewseum New Year’s Eve Celebration",
 "url": "https://highape.com/bangalore/events/brewtopia-2027-the-brewseum-new-year-s-eve-celebration-vjhd51yo6q",
 "venue": "The Brewseum",
-"views": 157
+"views": 170
 },
 "brigade-road-s-biggest-kannada-dj-new-year-s-party-d45ueqe4iu": {
 "checked": "2026-12-22",
@@ -1892,11 +1851,11 @@
 "title": "Brigade Road’s Biggest Kannada DJ New Year’s Party",
 "url": "https://highape.com/bangalore/events/brigade-road-s-biggest-kannada-dj-new-year-s-party-d45ueqe4iu",
 "venue": "Boche club",
-"views": 118
+"views": 125
 },
 "built-for-pure-adrenaline-play-arena-twapljs5uu": {
 "checked": "2026-12-22",
-"days": 7,
+"days": 6,
 "lat": "12.911395",
 "lng": "77.676299",
 "locality": "Valliyamma Layout",
@@ -1944,7 +1903,7 @@
 "2026-12-31T23:00"
 ]
 ],
-"start": "2026-12-25T11:00:00+05:30",
+"start": "2026-12-26T11:00:00+05:30",
 "tags": [
 "Arcades",
 "bangalore",
@@ -1961,7 +1920,7 @@
 "title": "Built For Pure Adrenaline Play Arena",
 "url": "https://highape.com/bangalore/events/built-for-pure-adrenaline-play-arena-twapljs5uu",
 "venue": "PLaY Arena",
-"views": 35
+"views": 37
 },
 "camp-connect-ts2nhmlz3m": {
 "checked": "2026-12-22",
@@ -1992,7 +1951,47 @@
 "title": "Camp & Connect",
 "url": "https://highape.com/bangalore/events/camp-connect-ts2nhmlz3m",
 "venue": "Odyssey Vibes",
-"views": 48
+"views": 55
+},
+"cheers-to-new-beginnings-2027-nye-at-spot-360-myg7d4kuj5": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.918760",
+"lng": "77.665078",
+"locality": "HSR Layout",
+"min_price": 4125,
+"price": "₹4125",
+"slots": [
+[
+"2026-12-31T19:30",
+"2027-01-01T00:30"
+]
+],
+"start": "2026-12-31T19:30:00+05:30",
+"tags": [
+" Parking Available",
+"5 Star Hotels",
+"bangalore",
+"Bollywood Night",
+"commercial",
+"dj night",
+"Double Tree suites by Hilton",
+"Exclusive Experience",
+"HSR Layout",
+"New Years Eve 2027",
+"Premium Experience",
+"Premium Parties",
+"Room Stay",
+"Spot 360, DoubleTree Suites by Hilton",
+"stags allowed",
+"ticketed",
+"Unlimited Food & Drinks"
+],
+"times": 1,
+"title": "Cheers To New Beginnings 2027 – NYE at Spot 360",
+"url": "https://highape.com/bangalore/events/cheers-to-new-beginnings-2027-nye-at-spot-360-myg7d4kuj5",
+"venue": "Spot 360, DoubleTree Suites by Hilton",
+"views": 14
 },
 "chopta-tungnath-christmas-new-year-trip-package-7k84afeiax": {
 "checked": "2026-12-22",
@@ -2029,137 +2028,11 @@
 "title": "Chopta Tungnath Christmas - New Year Trip Package",
 "url": "https://highape.com/bangalore/events/chopta-tungnath-christmas-new-year-trip-package-7k84afeiax",
 "venue": "Chopta Tungnath Chandrashila Trekking",
-"views": 158
-},
-"christmas-affair-o3465o75b4": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.933287",
-"lng": "77.613843",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T00:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"Bright Beats",
-"christmas",
-"dj night",
-"Gsuper Club",
-"Guestlist",
-"Koramangala"
-],
-"times": 1,
-"title": "Christmas Affair",
-"url": "https://highape.com/bangalore/events/christmas-affair-o3465o75b4",
-"venue": "Gsuper Club",
-"views": 25
-},
-"christmas-bash-5smd8ag3da": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "13.017194",
-"lng": "77.591947",
-"locality": "RT Nagar",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"christmas",
-"dj night",
-"Guestlist",
-"Rey Bar & Kitchen",
-"RT Nagar",
-"zaks events"
-],
-"times": 1,
-"title": "Christmas Bash",
-"url": "https://highape.com/bangalore/events/christmas-bash-5smd8ag3da",
-"venue": "Rey Bar & Kitchen",
-"views": 781
-},
-"christmas-brunch-5vmoktyzak": {
-"checked": "2026-12-24",
-"days": 1,
-"lat": "12.987198",
-"lng": "77.733147",
-"locality": "Whitefield",
-"min_price": 1944,
-"price": "₹1944",
-"slots": [
-[
-"2026-12-25T12:00",
-"2026-12-25T16:00"
-]
-],
-"start": "2026-12-25T12:00:00+05:30",
-"tags": [
-"Band Performance",
-"bangalore",
-"christmas",
-"Chronic Blue Circus",
-"Food & Drinks",
-"live performance",
-"The Creek",
-"The Den, Bengaluru",
-"ticketed",
-"Whitefield"
-],
-"times": 1,
-"title": "Christmas Brunch at The Creek",
-"url": "https://highape.com/bangalore/events/christmas-brunch-5vmoktyzak",
-"venue": "The Creek",
-"views": 36
-},
-"christmas-brunch-w6f2u154yp": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.962740",
-"lng": "77.750752",
-"locality": "Whitefield",
-"min_price": 499,
-"price": "₹499",
-"slots": [
-[
-"2026-12-25T12:00",
-"2026-12-25T16:00"
-]
-],
-"start": "2026-12-25T12:00:00+05:30",
-"tags": [
-"153 Biere Street",
-"bangalore",
-"christmas",
-"Food & Drinks",
-"Rajata Hospitality LLP",
-"SHREYOSHEE",
-"ticketed",
-"Whitefield"
-],
-"times": 1,
-"title": "Christmas Brunch",
-"url": "https://highape.com/bangalore/events/christmas-brunch-w6f2u154yp",
-"venue": "153 Biere Street",
-"views": 58
+"views": 159
 },
 "christmas-celebration-1b8omcpxy7": {
 "checked": "2026-12-22",
-"days": 4,
+"days": 3,
 "lat": "12.961330",
 "lng": "77.732488",
 "locality": "Brookefield",
@@ -2207,7 +2080,7 @@
 "2026-12-27T22:00"
 ]
 ],
-"start": "2026-12-25T13:00:00+05:30",
+"start": "2026-12-26T13:00:00+05:30",
 "tags": [
 "bangalore",
 "brookefield",
@@ -2221,11 +2094,11 @@
 "title": "Christmas Celebration",
 "url": "https://highape.com/bangalore/events/christmas-celebration-1b8omcpxy7",
 "venue": "URU (Kaavu) - Whitefield",
-"views": 20
+"views": 38
 },
 "christmas-celebration-6z0udo22lr": {
 "checked": "2026-12-22",
-"days": 4,
+"days": 3,
 "lat": "12.905783",
 "lng": "77.601162",
 "locality": "J. P. Nagar",
@@ -2269,7 +2142,7 @@
 "2026-12-31T19:00"
 ]
 ],
-"start": "2026-12-25T13:00:00+05:30",
+"start": "2026-12-26T13:00:00+05:30",
 "tags": [
 "bangalore",
 "christmas",
@@ -2283,43 +2156,11 @@
 "title": "Christmas Celebration",
 "url": "https://highape.com/bangalore/events/christmas-celebration-6z0udo22lr",
 "venue": "URU - JP Nagar",
-"views": 31
-},
-"christmas-celebration-7j9c7jyfp7": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.982548",
-"lng": "77.639208",
-"locality": "Indiranagar",
-"min_price": 699,
-"price": "₹699",
-"slots": [
-[
-"2026-12-25T13:00",
-"2026-12-25T16:00"
-]
-],
-"start": "2026-12-25T13:00:00+05:30",
-"tags": [
-"bangalore",
-"christmas",
-"Indiranagar",
-"Indoor Activities",
-"Lets Getaway",
-"pop",
-"Solbrew cafe",
-"ticketed",
-"Workshops & Classes"
-],
-"times": 1,
-"title": "Christmas Celebration: Creative Festive Workshop",
-"url": "https://highape.com/bangalore/events/christmas-celebration-7j9c7jyfp7",
-"venue": "Solbrew cafe",
-"views": 12
+"views": 36
 },
 "christmas-celebration-8ptsysjm42": {
 "checked": "2026-12-22",
-"days": 3,
+"days": 2,
 "lat": "12.974446",
 "lng": "77.606902",
 "locality": "Shanthala Nagar",
@@ -2363,7 +2204,7 @@
 "2026-12-27T22:00"
 ]
 ],
-"start": "2026-12-25T12:30:00+05:30",
+"start": "2026-12-26T12:30:00+05:30",
 "tags": [
 "bangalore",
 "CBD Central Bar District",
@@ -2379,81 +2220,11 @@
 "title": "Christmas Creative Celebration by Let’s Getaway",
 "url": "https://highape.com/bangalore/events/christmas-celebration-8ptsysjm42",
 "venue": "CBD Central Bar District",
-"views": 5
-},
-"christmas-celebration-at-publik-zfnn1tqrdx": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.929902",
-"lng": "77.685814",
-"locality": "Bellandur",
-"min_price": 100,
-"price": "₹100",
-"slots": [
-[
-"2026-12-24T19:00",
-"2026-12-25T00:30"
-],
-[
-"2026-12-25T19:00",
-"2026-12-26T00:30"
-]
-],
-"start": "2026-12-25T19:00:00+05:30",
-"tags": [
-"bangalore",
-"Bellandur",
-"Bollywood Night",
-"christmas",
-"dj night",
-"PUBLIK",
-"Shane Events",
-"ticketed"
-],
-"times": 1,
-"title": "Christmas Celebration at Publik",
-"url": "https://highape.com/bangalore/events/christmas-celebration-at-publik-zfnn1tqrdx",
-"venue": "Publik",
-"views": 6
-},
-"christmas-celebration-at-the-godown-electronic-city-scf8zu3er6": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.835950",
-"lng": "77.665078",
-"locality": "Electronic City",
-"min_price": 100,
-"price": "₹100",
-"slots": [
-[
-"2026-12-24T19:00",
-"2026-12-25T00:30"
-],
-[
-"2026-12-25T19:00",
-"2026-12-26T00:30"
-]
-],
-"start": "2026-12-25T19:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"christmas",
-"dj night",
-"Electronic City",
-"Shane Events",
-"The Godown E-City",
-"ticketed"
-],
-"times": 1,
-"title": "Christmas Celebration at The Godown – Electronic City",
-"url": "https://highape.com/bangalore/events/christmas-celebration-at-the-godown-electronic-city-scf8zu3er6",
-"venue": "The Godown E-City",
-"views": 26
+"views": 7
 },
 "christmas-celebration-hbd0042sqo": {
 "checked": "2026-12-22",
-"days": 3,
+"days": 2,
 "lat": "12.915152",
 "lng": "77.666055",
 "locality": "HSR Layout",
@@ -2497,7 +2268,7 @@
 "2026-12-27T22:00"
 ]
 ],
-"start": "2026-12-25T13:00:00+05:30",
+"start": "2026-12-26T13:00:00+05:30",
 "tags": [
 "bangalore",
 "christmas",
@@ -2512,11 +2283,11 @@
 "title": "Christmas Celebration – Creative Festive Workshops",
 "url": "https://highape.com/bangalore/events/christmas-celebration-hbd0042sqo",
 "venue": "DND The Venue",
-"views": 13
+"views": 17
 },
 "christmas-celebration-wt9s3gt83e": {
 "checked": "2026-12-22",
-"days": 4,
+"days": 3,
 "lat": "12.912066",
 "lng": "77.647094",
 "locality": "HSR Layout",
@@ -2556,7 +2327,7 @@
 "2026-12-31T19:05"
 ]
 ],
-"start": "2026-12-25T12:30:00+05:30",
+"start": "2026-12-26T12:30:00+05:30",
 "tags": [
 "bangalore",
 "christmas",
@@ -2571,237 +2342,7 @@
 "title": "Christmas Celebration",
 "url": "https://highape.com/bangalore/events/christmas-celebration-wt9s3gt83e",
 "venue": "Tim Hortons - HSR Layout",
-"views": 6
-},
-"christmas-dinner-house-party-a-pet-friendly-christmas-5kv6ndathx": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.885485",
-"lng": "77.654960",
-"locality": "Kudlu",
-"min_price": 1200,
-"price": "₹1200",
-"slots": [
-[
-"2026-12-25T19:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T19:00:00+05:30",
-"tags": [
-"bangalore",
-"christmas",
-"Entertainment Hubs",
-"Food & Drinks",
-"Kudlu",
-"Sai Poorna Premier",
-"Sanchari chakrabarty",
-"ticketed"
-],
-"times": 1,
-"title": "A Little Christmas Magic – The Cozy Christmas Gathering",
-"url": "https://highape.com/bangalore/events/christmas-dinner-house-party-a-pet-friendly-christmas-5kv6ndathx",
-"venue": "Sai Poorna Premier",
-"views": 39
-},
-"christmas-in-the-city-93mbajxcod": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.933059",
-"lng": "77.613853",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T00:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"christmas",
-"commercial",
-"dj night",
-"DJ Soul Music",
-"Ginza",
-"Ginza pub",
-"Guestlist",
-"Koramangala",
-"Ladies Night",
-"offers",
-"punjabi night"
-],
-"times": 1,
-"title": "Christmas in the City – Ginza Style",
-"url": "https://highape.com/bangalore/events/christmas-in-the-city-93mbajxcod",
-"venue": "Ginza",
-"views": 42
-},
-"christmas-jaam-ft-jingla-jaam-collective-at-don-t-tell-mama-club-rooftop-lounge-koramangala-isbx34wtg3": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.932685",
-"lng": "77.615507",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-25T23:30"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-" Parking Available",
-"bangalore",
-"Bollywood Night",
-"christmas",
-"commercial",
-"dance floor",
-"dj night",
-"Don't Tell Mama",
-"Don't Tell Mama - Koramangala",
-"Guestlist",
-"Koramangala",
-"stags allowed",
-"Unlimited Food & Drinks"
-],
-"times": 1,
-"title": "Christmas Party Night with DJ Error at Don't Tell Mama",
-"url": "https://highape.com/bangalore/events/christmas-jaam-ft-jingla-jaam-collective-at-don-t-tell-mama-club-rooftop-lounge-koramangala-isbx34wtg3",
-"venue": "Don't Tell Mama - Koramangala",
-"views": 11
-},
-"christmas-lino-carving-art-workshop-ducoj3oopo": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.929482",
-"lng": "77.624660",
-"locality": "Koramangala",
-"min_price": 1390,
-"price": "₹1390",
-"slots": [
-[
-"2026-12-25T12:00",
-"2026-12-25T15:00"
-]
-],
-"start": "2026-12-25T12:00:00+05:30",
-"tags": [
-"Arts & Entertainment",
-"bangalore",
-"Koramangala",
-"Pinball",
-"Pinball labs",
-"Premium Experience",
-"Sanskruti Landage",
-"ticketed",
-"Workshops & Classes"
-],
-"times": 1,
-"title": "Christmas Lino Carving Art Workshop",
-"url": "https://highape.com/bangalore/events/christmas-lino-carving-art-workshop-ducoj3oopo",
-"venue": "Pinball",
-"views": 86
-},
-"christmas-lljohn-redefines-holiday-sound-at-hod-club-ovbhoo9k73": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.933648",
-"lng": "77.614883",
-"locality": "Koramangala",
-"min_price": null,
-"price": "₹0",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"DJ karthik G",
-"DJ Lijohn",
-"dj night",
-"HOD - House Of Dopamine",
-"HOD - House Of Dopamine Brewery LLP",
-"Koramangala",
-"ticketed"
-],
-"times": 1,
-"title": "Christmas with Lijohn at HOD Club",
-"url": "https://highape.com/bangalore/events/christmas-lljohn-redefines-holiday-sound-at-hod-club-ovbhoo9k73",
-"venue": "HOD - House Of Dopamine Brewery LLP",
-"views": 9
-},
-"christmas-night-ft-dj-vahi-cubora-koramangala-4uvsv3lnxx": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.934042",
-"lng": "77.615635",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"christmas",
-"Club",
-"Cubora - A luxury nightclub experience",
-"DJ Vahi",
-"Guestlist",
-"Koramangala",
-"Sid Productions"
-],
-"times": 1,
-"title": "Christmas Night ft. DJ Vahi | Cubora Koramangala",
-"url": "https://highape.com/bangalore/events/christmas-night-ft-dj-vahi-cubora-koramangala-4uvsv3lnxx",
-"venue": "Cubora - A luxury nightclub experience",
-"views": 33
-},
-"christmas-night-party-72hcqlooca": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.974597",
-"lng": "77.607433",
-"locality": "Church Street",
-"min_price": null,
-"price": "₹0",
-"slots": [
-[
-"2026-12-25T19:00",
-"2026-12-25T23:45"
-]
-],
-"start": "2026-12-25T19:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"christmas",
-"Church Street",
-"dj ansh",
-"dj night",
-"Paradox Pub",
-"ticketed"
-],
-"times": 1,
-"title": "Biggest Christmas Party – Bollywood Night",
-"url": "https://highape.com/bangalore/events/christmas-night-party-72hcqlooca",
-"venue": "Paradox Pub",
-"views": 80
+"views": 14
 },
 "christmas-wala-jashn-at-badmaash-koramangala-yhnyo22dr5": {
 "checked": "2026-12-22",
@@ -2834,7 +2375,7 @@
 "title": "Christmas Wala Jashn At Badmaash Koramangala",
 "url": "https://highape.com/bangalore/events/christmas-wala-jashn-at-badmaash-koramangala-yhnyo22dr5",
 "venue": "Badmaash Koramangala",
-"views": 53
+"views": 88
 },
 "christmas-wonderland-ft-olly-esse-at-budbee-104-club-z0sjrz9n74": {
 "checked": "2026-12-24",
@@ -2867,7 +2408,7 @@
 "title": "Christmas Wonderland ft Olly Esse at BudBee 104 Club",
 "url": "https://highape.com/bangalore/events/christmas-wonderland-ft-olly-esse-at-budbee-104-club-z0sjrz9n74",
 "venue": "BudBee Restobar 104",
-"views": 356
+"views": 754
 },
 "colossus-2027-new-year-s-eve-at-gladia-n7h9kgyvvk": {
 "checked": "2026-12-22",
@@ -2906,7 +2447,45 @@
 "title": "Colossus 2027 – New Year's Eve at Gladia",
 "url": "https://highape.com/bangalore/events/colossus-2027-new-year-s-eve-at-gladia-n7h9kgyvvk",
 "venue": "Gladia Brewery & Kitchen",
-"views": 71
+"views": 86
+},
+"countdown-2027-new-year-s-eve-celebration-8pc00zqgub": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.970456",
+"lng": "77.467164",
+"locality": "behind Podar Intl School",
+"min_price": 1799,
+"price": "₹1799",
+"slots": [
+[
+"2026-12-31T18:30",
+"2027-01-01T00:15"
+]
+],
+"start": "2026-12-31T18:30:00+05:30",
+"tags": [
+" Parking Available",
+"bangalore",
+"behind Podar Intl School",
+"Bollywood Night",
+"dance floor",
+"dj night",
+"Mc Bijju",
+"New Years Eve 2027",
+"Premium Parties",
+"Regional Music",
+"Sports N Eats",
+"stags allowed",
+"Three knots weddings",
+"ticketed",
+"Unlimited Food & Drinks"
+],
+"times": 1,
+"title": "Countdown 2027 – New Year's Eve Celebration",
+"url": "https://highape.com/bangalore/events/countdown-2027-new-year-s-eve-celebration-8pc00zqgub",
+"venue": "Sports N Eats",
+"views": 13
 },
 "countdown-carnival-2027-levels-microbrewery-ixa8puwj72": {
 "checked": "2026-12-22",
@@ -2944,7 +2523,7 @@
 "title": "Countdown Carnival 2027 - Levels Microbrewery",
 "url": "https://highape.com/bangalore/events/countdown-carnival-2027-levels-microbrewery-ixa8puwj72",
 "venue": "Levels Microbrewery & Kitchen",
-"views": 70
+"views": 81
 },
 "countdown-to-2027-exbfbs8lho": {
 "checked": "2026-12-25",
@@ -2980,7 +2559,7 @@
 "title": "Let The Countdown Begin 2027 – New Year’s Eve at Cinders",
 "url": "https://highape.com/bangalore/events/countdown-to-2027-exbfbs8lho",
 "venue": "Lavender Premier",
-"views": 6
+"views": 17
 },
 "cubora-2027-a-new-beginning-nye-ft-ny-revibe-cubora-koramangala-sx7zmm8alr": {
 "checked": "2026-12-22",
@@ -3019,7 +2598,7 @@
 "title": "Cubora 2027 - A New Beginning | NYE ft. NY & Revibe",
 "url": "https://highape.com/bangalore/events/cubora-2027-a-new-beginning-nye-ft-ny-revibe-cubora-koramangala-sx7zmm8alr",
 "venue": "Cubora - A luxury nightclub experience",
-"views": 51
+"views": 66
 },
 "cubora-2027-a-new-beginning-nye-ft-ny-revibe-owyk7rilp7": {
 "checked": "2026-12-22",
@@ -3057,7 +2636,7 @@
 "title": "Cubora 2027 - A New Beginning | NYE ft. NY & Revibe",
 "url": "https://highape.com/bangalore/events/cubora-2027-a-new-beginning-nye-ft-ny-revibe-owyk7rilp7",
 "venue": "Cubora - A luxury nightclub experience",
-"views": 54
+"views": 72
 },
 "dear-zindagi-circl-m1lffo46tz": {
 "checked": "2026-12-22",
@@ -3089,7 +2668,7 @@
 "title": "Dear Zindagi Circle",
 "url": "https://highape.com/bangalore/events/dear-zindagi-circl-m1lffo46tz",
 "venue": "Odyssey Vibes",
-"views": 531
+"views": 534
 },
 "desi-sunday-ft-dj-savanth-nolimmits-lounge-eh3dfdndko": {
 "checked": "2026-12-24",
@@ -3124,11 +2703,53 @@
 "title": "The Final Sunday ft VD Sandy | Nolimmits Lounge",
 "url": "https://highape.com/bangalore/events/desi-sunday-ft-dj-savanth-nolimmits-lounge-eh3dfdndko",
 "venue": "NoLimmits Lounge and Club",
-"views": 23
+"views": 29
+},
+"dine-into-the-new-year-2027-at-asia-alive-zg54v5dmhk": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.919184",
+"lng": "77.662871",
+"locality": "HSR-Layout",
+"min_price": 2750,
+"price": "₹2750",
+"slots": [
+[
+"2026-12-31T19:30",
+"2027-01-01T00:30"
+]
+],
+"start": "2026-12-31T19:30:00+05:30",
+"tags": [
+" Parking Available",
+"5 Star Hotels",
+"bangalore",
+"Bollywood Night",
+"commercial",
+"dj night",
+"Double Tree suites by Hilton",
+"doubletree suites by hilton hotel bangalore",
+"DoubleTree Suits by Hilton",
+"Exclusive Experience",
+"HSR Layout",
+"New Years Eve 2027",
+"Premium Experience",
+"Premium Parties",
+"Regional Music",
+"Room Stay",
+"stags allowed",
+"ticketed",
+"Unlimited Food & Drinks"
+],
+"times": 1,
+"title": "Dine Into The New Year 2027 at Asia Alive",
+"url": "https://highape.com/bangalore/events/dine-into-the-new-year-2027-at-asia-alive-zg54v5dmhk",
+"venue": "DoubleTree Suites by Hilton Hotel Bangalore",
+"views": 12
 },
 "dinner-with-strangers-irsqmqueul": {
 "checked": "2026-12-22",
-"days": 7,
+"days": 6,
 "lat": "12.933225",
 "lng": "77.614688",
 "locality": "Koramangala",
@@ -3176,7 +2797,7 @@
 "2026-12-31T23:00"
 ]
 ],
-"start": "2026-12-25T20:00:00+05:30",
+"start": "2026-12-26T20:00:00+05:30",
 "tags": [
 "bangalore",
 "BudBee Restobar 104",
@@ -3189,7 +2810,7 @@
 "title": "Dinner With Strangers",
 "url": "https://highape.com/bangalore/events/dinner-with-strangers-irsqmqueul",
 "venue": "BudBee Restobar 104",
-"views": 244
+"views": 256
 },
 "disco-deewane-nye-2027-bu88llggwz": {
 "checked": "2026-12-22",
@@ -3223,11 +2844,11 @@
 "title": "Disco Deewane NYE 2027",
 "url": "https://highape.com/bangalore/events/disco-deewane-nye-2027-bu88llggwz",
 "venue": "The Bier Library Brewery & Kitchen, Sarjapur Road",
-"views": 381
+"views": 433
 },
 "dj-killer-7-nights-7-vibes-tlx77znp20": {
 "checked": "2026-12-22",
-"days": 7,
+"days": 6,
 "lat": "12.932973",
 "lng": "77.613386",
 "locality": "Koramangala",
@@ -3275,7 +2896,7 @@
 "2027-01-01T01:00"
 ]
 ],
-"start": "2026-12-25T20:00:00+05:30",
+"start": "2026-12-26T20:00:00+05:30",
 "tags": [
 "bangalore",
 "Bollywood Night",
@@ -3291,7 +2912,7 @@
 "title": "DJ Killer: 7 Nights, 7 Vibes",
 "url": "https://highape.com/bangalore/events/dj-killer-7-nights-7-vibes-tlx77znp20",
 "venue": "Mirror Pub",
-"views": 169
+"views": 176
 },
 "dnd-hours-new-year-2027-ft-musicmonk-gl9l9r6n4y": {
 "checked": "2026-12-22",
@@ -3328,7 +2949,7 @@
 "title": "DND Hours - New Year 2027 Ft MusicMonk",
 "url": "https://highape.com/bangalore/events/dnd-hours-new-year-2027-ft-musicmonk-gl9l9r6n4y",
 "venue": "DND The Venue",
-"views": 39
+"views": 56
 },
 "dnd-presents-anyasa-anjunadeep-dynamic-zzf0sepbhv": {
 "checked": "2026-12-22",
@@ -3359,7 +2980,7 @@
 "title": "DND Presents: Anyasa – Anjunadeep / Dynamic",
 "url": "https://highape.com/bangalore/events/dnd-presents-anyasa-anjunadeep-dynamic-zzf0sepbhv",
 "venue": "DND The Venue",
-"views": 23
+"views": 41
 },
 "dnd-presents-telugu-night-mgf5ltybbi": {
 "checked": "2026-12-22",
@@ -3394,7 +3015,7 @@
 "title": "DND Presents: Telugu Night",
 "url": "https://highape.com/bangalore/events/dnd-presents-telugu-night-mgf5ltybbi",
 "venue": "DND The Venue",
-"views": 1312
+"views": 1327
 },
 "dopamine-sunday-at-hod-club-koramangala-lrilmbd23k": {
 "checked": "2026-12-22",
@@ -3442,7 +3063,7 @@
 "title": "Dopamine Sunday at HOD Club | Koramangala",
 "url": "https://highape.com/bangalore/events/dopamine-sunday-at-hod-club-koramangala-lrilmbd23k",
 "venue": "HOD - House Of Dopamine Brewery LLP",
-"views": 135
+"views": 149
 },
 "dreamstate-2027-the-musical-journey-nye-at-sk-oy493ivq2h": {
 "checked": "2026-12-25",
@@ -3479,7 +3100,7 @@
 "title": "Dreamstate 2027 – The Musical Journey | NYE at Sk",
 "url": "https://highape.com/bangalore/events/dreamstate-2027-the-musical-journey-nye-at-sk-oy493ivq2h",
 "venue": "SRS Springs Hotel and Spa",
-"views": 3
+"views": 14
 },
 "echanting-echoes-bi6dju6doh": {
 "checked": "2026-12-23",
@@ -3517,7 +3138,7 @@
 "title": "Night of Enchanting Echoes – Volume 4 | NYE 2027",
 "url": "https://highape.com/bangalore/events/echanting-echoes-bi6dju6doh",
 "venue": "Long Boat Brewing Co.",
-"views": 37
+"views": 43
 },
 "electronic-city-nye-party-amazonia-2027-sirwbb88dn": {
 "checked": "2026-12-22",
@@ -3555,7 +3176,7 @@
 "title": "Electronic City NYE Party- Amazonia 2027",
 "url": "https://highape.com/bangalore/events/electronic-city-nye-party-amazonia-2027-sirwbb88dn",
 "venue": "Gold Coins Club & Resort",
-"views": 2067
+"views": 2462
 },
 "epic-new-year-eve-triple-bass-edition-gg3ncfuvl2": {
 "checked": "2026-12-23",
@@ -3589,7 +3210,7 @@
 "title": "Epic New Year Eve – Triple Bass Edition",
 "url": "https://highape.com/bangalore/events/epic-new-year-eve-triple-bass-edition-gg3ncfuvl2",
 "venue": "Yeda Republic Bengaluru",
-"views": 19
+"views": 28
 },
 "euphoria-2027-new-year-bash-gsuper-club-xfhfpc407f": {
 "checked": "2026-12-22",
@@ -3619,7 +3240,7 @@
 "title": "Euphoria 2027 – New Year Bash at GSUPER CLUB",
 "url": "https://highape.com/bangalore/events/euphoria-2027-new-year-bash-gsuper-club-xfhfpc407f",
 "venue": "Gsuper Club",
-"views": 388
+"views": 422
 },
 "euphoria-nye-2027-lxu9h7p6a1": {
 "checked": "2026-12-22",
@@ -3658,11 +3279,48 @@
 "title": "Euphoria NYE 2027",
 "url": "https://highape.com/bangalore/events/euphoria-nye-2027-lxu9h7p6a1",
 "venue": "BudBee Restobar 104",
-"views": 72
+"views": 84
+},
+"festa-de-goa-nye-experience-2027-bbiz0ala9n": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.914382",
+"lng": "77.666624",
+"locality": "HSR-Layout",
+"min_price": 1200,
+"price": "₹1200",
+"slots": [
+[
+"2026-12-31T20:00",
+"2027-01-01T00:00"
+]
+],
+"start": "2026-12-31T20:00:00+05:30",
+"tags": [
+" Parking Available",
+"bangalore",
+"Bollywood Night",
+"commercial",
+"dance floor",
+"dj night",
+"HSR Layout",
+"Less Than 6500 for two",
+"New Years Eve 2027",
+"stags allowed",
+"the fisherman's wharf",
+"The Fisherman's Wharf Bangalore",
+"ticketed",
+"Unlimited Food & Drinks"
+],
+"times": 1,
+"title": "Festa de Goa – NYE Experience 2027",
+"url": "https://highape.com/bangalore/events/festa-de-goa-nye-experience-2027-bbiz0ala9n",
+"venue": "The Fisherman's Wharf",
+"views": 9
 },
 "fever-friday-at-hod-club-koramangala-n4at3y1ibz": {
 "checked": "2026-12-22",
-"days": 6,
+"days": 5,
 "lat": "12.933648",
 "lng": "77.614883",
 "locality": "Koramangala",
@@ -3694,7 +3352,7 @@
 "2027-01-30T01:00"
 ]
 ],
-"start": "2026-12-25T20:00:00+05:30",
+"start": "2027-01-01T20:00:00+05:30",
 "tags": [
 "Afro",
 "bangalore",
@@ -3710,7 +3368,7 @@
 "title": "Fever Friday at HOD Club | Koramangala,",
 "url": "https://highape.com/bangalore/events/fever-friday-at-hod-club-koramangala-n4at3y1ibz",
 "venue": "HOD - House Of Dopamine Brewery LLP",
-"views": 193
+"views": 201
 },
 "final-monday-christin-tom-live-at-hod-club-19tq0ipte2": {
 "checked": "2026-12-22",
@@ -3792,7 +3450,7 @@
 },
 "friday-bollywood-night-party-tolgvr13zy": {
 "checked": "2026-12-22",
-"days": 10,
+"days": 9,
 "lat": "12.973215",
 "lng": "77.607305",
 "locality": "Ashok Nagar",
@@ -3840,7 +3498,7 @@
 "2027-02-27T01:00"
 ]
 ],
-"start": "2026-12-25T20:00:00+05:30",
+"start": "2027-01-01T20:00:00+05:30",
 "tags": [
 "Ashok Nagar",
 "bangalore",
@@ -3856,7 +3514,55 @@
 "title": "Friday Bollywood Night Party ",
 "url": "https://highape.com/bangalore/events/friday-bollywood-night-party-tolgvr13zy",
 "venue": "JB Arena (Just BLR)",
-"views": 63
+"views": 69
+},
+"friday-midnight-botc-ewri1t7zct": {
+"checked": "2026-12-26",
+"days": 5,
+"lat": "12.917118",
+"lng": "77.592704",
+"locality": "Jayanagar",
+"min_price": 399,
+"price": "₹399",
+"slots": [
+[
+"2027-01-01T11:30",
+"2027-01-02T03:30"
+],
+[
+"2027-01-08T11:30",
+"2027-01-09T03:30"
+],
+[
+"2027-01-15T11:30",
+"2027-01-16T03:30"
+],
+[
+"2027-01-22T11:30",
+"2027-01-23T03:30"
+],
+[
+"2027-01-29T11:30",
+"2027-01-30T03:30"
+]
+],
+"start": "2027-01-01T11:30:00+05:30",
+"tags": [
+"Ambalipura",
+"bangalore",
+"Game zones",
+"games",
+"Indoor Activities",
+"jayanagar",
+"Mushroom Studio - Learn, Connect & Grow",
+"Odyssey Vibes",
+"ticketed"
+],
+"times": 1,
+"title": "Friday Midnight BOTC Game",
+"url": "https://highape.com/bangalore/events/friday-midnight-botc-ewri1t7zct",
+"venue": "Odyssey Vibes",
+"views": 113
 },
 "geometry-grandeur-party-nye-2027-zzl1suzrpu": {
 "checked": "2026-12-22",
@@ -3894,11 +3600,11 @@
 "title": "Geometry Grandeur Party – NYE 2027",
 "url": "https://highape.com/bangalore/events/geometry-grandeur-party-nye-2027-zzl1suzrpu",
 "venue": "Geometry Brewery & Kitchen",
-"views": 31
+"views": 38
 },
 "glamorous-night-d7zqm41tdm": {
 "checked": "2026-12-22",
-"days": 6,
+"days": 5,
 "lat": "12.912614",
 "lng": "77.633099",
 "locality": "HSR Layout",
@@ -3930,7 +3636,7 @@
 "2027-01-30T00:30"
 ]
 ],
-"start": "2026-12-25T19:30:00+05:30",
+"start": "2027-01-01T19:30:00+05:30",
 "tags": [
 "bangalore",
 "DJ Chaahat",
@@ -3947,7 +3653,7 @@
 "title": "Bollywood Night",
 "url": "https://highape.com/bangalore/events/glamorous-night-d7zqm41tdm",
 "venue": "HYP3 - Nightclub",
-"views": 333
+"views": 351
 },
 "global-ladies-night-kpjpgq4jou": {
 "checked": "2026-12-22",
@@ -3999,7 +3705,7 @@
 "title": "Bollywood Mantra Night",
 "url": "https://highape.com/bangalore/events/global-ladies-night-kpjpgq4jou",
 "venue": "HYP3 - Nightclub",
-"views": 174
+"views": 193
 },
 "glory-resonant-nye-2027-season-10-ozg6fynj8n": {
 "checked": "2026-12-22",
@@ -4046,11 +3752,11 @@
 "title": "Glory Resonant NYE 2027 – Season 10",
 "url": "https://highape.com/bangalore/events/glory-resonant-nye-2027-season-10-ozg6fynj8n",
 "venue": "Courtyard by Marriott Bengaluru Hebbal",
-"views": 1403
+"views": 1632
 },
 "gokarna-beach-festival-2026-music-art-healing-08gp0agqfu": {
 "checked": "2026-12-22",
-"days": 2,
+"days": 1,
 "lat": "14.564063",
 "lng": "74.306312",
 "locality": "Gokarna",
@@ -4074,7 +3780,7 @@
 "2026-12-27T00:00"
 ]
 ],
-"start": "2026-12-25T11:00:00+05:30",
+"start": "2026-12-26T11:00:00+05:30",
 "tags": [
 "bangalore",
 "Bollywood Night",
@@ -4092,14 +3798,14 @@
 "title": "Gokarna Beach Festival 2026 – Music, Art & Healing",
 "url": "https://highape.com/bangalore/events/gokarna-beach-festival-2026-music-art-healing-08gp0agqfu",
 "venue": "The Meraki Beach Resort",
-"views": 234
+"views": 257
 },
 "gokarna-new-year-2027-beach-party-stranger-trip-from-bangalore-wg1uq3hkf1": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
 "days": 1,
-"lat": "12.975737",
-"lng": "77.572895",
-"locality": "Majestic",
+"lat": "14.544465",
+"lng": "74.313571",
+"locality": "Gokarna",
 "min_price": 5499,
 "price": "₹5499",
 "slots": [
@@ -4110,7 +3816,6 @@
 ],
 "start": "2026-12-30T20:00:00+05:30",
 "tags": [
-" majestic",
 " Parking Available",
 "bangalore",
 "Camping",
@@ -4118,7 +3823,8 @@
 "dance floor",
 "Experiential Stay",
 "Food & Drinks",
-"Kempegowda Metro Station Majestic",
+"Gokarna",
+"gokarna beach",
 "New Years Eve 2027",
 "Open Air Venue",
 "Premium Parties",
@@ -4132,78 +3838,81 @@
 "times": 1,
 "title": "Gokarna New Year 2027 – Beach Escape & Stranger Trip",
 "url": "https://highape.com/bangalore/events/gokarna-new-year-2027-beach-party-stranger-trip-from-bangalore-wg1uq3hkf1",
-"venue": "Kempegowda Metro Station Majestic",
-"views": 152
+"venue": "Gokarna Beach",
+"views": 169
 },
-"goodbye-26-dj-johney-plays-nye-at-hod-club-xlb3dt9wa0": {
-"checked": "2026-12-22",
+"goodbye-26-nye-dj-johney-at-hod-club-xxx6w6i9g6": {
+"checked": "2026-12-26",
 "days": 1,
 "lat": "12.933648",
 "lng": "77.614883",
 "locality": "Koramangala",
-"min_price": null,
-"price": "₹0",
+"min_price": 399,
+"price": "₹399",
 "slots": [
 [
-"2026-12-31T20:00",
+"2026-12-31T19:00",
 "2027-01-01T01:00"
 ]
 ],
-"start": "2026-12-31T20:00:00+05:30",
+"start": "2026-12-31T19:00:00+05:30",
 "tags": [
-" Parking Available",
+"AK NETWORKS",
 "bangalore",
 "Bollywood Night",
 "Budget Friendly",
 "commercial",
 "dance floor",
+"DJ Jhonny",
 "dj night",
-"HOD - House Of Dopamine",
+"Dj zia",
 "HOD - House Of Dopamine Brewery LLP",
 "Koramangala",
+"Less Than 1000",
 "New Years Eve 2027",
 "stags allowed",
 "ticketed"
 ],
 "times": 1,
-"title": "Goodbye '26 | DJ Johney at HOD Club",
-"url": "https://highape.com/bangalore/events/goodbye-26-dj-johney-plays-nye-at-hod-club-xlb3dt9wa0",
+"title": "Goodbye '26 NYE | DJ Johney at HOD Club",
+"url": "https://highape.com/bangalore/events/goodbye-26-nye-dj-johney-at-hod-club-xxx6w6i9g6",
 "venue": "HOD - House Of Dopamine Brewery LLP",
-"views": 195
+"views": 88
 },
-"healing-circle-christmas-special-gdhhg8y204": {
-"checked": "2026-12-22",
+"grand-punjabi-night-with-dj-hassan-at-the-club-at-mama-s-don-t-tell-mama-koramangala-p7rko01hg4": {
+"checked": "2026-12-26",
 "days": 1,
-"lat": "12.981073",
-"lng": "77.635469",
-"locality": "Indiranagar",
-"min_price": 449,
-"price": "₹449",
+"lat": "12.932685",
+"lng": "77.615507",
+"locality": "Koramangala",
+"min_price": null,
+"price": "Free",
 "slots": [
 [
-"2026-12-25T12:00",
-"2026-12-25T14:00"
+"2026-12-27T20:00",
+"2026-12-28T01:00"
 ]
 ],
-"start": "2026-12-25T12:00:00+05:30",
+"start": "2026-12-27T20:00:00+05:30",
 "tags": [
 "bangalore",
-"christmas",
-"Dhanashree Jadhav",
-"Indiranagar",
-"Sama Spiritual Studio",
-"Social Wellness",
-"ticketed"
+"DJ Hassan",
+"dj night",
+"Don't Tell Mama",
+"Don't Tell Mama - Koramangala",
+"Guestlist",
+"Koramangala",
+"punjabi night"
 ],
 "times": 1,
-"title": "Healing Circle – Christmas Special",
-"url": "https://highape.com/bangalore/events/healing-circle-christmas-special-gdhhg8y204",
-"venue": "Sama Spiritual Studio",
-"views": 10
+"title": "Grand Punjabi Night Ft DJ Hassan",
+"url": "https://highape.com/bangalore/events/grand-punjabi-night-with-dj-hassan-at-the-club-at-mama-s-don-t-tell-mama-koramangala-p7rko01hg4",
+"venue": "Don't Tell Mama - Koramangala",
+"views": 4
 },
 "helicopter-ride-in-bangalore-by-accretion-aviation-5awrgz812z": {
-"checked": "2026-12-24",
-"days": 372,
+"checked": "2026-12-26",
+"days": 371,
 "lat": "13.077275",
 "lng": "77.593594",
 "locality": "Yelahanka Post",
@@ -4211,47 +3920,47 @@
 "price": "₹156000",
 "slots": [
 [
-"2026-12-24T11:00",
-"2026-12-24T11:30"
+"2026-12-26T11:00",
+"2026-12-26T11:30"
 ],
 [
-"2026-12-24T11:30",
-"2026-12-24T12:00"
+"2026-12-26T11:30",
+"2026-12-26T12:00"
 ],
 [
-"2026-12-24T12:00",
-"2026-12-24T12:30"
+"2026-12-26T12:00",
+"2026-12-26T12:30"
 ],
 [
-"2026-12-24T12:30",
-"2026-12-25T01:00"
+"2026-12-26T12:30",
+"2026-12-27T01:00"
 ],
 [
-"2026-12-25T01:00",
-"2026-12-25T01:30"
+"2026-12-27T01:00",
+"2026-12-27T01:30"
 ],
 [
-"2026-12-25T01:30",
-"2026-12-25T02:00"
+"2026-12-27T01:30",
+"2026-12-27T02:00"
 ],
 [
-"2026-12-25T02:00",
-"2026-12-25T02:30"
+"2026-12-27T02:00",
+"2026-12-27T02:30"
 ],
 [
-"2026-12-25T02:30",
-"2026-12-25T03:00"
+"2026-12-27T02:30",
+"2026-12-27T03:00"
 ],
 [
-"2026-12-25T03:00",
-"2026-12-25T03:30"
+"2026-12-27T03:00",
+"2026-12-27T03:30"
 ],
 [
-"2026-12-25T03:30",
-"2026-12-25T04:00"
+"2026-12-27T03:30",
+"2026-12-27T04:00"
 ]
 ],
-"start": "2026-12-25T11:00:00+05:30",
+"start": "2026-12-26T11:00:00+05:30",
 "tags": [
 "Accretion Aviation Private Limited",
 "Adventure",
@@ -4265,7 +3974,7 @@
 "title": "Helicopter Ride in Bangalore by Accretion Aviation",
 "url": "https://highape.com/bangalore/events/helicopter-ride-in-bangalore-by-accretion-aviation-5awrgz812z",
 "venue": "Jakkur Aerodrome",
-"views": 119
+"views": 127
 },
 "hello-2027-ldmbsk61lw": {
 "checked": "2026-12-22",
@@ -4303,7 +4012,7 @@
 "title": "Hello 2027 – The Grand New Year Experience",
 "url": "https://highape.com/bangalore/events/hello-2027-ldmbsk61lw",
 "venue": "Chairmans Jade Club",
-"views": 395
+"views": 414
 },
 "himalayan-echoes-festival-bir-v9ff4woz2e": {
 "checked": "2026-12-22",
@@ -4345,7 +4054,7 @@
 "title": "Himalayan Echos – The Hidden Himalayan Kingdom",
 "url": "https://highape.com/bangalore/events/himalayan-echoes-festival-bir-v9ff4woz2e",
 "venue": "Bir Billing Himachal Pradesh",
-"views": 118
+"views": 126
 },
 "holly-bolly-ladies-night-dj5z771m9p": {
 "checked": "2026-12-22",
@@ -4379,7 +4088,7 @@
 "title": "Holly Bolly Ladies Night",
 "url": "https://highape.com/bangalore/events/holly-bolly-ladies-night-dj5z771m9p",
 "venue": "BLURRED",
-"views": 2465
+"views": 2470
 },
 "hoot-luxe-2027-the-grand-new-year-s-eve-celebration-fnn6hnwrgc": {
 "checked": "2026-12-22",
@@ -4416,11 +4125,11 @@
 "title": "Hoot Luxe 2027 – The Grand New Year's Eve Celebration",
 "url": "https://highape.com/bangalore/events/hoot-luxe-2027-the-grand-new-year-s-eve-celebration-fnn6hnwrgc",
 "venue": "Hoot Craftwork 2.0",
-"views": 382
+"views": 403
 },
 "horse-ride-near-bangalore-by-e2e-bge5jgac8n": {
-"checked": "2026-12-25",
-"days": 7,
+"checked": "2026-12-26",
+"days": 6,
 "lat": null,
 "lng": null,
 "locality": "Ramanagara",
@@ -4428,47 +4137,47 @@
 "price": "₹999",
 "slots": [
 [
-"2026-12-25T08:00",
-"2026-12-25T09:00"
+"2026-12-26T08:00",
+"2026-12-26T09:00"
 ],
 [
-"2026-12-25T09:00",
-"2026-12-25T10:00"
+"2026-12-26T09:00",
+"2026-12-26T10:00"
 ],
 [
-"2026-12-25T10:00",
-"2026-12-25T11:00"
+"2026-12-26T10:00",
+"2026-12-26T11:00"
 ],
 [
-"2026-12-25T11:00",
-"2026-12-25T12:00"
+"2026-12-26T11:00",
+"2026-12-26T12:00"
 ],
 [
-"2026-12-25T12:00",
-"2026-12-25T13:00"
+"2026-12-26T12:00",
+"2026-12-26T13:00"
 ],
 [
-"2026-12-25T13:00",
-"2026-12-25T14:00"
+"2026-12-26T13:00",
+"2026-12-26T14:00"
 ],
 [
-"2026-12-25T14:00",
-"2026-12-25T15:00"
+"2026-12-26T14:00",
+"2026-12-26T15:00"
 ],
 [
-"2026-12-25T15:00",
-"2026-12-25T16:00"
+"2026-12-26T15:00",
+"2026-12-26T16:00"
 ],
 [
-"2026-12-25T16:00",
-"2026-12-25T17:00"
+"2026-12-26T16:00",
+"2026-12-26T17:00"
 ],
 [
-"2026-12-25T17:00",
-"2026-12-25T18:00"
+"2026-12-26T17:00",
+"2026-12-26T18:00"
 ]
 ],
-"start": "2026-12-25T08:00:00+05:30",
+"start": "2026-12-26T08:00:00+05:30",
 "tags": [
 "Adventure",
 "bangalore",
@@ -4484,7 +4193,7 @@
 "title": "Horse Ride Near Bangalore by e2e",
 "url": "https://highape.com/bangalore/events/horse-ride-near-bangalore-by-e2e-bge5jgac8n",
 "venue": "Ramanagara",
-"views": 83
+"views": 94
 },
 "house-of-punjab-desi-christmas-night-pyvoyq12pd": {
 "checked": "2026-12-23",
@@ -4519,7 +4228,7 @@
 "views": 6
 },
 "hozho-new-year-2027-under-the-stars-into-202-nzs70fcrcb": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
 "days": 1,
 "lat": "13.091320",
 "lng": "77.672844",
@@ -4560,8 +4269,8 @@
 "times": 1,
 "title": "Hozho New Year 2027 – Under the Stars Into 202",
 "url": "https://highape.com/bangalore/events/hozho-new-year-2027-under-the-stars-into-202-nzs70fcrcb",
-"venue": "Hozho - Wedding Venue/Resort",
-"views": 152
+"venue": "Hozho - Wedding Venue/Resort (Doddenahalli)",
+"views": 165
 },
 "hush-hush-mama-s-masquerade-nye-at-don-t-tell-mama-koramangala-803dxk0lkp": {
 "checked": "2026-12-22",
@@ -4596,7 +4305,7 @@
 "title": "Hush Hush – Mama's Masquerade | NYE 2027",
 "url": "https://highape.com/bangalore/events/hush-hush-mama-s-masquerade-nye-at-don-t-tell-mama-koramangala-803dxk0lkp",
 "venue": "Don't Tell Mama - Koramangala",
-"views": 145
+"views": 162
 },
 "ibiza-city-2027-new-year-s-eve-party-i4dp2jtku9": {
 "checked": "2026-12-22",
@@ -4631,7 +4340,7 @@
 "title": "Ibiza City 2027 – New Year’s Eve Party",
 "url": "https://highape.com/bangalore/events/ibiza-city-2027-new-year-s-eve-party-i4dp2jtku9",
 "venue": "XYLON Bar & Kitchen",
-"views": 1252
+"views": 1344
 },
 "icon-hotels-nye-2027-the-grand-poolside-celebration-6qjk8cft5s": {
 "checked": "2026-12-22",
@@ -4673,7 +4382,40 @@
 "title": "Icon Hotels NYE 2027 – The Grand Poolside Celebration",
 "url": "https://highape.com/bangalore/events/icon-hotels-nye-2027-the-grand-poolside-celebration-6qjk8cft5s",
 "venue": "Flavours of India",
-"views": 121
+"views": 154
+},
+"ife-goodbye-gala-2026-fmdci1lirt": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "10.101886",
+"lng": "76.188919",
+"locality": "Vypin",
+"min_price": 1299,
+"price": "₹1299",
+"slots": [
+[
+"2026-12-31T17:00",
+"2027-01-01T00:00"
+]
+],
+"start": "2026-12-31T17:00:00+05:30",
+"tags": [
+"DJ JITHZ",
+"dj night",
+"EDM",
+"IFE GOODBYE GALA 2026",
+"Kochi",
+"Kuzhupilly beach",
+"New Years Eve 2027",
+"Regional Music",
+"ticketed",
+"Vypin"
+],
+"times": 1,
+"title": "IFE Goodbye Gala 2026 – New Year Celebration",
+"url": "https://highape.com/bangalore/events/ife-goodbye-gala-2026-fmdci1lirt",
+"venue": "Kuzhupilly beach",
+"views": 457
 },
 "ignite-2027-6q9in7x3xt": {
 "checked": "2026-12-22",
@@ -4709,7 +4451,7 @@
 "title": " IGNITE 2027 – New Year Countdown Celebration",
 "url": "https://highape.com/bangalore/events/ignite-2027-6q9in7x3xt",
 "venue": "Mugshot Pub",
-"views": 11
+"views": 13
 },
 "indiranagar-biggest-nye-2027-all-night-affair-zqcmolp5a1": {
 "checked": "2026-12-22",
@@ -4747,7 +4489,7 @@
 "title": "Indiranagar Biggest NYE 2027 – All Night Affair",
 "url": "https://highape.com/bangalore/events/indiranagar-biggest-nye-2027-all-night-affair-zqcmolp5a1",
 "venue": "VapourPub and Brewery",
-"views": 411
+"views": 448
 },
 "inferno-2027-new-year-s-eve-celebration-huv2qopcxq": {
 "checked": "2026-12-22",
@@ -4783,7 +4525,7 @@
 "title": "Inferno 2027 – New Year's Eve Celebration",
 "url": "https://highape.com/bangalore/events/inferno-2027-new-year-s-eve-celebration-huv2qopcxq",
 "venue": "Fire Station - Bar & Kitchen",
-"views": 96
+"views": 111
 },
 "into-2027-h2n2q9mi9f": {
 "checked": "2026-12-22",
@@ -4821,7 +4563,7 @@
 "title": "Into 2027 – New Year Bash",
 "url": "https://highape.com/bangalore/events/into-2027-h2n2q9mi9f",
 "venue": "Glorify Pub & Kitchen",
-"views": 173
+"views": 199
 },
 "jamming-night-jo7ggr7ipt": {
 "checked": "2026-12-22",
@@ -4850,7 +4592,44 @@
 "title": "Jamming Night",
 "url": "https://highape.com/bangalore/events/jamming-night-jo7ggr7ipt",
 "venue": "URU (Kaavu) - Whitefield",
-"views": 46
+"views": 54
+},
+"jango-new-year-s-eve-the-final-countdown-9bkbb9apar": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "13.063288",
+"lng": "77.591872",
+"locality": "Byatarayanapura",
+"min_price": 2499,
+"price": "₹2499",
+"slots": [
+[
+"2026-12-31T19:30",
+"2027-01-01T01:00"
+]
+],
+"start": "2026-12-31T19:30:00+05:30",
+"tags": [
+" Parking Available",
+"bangalore",
+"Bollywood Night",
+"Byatarayanapura",
+"commercial",
+"dance floor",
+"dj night",
+"Jango Cafe & Cocktails",
+"Jango Cafe and Cocktail",
+"Less Than 6500 for two",
+"New Years Eve 2027",
+"stags allowed",
+"ticketed",
+"Unlimited Food & Drinks"
+],
+"times": 1,
+"title": "Jango New Year's Eve – The Final Countdown",
+"url": "https://highape.com/bangalore/events/jango-new-year-s-eve-the-final-countdown-9bkbb9apar",
+"venue": "Jango Cafe and Cocktail",
+"views": 6
 },
 "japanese-kintsugi-in-jp-nagar-d2wqwru6c9": {
 "checked": "2026-12-22",
@@ -4883,7 +4662,44 @@
 "title": "Japanese Kintsugi in JP Nagar",
 "url": "https://highape.com/bangalore/events/japanese-kintsugi-in-jp-nagar-d2wqwru6c9",
 "venue": "URU - JP Nagar",
-"views": 142
+"views": 144
+},
+"joynt-countdown-2027-new-year-s-eve-celebration-0jz1z69gu9": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.903668",
+"lng": "77.513886",
+"locality": "Rajarajeshwari Nagar",
+"min_price": 999,
+"price": "₹999",
+"slots": [
+[
+"2026-12-31T20:00",
+"2027-01-01T01:00"
+]
+],
+"start": "2026-12-31T20:00:00+05:30",
+"tags": [
+" Parking Available",
+"bangalore",
+"Bollywood Night",
+"dance floor",
+"Food & Drinks",
+"Hello foodie",
+"Joynt Craft Bar and Kitchen",
+"live performance",
+"New Years Eve 2027",
+"Rajarajeshwari Nagar",
+"retro",
+"stags allowed",
+"ticketed",
+"Unlimited Food & Drinks"
+],
+"times": 1,
+"title": "Joynt Countdown 2027 – New Year’s Eve Celebration",
+"url": "https://highape.com/bangalore/events/joynt-countdown-2027-new-year-s-eve-celebration-0jz1z69gu9",
+"venue": "Joynt Craft Bar and Kitchen",
+"views": 11
 },
 "jungle-music-fest-2027-best-new-year-party-in-indore-qyxagv2umv": {
 "checked": "2026-12-22",
@@ -4920,41 +4736,7 @@
 "title": "Jungle Music Fest 2027 – JMF | New Year Celebration",
 "url": "https://highape.com/bangalore/events/jungle-music-fest-2027-best-new-year-party-in-indore-qyxagv2umv",
 "venue": "Royal Resort & Adventure Park Patalpani",
-"views": 249
-},
-"jungle-wonderland-christmas-ft-dj-sam-3pyx297xpv": {
-"checked": "2026-12-23",
-"days": 1,
-"lat": "12.933225",
-"lng": "77.614688",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"BudBee Restobar 104",
-"christmas",
-"dj night",
-"dj sam",
-"Guestlist",
-"Koramangala",
-"Ladies Night",
-"offers",
-"Urban NS Events"
-],
-"times": 1,
-"title": "Jungle Wonderland Christmas ft. DJ Sam",
-"url": "https://highape.com/bangalore/events/jungle-wonderland-christmas-ft-dj-sam-3pyx297xpv",
-"venue": "BudBee Restobar 104",
-"views": 10
+"views": 309
 },
 "just-blr-2027-unlocked-o52xxuq07t": {
 "checked": "2026-12-22",
@@ -4992,11 +4774,11 @@
 "title": "JUST BLR: 2027 Unlocked",
 "url": "https://highape.com/bangalore/events/just-blr-2027-unlocked-o52xxuq07t",
 "venue": "Just BLR",
-"views": 20
+"views": 25
 },
 "kanto-aerosports-bengalore-pb0a0y0a4f": {
 "checked": "2026-12-25",
-"days": 7,
+"days": 6,
 "lat": "13.248814",
 "lng": "77.847187",
 "locality": "Kurabarahalli",
@@ -5044,7 +4826,7 @@
 "2026-12-26T07:00"
 ]
 ],
-"start": "2026-12-25T07:00:00+05:30",
+"start": "2026-12-26T07:00:00+05:30",
 "tags": [
 "bangalore",
 "FlyKanto",
@@ -5057,7 +4839,7 @@
 "title": "Experience Para motor Flying In Bangalore",
 "url": "https://highape.com/bangalore/events/kanto-aerosports-bengalore-pb0a0y0a4f",
 "venue": "FlyKanto",
-"views": 1097
+"views": 1113
 },
 "kensho-rooftop-pub-nye-2027-by-leroy-grand-bpi63upk3f": {
 "checked": "2026-12-22",
@@ -5089,7 +4871,7 @@
 "title": "Kensho Rooftop Pub - NYE 2027 by Leroy Grand",
 "url": "https://highape.com/bangalore/events/kensho-rooftop-pub-nye-2027-by-leroy-grand-bpi63upk3f",
 "venue": "Hotel Leroy Grand, Yeshwanthpur, Bengaluru",
-"views": 520
+"views": 537
 },
 "kintsugi-workshop-in-hsr-layout-oqbshipwt9": {
 "checked": "2026-12-22",
@@ -5132,7 +4914,7 @@
 "title": "Kintsugi Workshop in HSR Layout",
 "url": "https://highape.com/bangalore/events/kintsugi-workshop-in-hsr-layout-oqbshipwt9",
 "venue": "Tim Hortons - HSR Layout",
-"views": 46
+"views": 47
 },
 "kintsugi-workshop-in-whitefield-rfsl601abr": {
 "checked": "2026-12-22",
@@ -5175,7 +4957,7 @@
 "title": "Kintsugi Workshop in Whitefield",
 "url": "https://highape.com/bangalore/events/kintsugi-workshop-in-whitefield-rfsl601abr",
 "venue": "URU (Kaavu) - Whitefield",
-"views": 82
+"views": 85
 },
 "koiamor-reva-resort-new-year-in-the-woods-2027-1kv06ewcb5": {
 "checked": "2026-12-23",
@@ -5207,7 +4989,7 @@
 "title": "Koiamor × Reva Resort – New Year in the Woods 2027",
 "url": "https://highape.com/bangalore/events/koiamor-reva-resort-new-year-in-the-woods-2027-1kv06ewcb5",
 "venue": "Reva Resorts And Holiday Homes",
-"views": 86
+"views": 122
 },
 "kunti-betta-sunrise-trek-with-water-activities-by-e2e-gaz9kla74r": {
 "checked": "2026-12-22",
@@ -5283,7 +5065,7 @@
 "title": "La Noche Celeste 2027",
 "url": "https://highape.com/bangalore/events/la-noche-celeste-2027-csi0xtt50v",
 "venue": "Finn - The Luxury Club",
-"views": 4448
+"views": 4944
 },
 "ladies-cocktail-night-at-don-t-tell-mama-club-rooftop-lounge-koramangala-wed-30-dec-2078tvdhc8": {
 "checked": "2026-12-22",
@@ -5391,7 +5173,7 @@
 "title": "Lantern Festival New Year's Eve 2027 | Nature Trails",
 "url": "https://highape.com/bangalore/events/lantern-festival-new-year-s-eve-2027-nature-trails-sxs9065egu",
 "venue": "Vrindavana Nature Trails",
-"views": 252
+"views": 272
 },
 "las-vegas-2027-ehsfz56eqj": {
 "checked": "2026-12-22",
@@ -5422,7 +5204,7 @@
 "title": "Las Vegas 2027",
 "url": "https://highape.com/bangalore/events/las-vegas-2027-ehsfz56eqj",
 "venue": "Taj Yeshwantpur, Bengaluru",
-"views": 1687
+"views": 1705
 },
 "last-dose-dj-zia-and-dj-melvin-play-hod-club-voz217n0ff": {
 "checked": "2026-12-22",
@@ -5487,7 +5269,7 @@
 "title": "Last Sunday | James Mithal Live at HOD Club",
 "url": "https://highape.com/bangalore/events/last-sunday-james-mithal-live-at-hod-club-e1jxgne6uk",
 "venue": "HOD - House Of Dopamine Brewery LLP",
-"views": 1
+"views": 2
 },
 "let-s-getaway-2027-nye-party-dr63c35dxp": {
 "checked": "2026-12-22",
@@ -5524,7 +5306,7 @@
 "title": "Let's Getaway – 2027 NYE Party Whitefield",
 "url": "https://highape.com/bangalore/events/let-s-getaway-2027-nye-party-dr63c35dxp",
 "venue": "URU - Whitefield",
-"views": 170
+"views": 182
 },
 "let-s-getaway-2027-nye-party-lsuqbn32tr": {
 "checked": "2026-12-22",
@@ -5561,7 +5343,7 @@
 "title": "Let's Getaway – 2027 NYE Party JP Nagar",
 "url": "https://highape.com/bangalore/events/let-s-getaway-2027-nye-party-lsuqbn32tr",
 "venue": "URU - JP Nagar",
-"views": 208
+"views": 242
 },
 "lino-carving-on-fabric-art-workshop-whf2e77qw2": {
 "checked": "2026-12-24",
@@ -5594,7 +5376,7 @@
 "title": "Lino Carving on Fabric - Art Workshop",
 "url": "https://highape.com/bangalore/events/lino-carving-on-fabric-art-workshop-whf2e77qw2",
 "venue": "Pinball",
-"views": 158
+"views": 190
 },
 "live-music-with-yogesh-z3b3ozt51i": {
 "checked": "2026-12-24",
@@ -5668,11 +5450,11 @@
 "title": "Los Angeles – A Night Beyond Excellence | NYE 2027",
 "url": "https://highape.com/bangalore/events/los-angeles-a-night-beyond-excellence-nye-2027-orqnrkzo10",
 "venue": "Three Monkeys Brewpub",
-"views": 1874
+"views": 2308
 },
 "lunch-with-strangers-38owh5dk47": {
 "checked": "2026-12-22",
-"days": 7,
+"days": 6,
 "lat": "12.933225",
 "lng": "77.614688",
 "locality": "Koramangala",
@@ -5720,7 +5502,7 @@
 "2026-12-31T17:00"
 ]
 ],
-"start": "2026-12-25T14:00:00+05:30",
+"start": "2026-12-26T14:00:00+05:30",
 "tags": [
 "bangalore",
 "BudBee Restobar 104",
@@ -5733,10 +5515,10 @@
 "title": "Lunch With Strangers",
 "url": "https://highape.com/bangalore/events/lunch-with-strangers-38owh5dk47",
 "venue": "BudBee Restobar 104",
-"views": 93
+"views": 96
 },
 "magical-bali-with-nusa-penida-and-gili-island-898vpoxydd": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
 "days": 1,
 "lat": "-8.407925",
 "lng": "115.185560",
@@ -5764,7 +5546,7 @@
 "title": "Magical Bali with Nusa Penida and Gili Island",
 "url": "https://highape.com/bangalore/events/magical-bali-with-nusa-penida-and-gili-island-898vpoxydd",
 "venue": "Bali",
-"views": 150
+"views": 151
 },
 "makalidurga-sunrise-trek-by-e2e-nig8x35ygh": {
 "checked": "2026-12-22",
@@ -5798,7 +5580,7 @@
 "title": "Makalidurga Sunrise Trek by e2e",
 "url": "https://highape.com/bangalore/events/makalidurga-sunrise-trek-by-e2e-nig8x35ygh",
 "venue": "Makalidurga",
-"views": 63
+"views": 69
 },
 "malluminati-christmas-edition-the-south-soul-qqxsbsyfvy": {
 "checked": "2026-12-22",
@@ -5832,7 +5614,7 @@
 "title": "Malluminati – Christmas Edition: The South Soul",
 "url": "https://highape.com/bangalore/events/malluminati-christmas-edition-the-south-soul-qqxsbsyfvy",
 "venue": "Three Monkeys Brewpub",
-"views": 224
+"views": 290
 },
 "masquerade-fiesta-new-year-eve-2027-urglx9dlrw": {
 "checked": "2026-12-22",
@@ -5872,10 +5654,10 @@
 "title": "Masquerade Fiesta – New Year Eve 2027",
 "url": "https://highape.com/bangalore/events/masquerade-fiesta-new-year-eve-2027-urglx9dlrw",
 "venue": "PLaY Arena",
-"views": 42
+"views": 46
 },
 "meghalaya-with-kaziranga-road-trip-christmas-and-new-year-0ha28i46zf": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
 "days": 1,
 "lat": null,
 "lng": null,
@@ -5906,6 +5688,53 @@
 "url": "https://highape.com/bangalore/events/meghalaya-with-kaziranga-road-trip-christmas-and-new-year-0ha28i46zf",
 "venue": "Meghalaya",
 "views": 367
+},
+"memories-of-tonight-2027-new-year-s-eve-2538dzv1zy": {
+"checked": "2026-12-26",
+"days": 4,
+"lat": "13.022970",
+"lng": "77.639524",
+"locality": "Kalyan Nagar",
+"min_price": 2499,
+"price": "₹2499",
+"slots": [
+[
+"2026-12-26T20:00",
+"2026-12-27T01:00"
+],
+[
+"2026-12-31T20:00",
+"2027-01-01T01:00"
+],
+[
+"2027-01-01T20:00",
+"2027-01-02T01:00"
+],
+[
+"2027-01-02T20:00",
+"2027-01-03T01:00"
+]
+],
+"start": "2026-12-26T20:00:00+05:30",
+"tags": [
+"Ashwin Shetty",
+"bangalore",
+"Bollywood Night",
+"Brick & Brew",
+"Brick & Brew Kalyan Nagar",
+"christmas",
+"commercial",
+"dj night",
+"kalyan nagar",
+"New Years Eve 2027",
+"Priyanka",
+"ticketed"
+],
+"times": 1,
+"title": "Memories Of Tonight 2027 – New Year’s Eve",
+"url": "https://highape.com/bangalore/events/memories-of-tonight-2027-new-year-s-eve-2538dzv1zy",
+"venue": "Brick & Brew Kalyan Nagar",
+"views": 9
 },
 "memories-of-tonight-2027-nye-party-at-brick-brew-87lefse7wk": {
 "checked": "2026-12-22",
@@ -5941,10 +5770,10 @@
 "title": "Memories Of Tonight 2027 – NYE Party at Brick & Brew",
 "url": "https://highape.com/bangalore/events/memories-of-tonight-2027-nye-party-at-brick-brew-87lefse7wk",
 "venue": "Brick & Brew Kalyan Nagar",
-"views": 28
+"views": 34
 },
 "merry-christmas-2026-oi70cws7ti": {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "days": 1,
 "lat": null,
 "lng": null,
@@ -5970,7 +5799,7 @@
 "title": "Merry Christmas  2026",
 "url": "https://highape.com/bangalore/events/merry-christmas-2026-oi70cws7ti",
 "venue": "Comfort INN Insys",
-"views": 43
+"views": 46
 },
 "miami-2027-electronic-city-s-biggest-nye-party-q4nummxlqa": {
 "checked": "2026-12-22",
@@ -6008,37 +5837,7 @@
 "title": "Miami 2027 – Electronic City's Biggest NYE Party",
 "url": "https://highape.com/bangalore/events/miami-2027-electronic-city-s-biggest-nye-party-q4nummxlqa",
 "venue": "The Godown E-City",
-"views": 110
-},
-"midi-drummer-live-music-band-at-don-t-tell-mama-rooftop-lounge-club-xz6s922yim": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.915755",
-"lng": "77.634531",
-"locality": "HSR-Layout",
-"min_price": 1000,
-"price": "₹1000",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"Band Performance",
-"bangalore",
-"commercial",
-"Don't Tell Mama",
-"HSR Layout",
-"live performance",
-"ticketed"
-],
-"times": 1,
-"title": "Midi Drummer Live | Christmas Night at Mama’s",
-"url": "https://highape.com/bangalore/events/midi-drummer-live-music-band-at-don-t-tell-mama-rooftop-lounge-club-xz6s922yim",
-"venue": "Don't Tell Mama",
-"views": 8
+"views": 128
 },
 "midnight-in-paris-2027-biggest-rooftop-open-air-nye-celebr-93vtygca8n": {
 "checked": "2026-12-24",
@@ -6070,7 +5869,7 @@
 "title": "Midnight in Paris 2027 – Biggest Rooftop Open-Air NYE ",
 "url": "https://highape.com/bangalore/events/midnight-in-paris-2027-biggest-rooftop-open-air-nye-celebr-93vtygca8n",
 "venue": "Kwarter Klub",
-"views": 85
+"views": 99
 },
 "midnight-in-the-sky-nye-2027-sarjapur-lrieosydiw": {
 "checked": "2026-12-22",
@@ -6108,7 +5907,7 @@
 "title": "Midnight in the Sky NYE 2027 – Sarjapur",
 "url": "https://highape.com/bangalore/events/midnight-in-the-sky-nye-2027-sarjapur-lrieosydiw",
 "venue": "Vapour Brewery and Diner",
-"views": 115
+"views": 129
 },
 "midnight-masquerade-new-year-s-eve-2027-r7gev773fo": {
 "checked": "2026-12-22",
@@ -6142,7 +5941,62 @@
 "title": "Midnight Masquerade NYE 2027",
 "url": "https://highape.com/bangalore/events/midnight-masquerade-new-year-s-eve-2027-r7gev773fo",
 "venue": "Hotel Grand Mercure",
-"views": 2053
+"views": 2129
+},
+"midnight-werewolf-game-night-y8xgnvbuv5": {
+"checked": "2026-12-26",
+"days": 6,
+"lat": "12.917118",
+"lng": "77.592704",
+"locality": "Jayanagar",
+"min_price": 399,
+"price": "₹399",
+"slots": [
+[
+"2026-12-26T23:00",
+"2026-12-27T02:30"
+],
+[
+"2027-01-02T23:00",
+"2027-01-03T02:30"
+],
+[
+"2027-01-09T23:00",
+"2027-01-10T02:30"
+],
+[
+"2027-01-16T23:00",
+"2027-01-17T02:30"
+],
+[
+"2027-01-23T23:00",
+"2027-01-24T02:30"
+],
+[
+"2027-01-30T23:00",
+"2027-01-31T02:30"
+]
+],
+"start": "2026-12-26T23:00:00+05:30",
+"tags": [
+"Ambalipura",
+"bangalore",
+"Entertainment Hubs",
+"Euphoria Cafe",
+"Game zones",
+"games",
+"Indoor Activities",
+"jayanagar",
+"Koramangala",
+"Mushroom Studio - Learn, Connect & Grow",
+"Odyssey Vibes",
+"ticketed"
+],
+"times": 1,
+"title": "Saturday Midnight Werewolf – Trust No One!",
+"url": "https://highape.com/bangalore/events/midnight-werewolf-game-night-y8xgnvbuv5",
+"venue": "Odyssey Vibes",
+"views": 1004
 },
 "mmxxvii-opening-night-ft-lobo-miro-nye-2027-8wgmfuw7fb": {
 "checked": "2026-12-22",
@@ -6181,7 +6035,7 @@
 "title": "MMXXVII Rooftop Opening Night ft. Lobo Miro – NYE 2027",
 "url": "https://highape.com/bangalore/events/mmxxvii-opening-night-ft-lobo-miro-nye-2027-8wgmfuw7fb",
 "venue": "Skyye",
-"views": 176
+"views": 208
 },
 "monday-mischief-at-sugar-factory-reloaded-eokdtjfhxn": {
 "checked": "2026-12-22",
@@ -6216,7 +6070,7 @@
 "title": "Monday Mischief | Sugar Factory Reloaded",
 "url": "https://highape.com/bangalore/events/monday-mischief-at-sugar-factory-reloaded-eokdtjfhxn",
 "venue": "Sugar Factory Reloaded",
-"views": 902
+"views": 906
 },
 "monday-muse-at-hod-club-koramangala-30kf1xrwzp": {
 "checked": "2026-12-22",
@@ -6320,103 +6174,7 @@
 "title": "Mysore One Day Trip From Bangalore By e2e",
 "url": "https://highape.com/bangalore/events/mysore-one-day-trip-from-bangalore-by-e2e-3kty8mgw60",
 "venue": "Mysore",
-"views": 469
-},
-"nakhra-christmas-friday-at-badmaash-kormangala-sv2jij8k18": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.934848",
-"lng": "77.613900",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T08:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T08:00:00+05:30",
-"tags": [
-"Badmaash Koramangala",
-"bangalore",
-"Bolly-Tech",
-"Bollywood Night",
-"christmas",
-"dj night",
-"DJ Nikz",
-"DJ Sisko",
-"Guestlist",
-"jayasimha events",
-"Koramangala"
-],
-"times": 1,
-"title": "Nakhra Christmas – Bollywood & Punjabi Night",
-"url": "https://highape.com/bangalore/events/nakhra-christmas-friday-at-badmaash-kormangala-sv2jij8k18",
-"venue": "Badmaash Koramangala",
-"views": 56
-},
-"nakhra-friday-the-badmaash-christmas-wr1ce8yekk": {
-"checked": "2026-12-24",
-"days": 1,
-"lat": "12.934792",
-"lng": "77.613928",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"Badmaash Lounge",
-"bangalore",
-"Bollywood Night",
-"dj night",
-"DJ Sisko",
-"EVENTUROUZ NETWORKS",
-"Guestlist",
-"Koramangala"
-],
-"times": 1,
-"title": "Nakhra Friday – The Badmaash Christmas",
-"url": "https://highape.com/bangalore/events/nakhra-friday-the-badmaash-christmas-wr1ce8yekk",
-"venue": "Badmaash Lounge",
-"views": 3
-},
-"nakra-friday-night-bollywood-night-badmaash-koramangala-chfapkp5qx": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.934848",
-"lng": "77.613900",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T00:45"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"Badmaash Koramangala",
-"bangalore",
-"Bollywood Night",
-"dj jeevan",
-"dj night",
-"Guestlist",
-"Jeevan Gowda",
-"Koramangala"
-],
-"times": 1,
-"title": "Nakra Friday Night (Bollywood Night) Badmaash Koramangala",
-"url": "https://highape.com/bangalore/events/nakra-friday-night-bollywood-night-badmaash-koramangala-chfapkp5qx",
-"venue": "Badmaash Koramangala",
-"views": 75
+"views": 476
 },
 "namma-nye-2027-p32pfidyx8": {
 "checked": "2026-12-25",
@@ -6453,7 +6211,7 @@
 "title": "Hello 2027!!!!",
 "url": "https://highape.com/bangalore/events/namma-nye-2027-p32pfidyx8",
 "venue": "The Templ Park – Restaurant & Pub, Nagarbhavi",
-"views": 181
+"views": 194
 },
 "naqab-nasha-new-year-s-eve-g57nlvqz7q": {
 "checked": "2026-12-22",
@@ -6490,7 +6248,7 @@
 "title": "Naqab Nasha – Bollywood New Year Party 2027",
 "url": "https://highape.com/bangalore/events/naqab-nasha-new-year-s-eve-g57nlvqz7q",
 "venue": "Barsana Hotel and Resorts",
-"views": 83
+"views": 106
 },
 "nattu-nattu-night-telugu-new-year-special-2027-h0nmvq0olf": {
 "checked": "2026-12-22",
@@ -6527,42 +6285,7 @@
 "title": "Nattu Nattu Night – Telugu New Year Special 2027",
 "url": "https://highape.com/bangalore/events/nattu-nattu-night-telugu-new-year-special-2027-h0nmvq0olf",
 "venue": "Rey Bar & Kitchen",
-"views": 307
-},
-"naughty-young-desi-s-christmas-party-08t16s0cp1": {
-"checked": "2026-12-25",
-"days": 1,
-"lat": "12.945736",
-"lng": "77.619867",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-" bengaluru",
-"bangalore",
-"Bollywood Night",
-"commercial",
-"dj night",
-"EDM",
-"Fireball Entertainments",
-"Guestlist",
-"Koramangala",
-"Ladies Night",
-"offers",
-"Skydance Arena"
-],
-"times": 1,
-"title": "Naughty Young Desi's - Christmas Party",
-"url": "https://highape.com/bangalore/events/naughty-young-desi-s-christmas-party-08t16s0cp1",
-"venue": "Skydance Arena",
-"views": 21
+"views": 393
 },
 "neon-theme-nye-2027-celebrity-dj-night-b2chsacjx8": {
 "checked": "2026-12-22",
@@ -6598,7 +6321,7 @@
 "title": "Neon Theme NYE 2027 – Celebrity DJ Night",
 "url": "https://highape.com/bangalore/events/neon-theme-nye-2027-celebrity-dj-night-b2chsacjx8",
 "venue": "Drava",
-"views": 330
+"views": 351
 },
 "new-year-2027-0hytgn96n9": {
 "checked": "2026-12-25",
@@ -6637,7 +6360,7 @@
 "title": "Neon New Year 2027 | Reboot The Pub",
 "url": "https://highape.com/bangalore/events/new-year-2027-0hytgn96n9",
 "venue": "Reboot The Pub",
-"views": 127
+"views": 136
 },
 "new-year-2027-celebration-gettogether-odyssey-vibes-rnuurffw03": {
 "checked": "2026-12-22",
@@ -6671,7 +6394,7 @@
 "title": "New Year 2027 Celebration GetTogether – Odyssey Vibes",
 "url": "https://highape.com/bangalore/events/new-year-2027-celebration-gettogether-odyssey-vibes-rnuurffw03",
 "venue": "Mushroom Studio - Learn, Connect & Grow",
-"views": 24
+"views": 25
 },
 "new-year-2027-celebration-ginza-pub-wctzzrykyx": {
 "checked": "2026-12-22",
@@ -6702,7 +6425,7 @@
 "title": "Ginza NYE 2027 – New Year Celebration",
 "url": "https://highape.com/bangalore/events/new-year-2027-celebration-ginza-pub-wctzzrykyx",
 "venue": "Ginza",
-"views": 912
+"views": 994
 },
 "new-year-2027-nl5jw419uv": {
 "checked": "2026-12-22",
@@ -6738,7 +6461,45 @@
 "title": "New Year 2027 – The Ultimate Celebration",
 "url": "https://highape.com/bangalore/events/new-year-2027-nl5jw419uv",
 "venue": "Hidden Island Resort",
-"views": 131
+"views": 142
+},
+"new-year-2027-party-fd1fvxdb8d": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.987700",
+"lng": "77.726776",
+"locality": "Whitefield",
+"min_price": 999,
+"price": "₹999",
+"slots": [
+[
+"2026-12-31T20:00",
+"2027-01-01T01:00"
+]
+],
+"start": "2026-12-31T20:00:00+05:30",
+"tags": [
+" Parking Available",
+"bangalore",
+"Bollywood Night",
+"commercial",
+"dance floor",
+"dj night",
+"Less Than 3500 for two",
+"Live Jamming",
+"live performance",
+"Neeru Bar & Kitchen",
+"Neeru Bar and Kitchen",
+"New Years Eve 2027",
+"stags allowed",
+"ticketed",
+"Whitefield"
+],
+"times": 1,
+"title": "New Year’s Eve 2027 Celebration at Neeru Bar & Kitchen",
+"url": "https://highape.com/bangalore/events/new-year-2027-party-fd1fvxdb8d",
+"venue": "Neeru Bar and Kitchen",
+"views": 7
 },
 "new-year-2027-tpvnls8nnl": {
 "checked": "2026-12-22",
@@ -6772,7 +6533,7 @@
 "title": "New Year 2027 - Tamil Music",
 "url": "https://highape.com/bangalore/events/new-year-2027-tpvnls8nnl",
 "venue": "Gstreet",
-"views": 575
+"views": 664
 },
 "new-year-bash-2027-wbkx4g6icb": {
 "checked": "2026-12-22",
@@ -6808,7 +6569,7 @@
 "title": "New Year Bash 2027",
 "url": "https://highape.com/bangalore/events/new-year-bash-2027-wbkx4g6icb",
 "venue": "GToxe (The Premium Rooftop Vibe)",
-"views": 1058
+"views": 1103
 },
 "new-year-bash-at-tropika-brewing-company-fo66p7l39p": {
 "checked": "2026-12-22",
@@ -6848,7 +6609,7 @@
 "title": "New Year Bash at Tropika Brewing Company",
 "url": "https://highape.com/bangalore/events/new-year-bash-at-tropika-brewing-company-fo66p7l39p",
 "venue": "Tropika Brewing Co",
-"views": 81
+"views": 105
 },
 "new-year-bash-g9titdkh6f": {
 "checked": "2026-12-22",
@@ -6887,7 +6648,7 @@
 "title": "Grand New Year Celebration 2027 – Church Street, Bengaluru",
 "url": "https://highape.com/bangalore/events/new-year-bash-g9titdkh6f",
 "venue": "CBD Central Bar District",
-"views": 31
+"views": 40
 },
 "new-year-celebartion-at-house-of-commons-indiranagar-b705ewg56e": {
 "checked": "2026-12-22",
@@ -6922,7 +6683,7 @@
 "title": "New Year Celebartion at House of Commons, Indiranagar",
 "url": "https://highape.com/bangalore/events/new-year-celebartion-at-house-of-commons-indiranagar-b705ewg56e",
 "venue": "House of Commons",
-"views": 177
+"views": 183
 },
 "new-year-celebration-at-1131-bar-kitchen-v71ieindwo": {
 "checked": "2026-12-22",
@@ -6953,7 +6714,7 @@
 "title": "One Last Round 2026 – Rooftop New Year’s Eve Bash",
 "url": "https://highape.com/bangalore/events/new-year-celebration-at-1131-bar-kitchen-v71ieindwo",
 "venue": "1131 Bar + Kitchen",
-"views": 155
+"views": 167
 },
 "new-year-celebration-at-house-of-commons-hsr-layout-2jgtvfhy5o": {
 "checked": "2026-12-22",
@@ -6987,7 +6748,7 @@
 "title": "New Year Celebration at House of Commons, HSR Layout",
 "url": "https://highape.com/bangalore/events/new-year-celebration-at-house-of-commons-hsr-layout-2jgtvfhy5o",
 "venue": "House of Commons",
-"views": 88
+"views": 96
 },
 "new-year-celebration-at-house-of-commons-jp-nagar-sm9a0iyc6w": {
 "checked": "2026-12-22",
@@ -7022,7 +6783,7 @@
 "title": "New Year Celebration at House of Commons, JP Nagar",
 "url": "https://highape.com/bangalore/events/new-year-celebration-at-house-of-commons-jp-nagar-sm9a0iyc6w",
 "venue": "House of Commons JP Nagar",
-"views": 88
+"views": 93
 },
 "new-year-celebration-at-house-of-commons-koramangala-8arf938ymd": {
 "checked": "2026-12-22",
@@ -7057,10 +6818,10 @@
 "title": "New Year Celebration at House of Commons, Koramangala",
 "url": "https://highape.com/bangalore/events/new-year-celebration-at-house-of-commons-koramangala-8arf938ymd",
 "venue": "House of Commons",
-"views": 165
+"views": 173
 },
 "new-year-celebration-at-house-of-commons-yelahanka-4sw5bsorw3": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
 "days": 1,
 "lat": "13.098325",
 "lng": "77.573473",
@@ -7090,8 +6851,8 @@
 "times": 1,
 "title": "New Year Celebration at House of Commons, Yelahanka",
 "url": "https://highape.com/bangalore/events/new-year-celebration-at-house-of-commons-yelahanka-4sw5bsorw3",
-"venue": "House Of Commons",
-"views": 197
+"venue": "House Of Commons - Yelahanka",
+"views": 210
 },
 "new-year-celebration-at-terrace-bar-kitchen-1va3m3xb3a": {
 "checked": "2026-12-22",
@@ -7122,7 +6883,7 @@
 "title": "New Year Celebration at Terrace Bar & Kitchen",
 "url": "https://highape.com/bangalore/events/new-year-celebration-at-terrace-bar-kitchen-1va3m3xb3a",
 "venue": "Terrace Bar & Kitchen",
-"views": 167
+"views": 180
 },
 "new-year-celebration-orah-brew-garden-yelahanka-k3qdy5l951": {
 "checked": "2026-12-22",
@@ -7157,7 +6918,45 @@
 "title": "New Year Celebration - Orah Brew Garden-Yelahanka",
 "url": "https://highape.com/bangalore/events/new-year-celebration-orah-brew-garden-yelahanka-k3qdy5l951",
 "venue": "Orah Brew Garden",
-"views": 74
+"views": 106
+},
+"new-year-eve-2027-agra-uwuhmlh1oc": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "27.155936",
+"lng": "78.056865",
+"locality": "Tajganj",
+"min_price": 1199,
+"price": "₹1199",
+"slots": [
+[
+"2026-12-31T19:00",
+"2027-01-01T02:00"
+]
+],
+"start": "2026-12-31T19:00:00+05:30",
+"tags": [
+" Parking Available",
+"Agra",
+"Bollywood Night",
+"commercial",
+"dance floor",
+"dj night",
+"Food & Drinks",
+"Hotel Harsh Vilas",
+"kids allowed",
+"La Alphonso",
+"Less Than 3500 for two",
+"New Years Eve 2027",
+"stags allowed",
+"Tajganj",
+"ticketed"
+],
+"times": 1,
+"title": "New Year’s Eve 2027 – Agra",
+"url": "https://highape.com/bangalore/events/new-year-eve-2027-agra-uwuhmlh1oc",
+"venue": "Hotel Harsh Vilas",
+"views": 4
 },
 "new-year-eve-2027-at-toca-terrace-y1p9in7cdl": {
 "checked": "2026-12-22",
@@ -7189,7 +6988,44 @@
 "title": "New Year's Eve 2027 at TOCA Terrace",
 "url": "https://highape.com/bangalore/events/new-year-eve-2027-at-toca-terrace-y1p9in7cdl",
 "venue": "Toca Brigade",
-"views": 282
+"views": 301
+},
+"new-year-eve-at-hod-club-79ts6bhnxf": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.933648",
+"lng": "77.614883",
+"locality": "Koramangala",
+"min_price": 1500,
+"price": "₹1500",
+"slots": [
+[
+"2026-12-31T20:00",
+"2027-01-01T01:00"
+]
+],
+"start": "2026-12-31T20:00:00+05:30",
+"tags": [
+" Parking Available",
+"bangalore",
+"Bollywood Night",
+"commercial",
+"dj night",
+"HOD - House Of Dopamine",
+"HOD - House Of Dopamine Brewery LLP",
+"Johny",
+"Koramangala",
+"Less Than 6500 for two",
+"New Years Eve 2027",
+"stags allowed",
+"ticketed",
+"Unlimited Food & Drinks"
+],
+"times": 1,
+"title": "The Portal To Future – NYE 2027 At HOD Club",
+"url": "https://highape.com/bangalore/events/new-year-eve-at-hod-club-79ts6bhnxf",
+"venue": "HOD - House Of Dopamine Brewery LLP",
+"views": 14
 },
 "new-year-house-party-ye101i0p05": {
 "checked": "2026-12-25",
@@ -7223,7 +7059,7 @@
 "title": "New Year House Party 2027 – Koramangala",
 "url": "https://highape.com/bangalore/events/new-year-house-party-ye101i0p05",
 "venue": "Heritage Haven Spacez Villa",
-"views": 54
+"views": 76
 },
 "new-year-jashn-2027-at-badmaash-e-city-opmq49q8c1": {
 "checked": "2026-12-22",
@@ -7262,7 +7098,7 @@
 "title": "New Year Jashn 2027 At Badmaash E-city",
 "url": "https://highape.com/bangalore/events/new-year-jashn-2027-at-badmaash-e-city-opmq49q8c1",
 "venue": "Badmaash E-City",
-"views": 20
+"views": 23
 },
 "new-year-jashn-2027-g4nwc6r52d": {
 "checked": "2026-12-22",
@@ -7301,7 +7137,7 @@
 "title": "New Year Jashn 2027 At Badmaash Sarjapur",
 "url": "https://highape.com/bangalore/events/new-year-jashn-2027-g4nwc6r52d",
 "venue": "Badmaash Sarjapur",
-"views": 40
+"views": 43
 },
 "new-year-lakeside-stay-camping-in-bangalore-1m5n98xhzc": {
 "checked": "2026-12-22",
@@ -7344,7 +7180,7 @@
 "title": "Adventure New Year Lakeside Camping Bangalore - NYE 2027",
 "url": "https://highape.com/bangalore/events/new-year-lakeside-stay-camping-in-bangalore-1m5n98xhzc",
 "venue": "Nature Adventure Camp",
-"views": 1397
+"views": 1522
 },
 "new-year-opening-bell-2027-ft-dj-eatz-at-panacea-gbdt602ne4": {
 "checked": "2026-12-22",
@@ -7379,7 +7215,7 @@
 "title": "New Year Opening Bell 2027 Ft DJ EATZ at Panacea",
 "url": "https://highape.com/bangalore/events/new-year-opening-bell-2027-ft-dj-eatz-at-panacea-gbdt602ne4",
 "venue": "Panacea Blr",
-"views": 106
+"views": 118
 },
 "new-year-party-3quft41e7r": {
 "checked": "2026-12-22",
@@ -7416,7 +7252,7 @@
 "title": "Paradox Presents Biggest New Year Party 2027",
 "url": "https://highape.com/bangalore/events/new-year-party-3quft41e7r",
 "venue": "Paradox Pub",
-"views": 51
+"views": 56
 },
 "new-year-party-in-bangalore-2027-zw6gddwxzu": {
 "checked": "2026-12-22",
@@ -7450,7 +7286,7 @@
 "title": "New Year Party in Bangalore 2027",
 "url": "https://highape.com/bangalore/events/new-year-party-in-bangalore-2027-zw6gddwxzu",
 "venue": "Triquetra (Aqua escape)",
-"views": 257
+"views": 261
 },
 "new-year-party-in-indore-first-morning-at-mahakal-new-year-2027-yl2a8ex9jy": {
 "checked": "2026-12-22",
@@ -7490,7 +7326,7 @@
 "title": "New Year 2027 – Indore Celebration & Mahakal Experience",
 "url": "https://highape.com/bangalore/events/new-year-party-in-indore-first-morning-at-mahakal-new-year-2027-yl2a8ex9jy",
 "venue": "Indore",
-"views": 82
+"views": 87
 },
 "new-year-party-skyfest-2027-mu1q5gzi7s": {
 "checked": "2026-12-24",
@@ -7530,7 +7366,7 @@
 "title": "New Year Party Skyfest 2027",
 "url": "https://highape.com/bangalore/events/new-year-party-skyfest-2027-mu1q5gzi7s",
 "venue": "Temple Tree Leisure",
-"views": 784
+"views": 1131
 },
 "new-year-party-the-grand-soiree-ub-city-d20w9tdaqm": {
 "checked": "2026-12-22",
@@ -7571,7 +7407,7 @@
 "title": "The Grand Soiree - UB City | Marriott New Year Celebration",
 "url": "https://highape.com/bangalore/events/new-year-party-the-grand-soiree-ub-city-d20w9tdaqm",
 "venue": "Marriott Executive Apartments Bengaluru UB City",
-"views": 1849
+"views": 2465
 },
 "new-year-party-velvete-2027-ilvsdsv9rv": {
 "checked": "2026-12-22",
@@ -7603,7 +7439,7 @@
 "title": "Velvete 2027",
 "url": "https://highape.com/bangalore/events/new-year-party-velvete-2027-ilvsdsv9rv",
 "venue": "Taj MG Road, Bengaluru",
-"views": 824
+"views": 835
 },
 "new-year-party-zv1cwdziil": {
 "checked": "2026-12-22",
@@ -7638,7 +7474,42 @@
 "title": "New Year Party",
 "url": "https://highape.com/bangalore/events/new-year-party-zv1cwdziil",
 "venue": "Paradox Pub",
-"views": 67
+"views": 76
+},
+"new-year-s-eve-2027-at-we-neighborhood-tu4zv3p4yb": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "13.001756",
+"lng": "77.632758",
+"locality": "Maruthi Sevanagar",
+"min_price": 1500,
+"price": "₹1500",
+"slots": [
+[
+"2026-12-31T20:00",
+"2027-01-01T12:15"
+]
+],
+"start": "2026-12-31T20:00:00+05:30",
+"tags": [
+" Parking Available",
+"bangalore",
+"commercial",
+"dance floor",
+"dj night",
+"Maruthi Sevanagar",
+"New Years Eve 2027",
+"stags allowed",
+"ticketed",
+"Unlimited Food & Drinks",
+"We Neighborhood Banaswadi",
+"We:Neighborhood"
+],
+"times": 1,
+"title": "New Year's Eve 2027 At We : Neighborhood",
+"url": "https://highape.com/bangalore/events/new-year-s-eve-2027-at-we-neighborhood-tu4zv3p4yb",
+"venue": "We Neighborhood Banaswadi",
+"views": 6
 },
 "new-year-s-eve-2027-ft-sulectro-at-skygarden-os7zkbidxq": {
 "checked": "2026-12-22",
@@ -7676,7 +7547,7 @@
 "title": "SKYFALL 2027 – New Year's Eve Celebration",
 "url": "https://highape.com/bangalore/events/new-year-s-eve-2027-ft-sulectro-at-skygarden-os7zkbidxq",
 "venue": "Skygarden Bar & Kitchen koramangala",
-"views": 136
+"views": 148
 },
 "new-year-s-eve-2027-lemon-tree-suites-whitefield-72e2zygdnv": {
 "checked": "2026-12-23",
@@ -7719,7 +7590,7 @@
 "title": "New Year's Eve 2027 – Lemon Tree Suites, Whitefield",
 "url": "https://highape.com/bangalore/events/new-year-s-eve-2027-lemon-tree-suites-whitefield-72e2zygdnv",
 "venue": "Lemon Tree Suites ,Whitefield, Bengaluru",
-"views": 510
+"views": 570
 },
 "new-year-s-eve-2027-rllqiky85k": {
 "checked": "2026-12-24",
@@ -7756,7 +7627,7 @@
 "title": "New Year's Eve 2027 Celebration",
 "url": "https://highape.com/bangalore/events/new-year-s-eve-2027-rllqiky85k",
 "venue": "Hungry Hippie",
-"views": 40
+"views": 43
 },
 "new-year-s-eve-dinner-the-creek-fumrqn157q": {
 "checked": "2026-12-25",
@@ -7794,10 +7665,10 @@
 "title": "New Year's Eve Dinner | The Creek – Welcome 2027",
 "url": "https://highape.com/bangalore/events/new-year-s-eve-dinner-the-creek-fumrqn157q",
 "venue": "The Creek",
-"views": 13
+"views": 27
 },
 "new-year-s-eve-kukma00dkw": {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "days": 1,
 "lat": "12.721173",
 "lng": "77.279940",
@@ -7828,55 +7699,55 @@
 "times": 1,
 "title": "New Year 2027 – The Grand Celebration at Akash Lavish Resort",
 "url": "https://highape.com/bangalore/events/new-year-s-eve-kukma00dkw",
-"venue": "Ramanagara",
-"views": 12
+"venue": "Ramanagara - Akash Lavish Resort",
+"views": 21
 },
-"new-year-s-eve-rooftop-countdown-2027-at-biere-kraft-4e1ff1jiqv": {
-"checked": "2026-12-25",
+"new-year-s-eve-masquerade-party-at-sly-featuring-dj-revant-o99qbhwtf4": {
+"checked": "2026-12-26",
 "days": 1,
-"lat": "12.982011",
-"lng": "77.692733",
-"locality": "Mahadevapura",
-"min_price": 100,
-"price": "₹100",
+"lat": "12.994718",
+"lng": "77.615015",
+"locality": "Frazer Town",
+"min_price": null,
+"price": "Free",
 "slots": [
 [
-"2026-12-31T21:00",
-"2027-01-01T00:00"
+"2026-12-31T20:00",
+"2027-01-01T01:00"
 ]
 ],
-"start": "2026-12-31T21:00:00+05:30",
+"start": "2026-12-31T20:00:00+05:30",
 "tags": [
 " Parking Available",
 "bangalore",
-"biere kraft",
-"BIEREKRAFT BREW & KITCHEN",
+"Bollywood Night",
+"Budget Friendly",
+"commercial",
 "dance floor",
 "dj night",
 "Food & Drinks",
-"kids allowed",
-"Less Than 6500 for two",
-"live performance",
-"mahadevapura",
+"Frazer Town",
+"Guestlist",
+"Joel Melroy Pinto",
 "New Years Eve 2027",
-"stags allowed",
-"ticketed",
-"Unlimited Food & Drinks"
+"Revant",
+"SLY BENGALURU",
+"stags allowed"
 ],
 "times": 1,
-"title": "New Year's Eve Rooftop Countdown 2027 at Biere Kraft",
-"url": "https://highape.com/bangalore/events/new-year-s-eve-rooftop-countdown-2027-at-biere-kraft-4e1ff1jiqv",
-"venue": "Biere Kraft",
-"views": 6
+"title": "New Year's Eve Masquerade Party at SLY Ft DJ Revant",
+"url": "https://highape.com/bangalore/events/new-year-s-eve-masquerade-party-at-sly-featuring-dj-revant-o99qbhwtf4",
+"venue": "SLY BENGALURU",
+"views": 5
 },
-"new-year-s-eve-rooftop-countdown-2027-at-biere-kraft-6onoxb948l": {
-"checked": "2026-12-25",
+"new-year-s-eve-rooftop-countdown-2027-at-biere-kraft-4e1ff1jiqv": {
+"checked": "2026-12-26",
 "days": 1,
 "lat": "12.982011",
 "lng": "77.692733",
 "locality": "Mahadevapura",
-"min_price": 1499,
-"price": "₹1499",
+"min_price": 999,
+"price": "₹999",
 "slots": [
 [
 "2026-12-31T21:00",
@@ -7894,17 +7765,20 @@
 "dance floor",
 "dj night",
 "Food & Drinks",
+"kids allowed",
+"Less Than 6500 for two",
 "live performance",
 "mahadevapura",
 "New Years Eve 2027",
 "stags allowed",
-"ticketed"
+"ticketed",
+"Unlimited Food & Drinks"
 ],
 "times": 1,
 "title": "New Year's Eve Rooftop Countdown 2027 at Biere Kraft",
-"url": "https://highape.com/bangalore/events/new-year-s-eve-rooftop-countdown-2027-at-biere-kraft-6onoxb948l",
+"url": "https://highape.com/bangalore/events/new-year-s-eve-rooftop-countdown-2027-at-biere-kraft-4e1ff1jiqv",
 "venue": "Biere Kraft",
-"views": "$undefined"
+"views": 18
 },
 "new-year-s-event-opening-bell-2027-jbcuhi57h8": {
 "checked": "2026-12-23",
@@ -7941,7 +7815,7 @@
 "title": "Opening Bell 2027 – New Year's Eve Party at Tipsy Bull",
 "url": "https://highape.com/bangalore/events/new-year-s-event-opening-bell-2027-jbcuhi57h8",
 "venue": "Tipsy Bull - Koramangala",
-"views": 19
+"views": 26
 },
 "new-year-s-event-opening-bell-2027-z6js65kyov": {
 "checked": "2026-12-23",
@@ -7979,7 +7853,7 @@
 "title": "Opening Bell 2027 – New Year's Eve Celebration",
 "url": "https://highape.com/bangalore/events/new-year-s-event-opening-bell-2027-z6js65kyov",
 "venue": "Tipsy Bull - The Bar Exchange",
-"views": 16
+"views": 22
 },
 "new-years-eve-gulp-1t73j7k6be": {
 "checked": "2026-12-22",
@@ -8016,7 +7890,7 @@
 "title": "Gulp NYE 2027 – Welcome the New Year ",
 "url": "https://highape.com/bangalore/events/new-years-eve-gulp-1t73j7k6be",
 "venue": "GULP - Pub | Bar | Restaurant",
-"views": 87
+"views": 93
 },
 "newyear-fashion-party-2027-7xubs7wyct": {
 "checked": "2026-12-22",
@@ -8056,7 +7930,7 @@
 "title": "NEWYEAR Fashion Party 2027",
 "url": "https://highape.com/bangalore/events/newyear-fashion-party-2027-7xubs7wyct",
 "venue": "Deck of Brews- Brewery & Kitchen",
-"views": 12
+"views": 18
 },
 "no-cap-mondays-gjqbbogzrv": {
 "checked": "2026-12-23",
@@ -8125,7 +7999,7 @@
 "title": "Noir Masquerade NYE 2027 at Monks BLR",
 "url": "https://highape.com/bangalore/events/noir-masquerade-nye-2027-at-monks-blr-qzy23ea0ih",
 "venue": "MONK'S BLR",
-"views": 79
+"views": 89
 },
 "nolimits-music-festival-ft-dj-suketu-qr5v182hm1": {
 "checked": "2026-12-25",
@@ -8158,7 +8032,7 @@
 "title": "Nolimits Music Festival Ft DJ Suketu",
 "url": "https://highape.com/bangalore/events/nolimits-music-festival-ft-dj-suketu-qr5v182hm1",
 "venue": "NoLimmits Lounge and Club",
-"views": 3
+"views": 8
 },
 "north-east-bollywood-night-hydpsh5e3b": {
 "checked": "2026-12-22",
@@ -8223,7 +8097,7 @@
 "title": "NOVALAND 2027 – Web of Wonder | Bangalore's Biggest New Year",
 "url": "https://highape.com/bangalore/events/novaland-2027-web-of-wonder-bangalore-s-biggest-new-year-2j45t3glcq",
 "venue": "Manpho Convention Centre",
-"views": 710
+"views": 908
 },
 "novara-2027-the-grand-new-year-s-eve-celebration-0vfry8liaz": {
 "checked": "2026-12-22",
@@ -8256,7 +8130,7 @@
 "title": "Novara 2027 – The Grand New Year's Eve Celebration",
 "url": "https://highape.com/bangalore/events/novara-2027-the-grand-new-year-s-eve-celebration-0vfry8liaz",
 "venue": "Aisiri elements",
-"views": 78
+"views": 81
 },
 "nye-2027-at-marriott-bollywood-open-air-concert-dlbz3lk058": {
 "checked": "2026-12-22",
@@ -8295,7 +8169,7 @@
 "title": "NYE 2027 – Marriott Whitefield | Bollywood Open Air Concert",
 "url": "https://highape.com/bangalore/events/nye-2027-at-marriott-bollywood-open-air-concert-dlbz3lk058",
 "venue": "Bengaluru Marriott Hotel Whitefield",
-"views": 767
+"views": 1003
 },
 "nye-2027-ft-dj-saif-new-year-s-eve-celebration-jnfuerypjg": {
 "checked": "2026-12-22",
@@ -8330,7 +8204,7 @@
 "title": "NYE 2027 Ft. DJ Saif – New Year’s Eve Celebration",
 "url": "https://highape.com/bangalore/events/nye-2027-ft-dj-saif-new-year-s-eve-celebration-jnfuerypjg",
 "venue": "Night Volt Pub & Resto Bar - Koramangala",
-"views": 184
+"views": 189
 },
 "nye-2027-the-mask-party-four-points-by-sheraton-55cvqqezyh": {
 "checked": "2026-12-22",
@@ -8371,7 +8245,7 @@
 "title": "NYE 2027 The Mask Party - Four Points By Sheraton",
 "url": "https://highape.com/bangalore/events/nye-2027-the-mask-party-four-points-by-sheraton-55cvqqezyh",
 "venue": "Four Points by Sheraton Visakhapatnam",
-"views": 155
+"views": 181
 },
 "nye-27-season-finale-the-final-countdown-at-ironhill-u13i7q044s": {
 "checked": "2026-12-22",
@@ -8412,7 +8286,7 @@
 "title": "NYE'27 Season Finale – The Final Countdown at Ironhill ",
 "url": "https://highape.com/bangalore/events/nye-27-season-finale-the-final-countdown-at-ironhill-u13i7q044s",
 "venue": "Ironhill Bengaluru",
-"views": 1389
+"views": 1475
 },
 "nye-after-zero-2027-the-wonder-wheel-experience-lo5s03orw9": {
 "checked": "2026-12-22",
@@ -8448,7 +8322,7 @@
 "title": "NYE After Zero 2027 – The Wonder Wheel Experience",
 "url": "https://highape.com/bangalore/events/nye-after-zero-2027-the-wonder-wheel-experience-lo5s03orw9",
 "venue": "South Avenue Grounds",
-"views": 4601
+"views": 5210
 },
 "nye-carnival-2027-dj-savanth-live-at-baadshaah-gu31w9mk8h": {
 "checked": "2026-12-22",
@@ -8483,7 +8357,7 @@
 "title": "NYE Carnival 2027 – DJ Savanth Live at Baadshaah",
 "url": "https://highape.com/bangalore/events/nye-carnival-2027-dj-savanth-live-at-baadshaah-gu31w9mk8h",
 "venue": "The Big Baadshaah",
-"views": 22
+"views": 31
 },
 "one-night-in-paris-new-year-s-eve-2027-5vu1tmy464": {
 "checked": "2026-12-22",
@@ -8523,7 +8397,7 @@
 "title": "One Night in Paris – New Year's Eve 2027",
 "url": "https://highape.com/bangalore/events/one-night-in-paris-new-year-s-eve-2027-5vu1tmy464",
 "venue": "Arena Brewhouse Bangalore",
-"views": 2034
+"views": 2346
 },
 "opa-2027-nye-at-mykos-7c8se5zoah": {
 "checked": "2026-12-22",
@@ -8563,7 +8437,7 @@
 "title": "OPA 2027 – NYE at Mykos",
 "url": "https://highape.com/bangalore/events/opa-2027-nye-at-mykos-7c8se5zoah",
 "venue": "Mykos Craft Kitchen & Bar",
-"views": 207
+"views": 233
 },
 "opening-bell-2027-nye-celebration-ft-dj-bhavesh-k11cntyvq7": {
 "checked": "2026-12-24",
@@ -8601,7 +8475,7 @@
 "title": "Opening Bell 2027 – NYE Celebration Ft DJ Bhavesh",
 "url": "https://highape.com/bangalore/events/opening-bell-2027-nye-celebration-ft-dj-bhavesh-k11cntyvq7",
 "venue": "Tipsy Bull Bar Exchange",
-"views": 29
+"views": 42
 },
 "opening-bell-2027-nye-celebration-ft-dj-guru-odl7fketfi": {
 "checked": "2026-12-23",
@@ -8639,7 +8513,7 @@
 "title": "Opening Bell 2027 – NYE Celebration Ft DJ Guru",
 "url": "https://highape.com/bangalore/events/opening-bell-2027-nye-celebration-ft-dj-guru-odl7fketfi",
 "venue": "Tipsy Bull - The Bar Exchange",
-"views": 16
+"views": 23
 },
 "opening-bell-2027-nye-celebration-ft-dj-puneet-ruk06iodg4": {
 "checked": "2026-12-23",
@@ -8677,7 +8551,7 @@
 "title": "Opening Bell 2027 – NYE Celebration Ft DJ Puneet",
 "url": "https://highape.com/bangalore/events/opening-bell-2027-nye-celebration-ft-dj-puneet-ruk06iodg4",
 "venue": "Tipsy Bull Brewhouse And Kitchen",
-"views": 10
+"views": 12
 },
 "opening-bell-2027-nye-celebration-ft-dj-ud-vm9qaoptgb": {
 "checked": "2026-12-24",
@@ -8714,38 +8588,7 @@
 "title": "Opening Bell 2027 – NYE Celebration Ft DJ UD",
 "url": "https://highape.com/bangalore/events/opening-bell-2027-nye-celebration-ft-dj-ud-vm9qaoptgb",
 "venue": "Tipsy Bull Brewhouse And Kitchen",
-"views": 19
-},
-"out-of-office-live-band-lwlkbjhjf0": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.933648",
-"lng": "77.614883",
-"locality": "Koramangala",
-"min_price": 249,
-"price": "₹249",
-"slots": [
-[
-"2026-12-25T21:00",
-"2026-12-25T23:00"
-]
-],
-"start": "2026-12-25T21:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"HOD - House Of Dopamine Brewery LLP",
-"Koramangala",
-"live performance",
-"Sufi",
-"ticketed",
-"TUC Experiences"
-],
-"times": 1,
-"title": "Out of office - Live Band",
-"url": "https://highape.com/bangalore/events/out-of-office-live-band-lwlkbjhjf0",
-"venue": "HOD - House Of Dopamine Brewery LLP",
-"views": 9
+"views": 36
 },
 "panache-2027-new-year-s-eve-party-at-jw-marriott-bengaluru-1p7mwjeyc4": {
 "checked": "2026-12-22",
@@ -8789,16 +8632,16 @@
 "title": "Panache 2027 – New Year’s Eve Party at JW Marriott Bengaluru",
 "url": "https://highape.com/bangalore/events/panache-2027-new-year-s-eve-party-at-jw-marriott-bengaluru-1p7mwjeyc4",
 "venue": "JW Marriott Hotel Bengaluru",
-"views": 565
+"views": 722
 },
 "paradise-2027-indranagar-biggest-new-year-party-x1v50w6udx": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
 "days": 1,
 "lat": "12.966476",
 "lng": "77.641723",
 "locality": "Indiranagar",
-"min_price": 500,
-"price": "₹500",
+"min_price": 1500,
+"price": "₹1500",
 "slots": [
 [
 "2026-12-31T19:00",
@@ -8807,25 +8650,30 @@
 ],
 "start": "2026-12-31T19:00:00+05:30",
 "tags": [
+" Parking Available",
 "bangalore",
 "Bollywood Night",
 "dj night",
+"dj shane",
 "EDM",
 "Indiranagar",
+"Less Than 6500 for two",
 "New Years Eve 2027",
 "Shane Events",
+"stags allowed",
 "ticketed",
+"Unlimited Food & Drinks",
 "Vesparo - Pulse"
 ],
 "times": 1,
 "title": "Paradise 2027 - Indranagar Biggest New Year Party",
 "url": "https://highape.com/bangalore/events/paradise-2027-indranagar-biggest-new-year-party-x1v50w6udx",
 "venue": "Vesparo - Pulse",
-"views": 350
+"views": 419
 },
 "paramotoring-in-bangalore-d66b8sb272": {
 "checked": "2026-12-22",
-"days": 38,
+"days": 37,
 "lat": "13.115466",
 "lng": "77.606998",
 "locality": "Yelahanka",
@@ -8873,7 +8721,7 @@
 "2026-12-27T09:00"
 ]
 ],
-"start": "2026-12-25T07:00:00+05:30",
+"start": "2026-12-26T07:00:00+05:30",
 "tags": [
 "Adventure",
 "bangalore",
@@ -8887,7 +8735,7 @@
 "title": "Paramotoring Adventure in Bangalore – Scenic Valley Flight",
 "url": "https://highape.com/bangalore/events/paramotoring-in-bangalore-d66b8sb272",
 "venue": "Yelahanka",
-"views": 60
+"views": 64
 },
 "plan-b-reunion-day-5t65dwxqza": {
 "checked": "2026-12-22",
@@ -8957,7 +8805,7 @@
 "title": "The Biggest Post Christmas Party",
 "url": "https://highape.com/bangalore/events/post-christmas-party-xxsicbps6a",
 "venue": "Paradox Pub",
-"views": 11
+"views": 23
 },
 "premiere-nye-2027-xyukkhfzrn": {
 "checked": "2026-12-22",
@@ -8996,14 +8844,14 @@
 "title": "Premiere NYE 2027 | New Year’s Eve at Premiere Hydra",
 "url": "https://highape.com/bangalore/events/premiere-nye-2027-xyukkhfzrn",
 "venue": "Hydra Club & Kitchen",
-"views": 197
+"views": 229
 },
 "project-2027-hsr-cgj2lnyn68": {
 "checked": "2026-12-25",
 "days": 1,
 "lat": "12.911884",
 "lng": "77.638788",
-"locality": null,
+"locality": "HSR Layout",
 "min_price": 1800,
 "price": "₹1800",
 "slots": [
@@ -9029,7 +8877,7 @@
 "title": "Project 2027 – NYE at HSR",
 "url": "https://highape.com/bangalore/events/project-2027-hsr-cgj2lnyn68",
 "venue": "Shift Lounge - HSR Layout",
-"views": 21
+"views": 30
 },
 "project-2027-marathahalli-ci9hhdrfpn": {
 "checked": "2026-12-25",
@@ -9068,7 +8916,7 @@
 "title": "Project 2027 – New Year's Eve at Shift Lounge",
 "url": "https://highape.com/bangalore/events/project-2027-marathahalli-ci9hhdrfpn",
 "venue": "Shift Lounge - Marathahalli",
-"views": 18
+"views": 27
 },
 "project-2027-shift-singasandra-55p67nzqs4": {
 "checked": "2026-12-23",
@@ -9109,7 +8957,7 @@
 "title": "Project 2027 Shift – Rooftop NYE Party",
 "url": "https://highape.com/bangalore/events/project-2027-shift-singasandra-55p67nzqs4",
 "venue": "Shift Lounge - Singasandra",
-"views": 39
+"views": 47
 },
 "reboot-royal-eclipse-new-year-2027-dj-night-gto4j0sucd": {
 "checked": "2026-12-22",
@@ -9147,7 +8995,7 @@
 "title": "Reboot Royal Eclipse – New Year 2027 DJ Night",
 "url": "https://highape.com/bangalore/events/reboot-royal-eclipse-new-year-2027-dj-night-gto4j0sucd",
 "venue": "Reboot The Pub",
-"views": 29
+"views": 36
 },
 "reveal-new-year-s-eve-2027-dn3mkyg9wy": {
 "checked": "2026-12-22",
@@ -9187,7 +9035,7 @@
 "title": "The New Era - NYE 2027",
 "url": "https://highape.com/bangalore/events/reveal-new-year-s-eve-2027-dn3mkyg9wy",
 "venue": "ICB INDIAN CRAFT BREWERY",
-"views": 276
+"views": 309
 },
 "rio-carnival-nye-2027-at-blah-blah-x-mall-of-asia-k57867wdjl": {
 "checked": "2026-12-22",
@@ -9220,7 +9068,7 @@
 "title": "Rio Carnival NYE 2027 at BLAH BLAH X Mall of Asia",
 "url": "https://highape.com/bangalore/events/rio-carnival-nye-2027-at-blah-blah-x-mall-of-asia-k57867wdjl",
 "venue": "BLAH BLA X",
-"views": 475
+"views": 544
 },
 "rio-carnival-season-12-the-grand-new-year-s-eve-celebratio-rhmoqotam3": {
 "checked": "2026-12-22",
@@ -9261,7 +9109,7 @@
 "title": "Rio Carnival Season 12 – The Grand New Year's Eve ",
 "url": "https://highape.com/bangalore/events/rio-carnival-season-12-the-grand-new-year-s-eve-celebratio-rhmoqotam3",
 "venue": "Vivanta Bengaluru, Whitefield",
-"views": 1122
+"views": 1234
 },
 "rio-de-janeiro-2027-bengaluru-s-biggest-open-air-rooftop-wwtuobba4h": {
 "checked": "2026-12-24",
@@ -9292,7 +9140,7 @@
 "title": "Rio de Janeiro 2027 – Bengaluru’s Biggest Open-Air Rooftop ",
 "url": "https://highape.com/bangalore/events/rio-de-janeiro-2027-bengaluru-s-biggest-open-air-rooftop-wwtuobba4h",
 "venue": "Cleo's Up Top",
-"views": 31
+"views": 34
 },
 "rise-of-rism-2027-fk0esrc2mn": {
 "checked": "2026-12-22",
@@ -9329,7 +9177,44 @@
 "title": "Rise of RISM 2027",
 "url": "https://highape.com/bangalore/events/rise-of-rism-2027-fk0esrc2mn",
 "venue": "RISM THE LUXURY CLUB",
-"views": 396
+"views": 433
+},
+"rizz-pub-koramangala-masquerade-nye-2027-3r2itkwbb6": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.934290",
+"lng": "77.616101",
+"locality": "Koramangala",
+"min_price": 149,
+"price": "₹149",
+"slots": [
+[
+"2026-12-31T20:00",
+"2027-01-01T01:00"
+]
+],
+"start": "2026-12-31T20:00:00+05:30",
+"tags": [
+" Parking Available",
+"Atabb Apromotions",
+"bangalore",
+"Bollywood Night",
+"Budget Friendly",
+"commercial",
+"dance floor",
+"dj night",
+"EDM",
+"Koramangala",
+"New Years Eve 2027",
+"Rizz Pub",
+"stags allowed",
+"ticketed"
+],
+"times": 1,
+"title": "Rizz Pub Koramangala – Masquerade NYE 2027",
+"url": "https://highape.com/bangalore/events/rizz-pub-koramangala-masquerade-nye-2027-3r2itkwbb6",
+"venue": "Rizz Pub",
+"views": 3
 },
 "roaring-27-new-year-s-eve-at-don-t-tell-mama-rooftop-club-and-lounge-hsr-layout-driaeeut2g": {
 "checked": "2026-12-22",
@@ -9358,7 +9243,7 @@
 "title": "Roaring '27 – New Year's Eve at Don't Tell Mama",
 "url": "https://highape.com/bangalore/events/roaring-27-new-year-s-eve-at-don-t-tell-mama-rooftop-club-and-lounge-hsr-layout-driaeeut2g",
 "venue": "Don't Tell Mama",
-"views": 273
+"views": 286
 },
 "roots-rituals-gathering-2027-a-satori-gathering-cw7atbb692": {
 "checked": "2026-12-22",
@@ -9393,7 +9278,7 @@
 "title": "Roots & Rituals Gathering 2027 – A Satori Gathering",
 "url": "https://highape.com/bangalore/events/roots-rituals-gathering-2027-a-satori-gathering-cw7atbb692",
 "venue": "Kodaikanal",
-"views": 1522
+"views": 1527
 },
 "royal-masquerade-ball-nye-2027-6odnfomyb9": {
 "checked": "2026-12-23",
@@ -9430,7 +9315,7 @@
 "title": "Royal Masquerade Ball NYE 2027",
 "url": "https://highape.com/bangalore/events/royal-masquerade-ball-nye-2027-6odnfomyb9",
 "venue": "The Studs - All Day Diner, Taproom, Sports Bar - Sahakarnagar",
-"views": 5
+"views": 8
 },
 "royal-masquerade-ball-nye-2027-z9ciq6yi5w": {
 "checked": "2026-12-23",
@@ -9467,41 +9352,7 @@
 "title": "Royal Masquerade Ball NYE 2027",
 "url": "https://highape.com/bangalore/events/royal-masquerade-ball-nye-2027-z9ciq6yi5w",
 "venue": "The Studs - All Day Diner, Taproom, Sports Bar - Sahakarnagar",
-"views": 3
-},
-"santa-kollywood-tamil-dj-night-lp1cis8uwy": {
-"checked": "2026-12-24",
-"days": 1,
-"lat": "12.933258",
-"lng": "77.613791",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T19:00",
-"2026-12-26T00:30"
-]
-],
-"start": "2026-12-25T19:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"christmas",
-"Dj Charlesss",
-"dj night",
-"GToxe (The Premium Rooftop Vibe)",
-"Guestlist",
-"Koramangala",
-"Ladies Night",
-"Namma Vibes",
-"Regional Music"
-],
-"times": 1,
-"title": "Santa Kollywood – Tamil DJ Night",
-"url": "https://highape.com/bangalore/events/santa-kollywood-tamil-dj-night-lp1cis8uwy",
-"venue": "GToxe (The Premium Rooftop Vibe)",
-"views": 33
+"views": 7
 },
 "sashiko-stitch-journal-christmas-artsy-workshop-hvb3iqvc9b": {
 "checked": "2026-12-22",
@@ -9533,7 +9384,7 @@
 "title": "Sashiko Stitch Journal - Christmas Artsy Workshop",
 "url": "https://highape.com/bangalore/events/sashiko-stitch-journal-christmas-artsy-workshop-hvb3iqvc9b",
 "venue": "Pinball",
-"views": 210
+"views": 243
 },
 "saturday-at-mama-s-a-tribute-to-shakira-w1dottrpzm": {
 "checked": "2026-12-22",
@@ -9564,7 +9415,7 @@
 "title": "Saturday at Mama’s – A Tribute to Shakira",
 "url": "https://highape.com/bangalore/events/saturday-at-mama-s-a-tribute-to-shakira-w1dottrpzm",
 "venue": "Don't Tell Mama",
-"views": 20
+"views": 21
 },
 "saturday-let-s-party-at-happy-brew-koramangala-bf6opkhf0h": {
 "checked": "2026-12-22",
@@ -9614,7 +9465,7 @@
 "title": "Saturday Let`s Party At: Happy Brew, Koramangala",
 "url": "https://highape.com/bangalore/events/saturday-let-s-party-at-happy-brew-koramangala-bf6opkhf0h",
 "venue": "Happy Brew - Bar & Kitchen",
-"views": 30
+"views": 31
 },
 "saturday-unleashed-ft-olly-esse-at-the-club-at-mama-s-don-t-tell-mama-koramangala-skmj1b7b8r": {
 "checked": "2026-12-24",
@@ -9649,43 +9500,6 @@
 "url": "https://highape.com/bangalore/events/saturday-unleashed-ft-olly-esse-at-the-club-at-mama-s-don-t-tell-mama-koramangala-skmj1b7b8r",
 "venue": "Don't Tell Mama - Koramangala",
 "views": 10
-},
-"secret-santa-christmas-celebration-ft-ashish-bhatia-art-9e17qo6wqy": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.937676",
-"lng": "77.626986",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"Ashish Bhatia",
-"bangalore",
-"Bollywood Night",
-"christmas",
-"commercial",
-"dj night",
-"Free Entry",
-"Guestlist",
-"Koramangala",
-"Magique",
-"punjabi night",
-"RichBoyz",
-"RichBoyzblr",
-"Saturday"
-],
-"times": 1,
-"title": "Secret Santa – Christmas Celebration Ft. Ashish Bhatia & ART",
-"url": "https://highape.com/bangalore/events/secret-santa-christmas-celebration-ft-ashish-bhatia-art-9e17qo6wqy",
-"venue": "Magique",
-"views": 45
 },
 "sensation-2027-new-year-s-eve-l766iip8lq": {
 "checked": "2026-12-22",
@@ -9737,7 +9551,7 @@
 "title": "Sensation 2027 – The Grand New Year's Eve Celebration",
 "url": "https://highape.com/bangalore/events/sensation-2027-new-year-s-eve-l766iip8lq",
 "venue": "Grand Mercure Bengaluru at Gopalan Mall",
-"views": 2986
+"views": 3650
 },
 "shaandar-saturday-n0zrgkqlo2": {
 "checked": "2026-12-22",
@@ -9774,7 +9588,7 @@
 "title": "Shaandar Saturday",
 "url": "https://highape.com/bangalore/events/shaandar-saturday-n0zrgkqlo2",
 "venue": "Hydra Club & Kitchen",
-"views": 553
+"views": 557
 },
 "shakesbierre-sky-affair-2027-52w6v8auy9": {
 "checked": "2026-12-22",
@@ -9813,7 +9627,7 @@
 "title": "Sky Affair 2027 Brigade Biggest Open Air Rooftop NYE Party",
 "url": "https://highape.com/bangalore/events/shakesbierre-sky-affair-2027-52w6v8auy9",
 "venue": "ShakesBierre- Brewpub & Kitchen",
-"views": 535
+"views": 657
 },
 "sham-e-sufi-live-sufi-music-by-chinmay-u3tmo9u4lp": {
 "checked": "2026-12-24",
@@ -9845,7 +9659,7 @@
 "title": "Sham-e-Sufi | Live Sufi Music by Chinmay",
 "url": "https://highape.com/bangalore/events/sham-e-sufi-live-sufi-music-by-chinmay-u3tmo9u4lp",
 "venue": "BudBee Restobar 104",
-"views": 1
+"views": 89
 },
 "shivagange-sunrise-trek-d7zsnghr40": {
 "checked": "2026-12-22",
@@ -9879,7 +9693,7 @@
 "title": "Shivagange Sunrise Trek By e2e",
 "url": "https://highape.com/bangalore/events/shivagange-sunrise-trek-d7zsnghr40",
 "venue": "Shivagange Betta Tremendous Trekkers from - {KS}",
-"views": 29
+"views": 31
 },
 "showtime-2027-season-8-v8fqh6wc2d": {
 "checked": "2026-12-22",
@@ -9916,7 +9730,7 @@
 "title": "Showtime 2027 – Season 8",
 "url": "https://highape.com/bangalore/events/showtime-2027-season-8-v8fqh6wc2d",
 "venue": "Nirantara Resort & Spa",
-"views": 197
+"views": 212
 },
 "silver-soir-e-2027-at-m-cafe-marriott-whitefield-f2ucozedyl": {
 "checked": "2026-12-23",
@@ -9954,7 +9768,7 @@
 "title": " Silver Soirée 2027 at M Cafe, Marriott Whitefield",
 "url": "https://highape.com/bangalore/events/silver-soir-e-2027-at-m-cafe-marriott-whitefield-f2ucozedyl",
 "venue": "Bengaluru Marriott Hotel Whitefield",
-"views": 43
+"views": 53
 },
 "sip-bedazzle-diy-customisation-workshop-hqfdoj1hqp": {
 "checked": "2026-12-22",
@@ -10022,7 +9836,7 @@
 "title": "Skandagiri Sunrise Trek By e2e",
 "url": "https://highape.com/bangalore/events/skandagiri-sunrise-trek-by-e2e-kc5el2f5v6",
 "venue": "Skandagiri Hills",
-"views": 768
+"views": 779
 },
 "skyland-2027-bengaluru-s-biggest-open-air-rooftop-new-year-4s8w3lrz4l": {
 "checked": "2026-12-22",
@@ -10055,7 +9869,7 @@
 "title": "Skyland 2027 – Bengaluru’s Biggest Open-Air Rooftop New Year",
 "url": "https://highape.com/bangalore/events/skyland-2027-bengaluru-s-biggest-open-air-rooftop-new-year-4s8w3lrz4l",
 "venue": "TYD",
-"views": 828
+"views": 979
 },
 "skyline-2-0-rooftop-escape-jbuoatolm1": {
 "checked": "2026-12-24",
@@ -10091,7 +9905,7 @@
 "title": "Skyline 2.0 – Rooftop Escape | NYE 2027",
 "url": "https://highape.com/bangalore/events/skyline-2-0-rooftop-escape-jbuoatolm1",
 "venue": "SkyLine Rooftop Bar & Kitchen 2.0",
-"views": 28
+"views": 32
 },
 "social-saniwar-x05vh0qpdt": {
 "checked": "2026-12-22",
@@ -10123,7 +9937,7 @@
 "title": "Social Saniwar",
 "url": "https://highape.com/bangalore/events/social-saniwar-x05vh0qpdt",
 "venue": "Reboot The Pub",
-"views": 250
+"views": 252
 },
 "social-saturday-at-hod-club-koramangala-em8db9tpgg": {
 "checked": "2026-12-22",
@@ -10179,7 +9993,44 @@
 "title": "Social Saturday at HOD Club | Koramangala",
 "url": "https://highape.com/bangalore/events/social-saturday-at-hod-club-koramangala-em8db9tpgg",
 "venue": "HOD - House Of Dopamine Brewery LLP",
-"views": 274
+"views": 293
+},
+"soul-of-music-live-band-in-seben-pan-asian-kitchen-3qra1qof7g": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.925165",
+"lng": "77.550838",
+"locality": "Banashankari",
+"min_price": 200,
+"price": "₹200",
+"slots": [
+[
+"2026-12-31T19:30",
+"2026-12-31T23:55"
+]
+],
+"start": "2026-12-31T19:30:00+05:30",
+"tags": [
+" Parking Available",
+"Banashankari",
+"bangalore",
+"Berg Collective Coffee",
+"Bollywood Night",
+"commercial",
+"dance floor",
+"dj night",
+"Food & Drinks",
+"Kalaahamsa",
+"New Years Eve 2027",
+"Seben restaurant",
+"stags allowed",
+"ticketed"
+],
+"times": 1,
+"title": "Soul Of Music – New Year’s Eve 2027 at SEBEN",
+"url": "https://highape.com/bangalore/events/soul-of-music-live-band-in-seben-pan-asian-kitchen-3qra1qof7g",
+"venue": "Berg Collective Coffee",
+"views": 5
 },
 "srk-christmas-tribute-ft-dj-prithvi-at-don-t-tell-mama-sh6gb75t7i": {
 "checked": "2026-12-23",
@@ -10211,7 +10062,7 @@
 "title": "SRK Christmas Tribute ft. DJ Prithvi at Don't Tell Mama",
 "url": "https://highape.com/bangalore/events/srk-christmas-tribute-ft-dj-prithvi-at-don-t-tell-mama-sh6gb75t7i",
 "venue": "Don't Tell Mama",
-"views": 778
+"views": 1356
 },
 "sugar-factory-reloaded-nye-2027-koramangala-otrzxe28uh": {
 "checked": "2026-12-23",
@@ -10250,7 +10101,7 @@
 "title": "Sugar Factory Reloaded NYE 2027 – Koramangala",
 "url": "https://highape.com/bangalore/events/sugar-factory-reloaded-nye-2027-koramangala-otrzxe28uh",
 "venue": "Sugar Factory Reloaded",
-"views": 81
+"views": 128
 },
 "sunburn-union-nye-2027-the-final-countdown-gjrl325ic0": {
 "checked": "2026-12-22",
@@ -10287,7 +10138,7 @@
 "title": " Sunburn Union NYE 2027 – The Final Countdown",
 "url": "https://highape.com/bangalore/events/sunburn-union-nye-2027-the-final-countdown-gjrl325ic0",
 "venue": "Sunburn Union",
-"views": 234
+"views": 304
 },
 "sunday-botc-game-evening-g8lbakazya": {
 "checked": "2026-12-22",
@@ -10354,7 +10205,7 @@
 "title": "Sunday BOTC Game Evening",
 "url": "https://highape.com/bangalore/events/sunday-botc-game-evening-g8lbakazya",
 "venue": "Odyssey Vibes",
-"views": 4
+"views": 6
 },
 "sunday-night-at-hydra-club-kitchen-9ek356hps3": {
 "checked": "2026-12-22",
@@ -10423,7 +10274,39 @@
 "title": "Sunday Night at Hydra Club & Kitchen",
 "url": "https://highape.com/bangalore/events/sunday-night-at-hydra-club-kitchen-9ek356hps3",
 "venue": "Hydra Club & Kitchen",
-"views": 13
+"views": 14
+},
+"sunday-south-meets-bolly-ft-dj-agasya-at-lucky-bastard-ciuf76bkx3": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "12.861546",
+"lng": "77.777535",
+"locality": "Sarjapura",
+"min_price": null,
+"price": "Free",
+"slots": [
+[
+"2026-12-27T20:00",
+"2026-12-28T01:00"
+]
+],
+"start": "2026-12-27T20:00:00+05:30",
+"tags": [
+"bangalore",
+"Bollywood Night",
+"DJ Agasya",
+"Guestlist",
+"live performance",
+"Lucky Bastard",
+"Lucky Bastard Brewhouse and Kitchen",
+"Regional Music",
+"Sarjapura"
+],
+"times": 1,
+"title": "Sunday South Meets Bolly ft DJ Agasya at Lucky Bastard",
+"url": "https://highape.com/bangalore/events/sunday-south-meets-bolly-ft-dj-agasya-at-lucky-bastard-ciuf76bkx3",
+"venue": "Lucky Bastard Brewhouse and Kitchen",
+"views": 2
 },
 "suvi-retreat-new-year-eve-celebration-2027-nuwty8dfqw": {
 "checked": "2026-12-22",
@@ -10464,7 +10347,7 @@
 "title": "Suvi Retreat – New Year Eve Celebration 2027",
 "url": "https://highape.com/bangalore/events/suvi-retreat-new-year-eve-celebration-2027-nuwty8dfqw",
 "venue": "Suvi Retreat",
-"views": 95
+"views": 108
 },
 "swagath-sunday-c8dwutwo3t": {
 "checked": "2026-12-22",
@@ -10495,7 +10378,7 @@
 "title": "Smash Sunday",
 "url": "https://highape.com/bangalore/events/swagath-sunday-c8dwutwo3t",
 "venue": "Reboot The Pub",
-"views": 52
+"views": 53
 },
 "swalpa-quiz-maadi-episode-2-at-sly-fgcnse20fd": {
 "checked": "2026-12-24",
@@ -10589,7 +10472,7 @@
 "title": "TAJ Odyssey 2027 - Bangalore's Biggest New Year Celebration",
 "url": "https://highape.com/bangalore/events/taj-odyssey-2027-bangalore-s-biggest-new-year-celebration-rwk6h2s1ru",
 "venue": "Taj Bangalore",
-"views": 5869
+"views": 6359
 },
 "tamil-jamming-one-night-one-tribute-qx4dvnogv4": {
 "checked": "2026-12-22",
@@ -10620,7 +10503,7 @@
 "title": "Tamil Jamming – One Night, One Tribute",
 "url": "https://highape.com/bangalore/events/tamil-jamming-one-night-one-tribute-qx4dvnogv4",
 "venue": "BudBee Restobar 104",
-"views": 905
+"views": 917
 },
 "tamil-tashan-night-6d8kuowyd7": {
 "checked": "2026-12-22",
@@ -10654,7 +10537,7 @@
 "title": "Tamil Tashan Night",
 "url": "https://highape.com/bangalore/events/tamil-tashan-night-6d8kuowyd7",
 "venue": "BudBee Restobar 104",
-"views": 100
+"views": 101
 },
 "tashan-thursday-hpaelsxp17": {
 "checked": "2026-12-22",
@@ -10701,7 +10584,7 @@
 "title": "Tashan Thursday",
 "url": "https://highape.com/bangalore/events/tashan-thursday-hpaelsxp17",
 "venue": "Badmaash Koramangala",
-"views": 475
+"views": 476
 },
 "tease-tuesday-i-ladies-night-8i2sk6rr43": {
 "checked": "2026-12-22",
@@ -10743,7 +10626,7 @@
 "title": "Tease Tuesday I Ladies Night",
 "url": "https://highape.com/bangalore/events/tease-tuesday-i-ladies-night-8i2sk6rr43",
 "venue": "Happy Brew - Bar & Kitchen",
-"views": 55
+"views": 57
 },
 "telugu-tashan-night-mykeecc3ob": {
 "checked": "2026-12-22",
@@ -10777,7 +10660,7 @@
 "title": "Telugu Tashan Night",
 "url": "https://highape.com/bangalore/events/telugu-tashan-night-mykeecc3ob",
 "venue": "BudBee Restobar 104",
-"views": 26
+"views": 29
 },
 "tempo-tuesday-at-hod-club-koramangala-wl1wp1hnqc": {
 "checked": "2026-12-22",
@@ -10823,7 +10706,7 @@
 "title": "Tempo Tuesday at HOD Club | Koramangala",
 "url": "https://highape.com/bangalore/events/tempo-tuesday-at-hod-club-koramangala-wl1wp1hnqc",
 "venue": "HOD - House Of Dopamine Brewery LLP",
-"views": 29
+"views": 30
 },
 "the-art-of-setting-boundaries-by-deepa-makhija-rao34raxk9": {
 "checked": "2026-12-22",
@@ -10867,13 +10750,13 @@
 "views": 12
 },
 "the-big-bash-2027-new-year-s-eve-celebrations-at-eagleton-the-golf-resort-01bohtkxuh": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
 "days": 1,
 "lat": "12.797024",
 "lng": "77.413771",
 "locality": "Bidadi",
-"min_price": 7079,
-"price": "₹7079",
+"min_price": 2359,
+"price": "₹2359",
 "slots": [
 [
 "2026-12-31T20:00",
@@ -10903,7 +10786,7 @@
 "title": "The Big Bash 2027 – NYE at Eagleton Golf Resort",
 "url": "https://highape.com/bangalore/events/the-big-bash-2027-new-year-s-eve-celebrations-at-eagleton-the-golf-resort-01bohtkxuh",
 "venue": "Eagleton The Golf Resort",
-"views": 126
+"views": 149
 },
 "the-big-countdown-nye-2027-03kxcdmqtf": {
 "checked": "2026-12-24",
@@ -10944,7 +10827,7 @@
 "title": "The Big Countdown NYE 2027 – The Leela Bhartiya City",
 "url": "https://highape.com/bangalore/events/the-big-countdown-nye-2027-03kxcdmqtf",
 "venue": "The Leela Bhartiya City",
-"views": 68
+"views": 96
 },
 "the-carnival-saturday-night-vapour-indiranagar-8ygq3spgua": {
 "checked": "2026-12-22",
@@ -10997,7 +10880,7 @@
 "title": "The Carnival Saturday Night Vapour Indiranagar ",
 "url": "https://highape.com/bangalore/events/the-carnival-saturday-night-vapour-indiranagar-8ygq3spgua",
 "venue": "VapourPub and Brewery",
-"views": 1985
+"views": 2039
 },
 "the-centric-countdown-1whazzlbwy": {
 "checked": "2026-12-22",
@@ -11037,44 +10920,11 @@
 "title": "The Centric Countdown – NYE 2027",
 "url": "https://highape.com/bangalore/events/the-centric-countdown-1whazzlbwy",
 "venue": "Hyatt Centric Hebbal Bengaluru",
-"views": 124
-},
-"the-christmas-royale-a-grand-christmas-celebration-5z8qh4pxae": {
-"checked": "2026-12-24",
-"days": 1,
-"lat": "12.950452",
-"lng": "77.699834",
-"locality": "Marathahalli",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T00:40"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"bangalore",
-"Bolly-Tech",
-"Bollywood Night",
-"christmas",
-"Disco",
-"DJ Kismat",
-"dj night",
-"Guestlist",
-"marathahalli",
-"Reboot The Pub"
-],
-"times": 1,
-"title": "The Christmas Royale – A Grand Christmas Celebration",
-"url": "https://highape.com/bangalore/events/the-christmas-royale-a-grand-christmas-celebration-5z8qh4pxae",
-"venue": "Reboot The Pub",
-"views": 6
+"views": 170
 },
 "the-christmas-weekender-i1yg1bc9d9": {
 "checked": "2026-12-22",
-"days": 3,
+"days": 2,
 "lat": "13.097505",
 "lng": "77.583882",
 "locality": "Yelahanka New Town",
@@ -11094,7 +10944,7 @@
 "2026-12-28T01:00"
 ]
 ],
-"start": "2026-12-25T20:00:00+05:30",
+"start": "2026-12-26T20:00:00+05:30",
 "tags": [
 "bangalore",
 "christmas",
@@ -11109,7 +10959,7 @@
 "title": "The Christmas Weekender",
 "url": "https://highape.com/bangalore/events/the-christmas-weekender-i1yg1bc9d9",
 "venue": "Squad Sports Bar",
-"views": 811
+"views": 1009
 },
 "the-final-countdown-2027-indiranagar-s-biggest-nye-party-4i0nojjql2": {
 "checked": "2026-12-22",
@@ -11141,48 +10991,7 @@
 "title": "The Final Countdown 2027 – Indiranagar’s Biggest NYE Party",
 "url": "https://highape.com/bangalore/events/the-final-countdown-2027-indiranagar-s-biggest-nye-party-4i0nojjql2",
 "venue": "Pulse",
-"views": 103
-},
-"the-final-countdown-the-fixx-g3rxrjl1qu": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.932189",
-"lng": "77.631726",
-"locality": "Koramangala",
-"min_price": null,
-"price": "₹0",
-"slots": [
-[
-"2026-12-31T19:00",
-"2027-01-01T01:00"
-]
-],
-"start": "2026-12-31T19:00:00+05:30",
-"tags": [
-" Parking Available",
-"bangalore",
-"Bollywood Night",
-"commercial",
-"dance floor",
-"DJ Nick8",
-"dj night",
-"dj santa",
-"dj sid",
-"Koramangala",
-"New Years Eve 2027",
-"Open Air Venue",
-"punjabi night",
-"stags allowed",
-"The Fixx",
-"The Fixx Bar",
-"ticketed",
-"Unlimited Food & Drinks"
-],
-"times": 1,
-"title": "The Final Countdown Eve 2027 – The Fixx Bar",
-"url": "https://highape.com/bangalore/events/the-final-countdown-the-fixx-g3rxrjl1qu",
-"venue": "The Fixx",
-"views": 760
+"views": 131
 },
 "the-final-drop-new-year-s-eve-2027-dunwkxisou": {
 "checked": "2026-12-22",
@@ -11220,7 +11029,7 @@
 "title": "The Final Drop – New Year’s Eve 2027",
 "url": "https://highape.com/bangalore/events/the-final-drop-new-year-s-eve-2027-dunwkxisou",
 "venue": "Yeda Republic Bengaluru",
-"views": 38
+"views": 42
 },
 "the-founders-circle-18ielqa3a2": {
 "checked": "2026-12-22",
@@ -11285,7 +11094,7 @@
 "title": "The Gatsby Gala 2027 – Biggest Open Air NYE Party",
 "url": "https://highape.com/bangalore/events/the-gatsby-gala-2027-biggest-open-air-nye-party-6e8t984m20",
 "venue": "Gatsby Cocktails & Cuisines",
-"views": 456
+"views": 585
 },
 "the-grand-new-year-eve-bash-2027-zklbjss2iz": {
 "checked": "2026-12-25",
@@ -11320,7 +11129,7 @@
 "title": "The Grand New Year Eve Bash 2027",
 "url": "https://highape.com/bangalore/events/the-grand-new-year-eve-bash-2027-zklbjss2iz",
 "venue": "Masterpiece Buffet Bangalore",
-"views": 25
+"views": 39
 },
 "the-grand-soiree-q5mq9p24yr": {
 "checked": "2026-12-22",
@@ -11356,7 +11165,7 @@
 "title": "The Grand Soiree",
 "url": "https://highape.com/bangalore/events/the-grand-soiree-q5mq9p24yr",
 "venue": "Era by Masterpiece",
-"views": 52
+"views": 66
 },
 "the-language-between-us-by-ahilya-patil-oyac7t9r2h": {
 "checked": "2026-12-22",
@@ -11468,7 +11277,7 @@
 "title": "The Midnight Gala 2027 – NYE at Bombay Talkies",
 "url": "https://highape.com/bangalore/events/the-midnight-gala-2027-nye-at-bombay-talkies-60dhdy9nql",
 "venue": "Bombay Talkies / Dishkeyaun",
-"views": 4
+"views": 9
 },
 "the-nye-jashn-2027-at-badmaash-koramangala-gfrgxha6o3": {
 "checked": "2026-12-22",
@@ -11506,46 +11315,7 @@
 "title": "The NYE Jashn 2027 at Badmaash, Koramangala",
 "url": "https://highape.com/bangalore/events/the-nye-jashn-2027-at-badmaash-koramangala-gfrgxha6o3",
 "venue": "Badmaash Koramangala",
-"views": 85
-},
-"the-red-and-white-affair-kvc3mgndue": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.973276",
-"lng": "77.607317",
-"locality": "Ashok Nagar",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T18:00",
-"2026-12-26T00:45"
-]
-],
-"start": "2026-12-25T18:00:00+05:30",
-"tags": [
-"Ashok Nagar",
-"bangalore",
-"Bollywood Night",
-"christmas",
-"commercial",
-"dj arik",
-"DJ Budh",
-"dj night",
-"DJ Niks",
-"dj toph",
-"DJ Zigme",
-"Food & Drinks",
-"Guestlist",
-"Just BLR",
-"JUSTBLR",
-"KJ Sandy"
-],
-"times": 1,
-"title": "The Red and White Affair",
-"url": "https://highape.com/bangalore/events/the-red-and-white-affair-kvc3mgndue",
-"venue": "Just BLR",
-"views": 12
+"views": 102
 },
 "the-red-velvet-gala-nye-2027-s14xjjdiff": {
 "checked": "2026-12-22",
@@ -11577,7 +11347,7 @@
 "title": "The Red Velvet Gala – NYE 2027",
 "url": "https://highape.com/bangalore/events/the-red-velvet-gala-nye-2027-s14xjjdiff",
 "venue": "Nativity - Bar and Native Plates",
-"views": 56
+"views": 60
 },
 "the-royal-gala-nye-2027-pzsjaw5xed": {
 "checked": "2026-12-22",
@@ -11613,7 +11383,7 @@
 "title": "The Royal Gala NYE 2027",
 "url": "https://highape.com/bangalore/events/the-royal-gala-nye-2027-pzsjaw5xed",
 "venue": "Tales of Flamingo (TOF)",
-"views": 22
+"views": 34
 },
 "thumka-theory-ft-soni-c-cubora-koramangala-29-dec-c6dhoebcef": {
 "checked": "2026-12-22",
@@ -11642,7 +11412,7 @@
 "title": "Thumka Theory Ft Soni-C",
 "url": "https://highape.com/bangalore/events/thumka-theory-ft-soni-c-cubora-koramangala-29-dec-c6dhoebcef",
 "venue": "Cubora - A luxury nightclub experience",
-"views": 6
+"views": 7
 },
 "thursday-theory-at-hod-club-koramangala-006zccbiw4": {
 "checked": "2026-12-22",
@@ -11689,7 +11459,7 @@
 "title": "Thursday Theory at HOD Club | Koramangala",
 "url": "https://highape.com/bangalore/events/thursday-theory-at-hod-club-koramangala-006zccbiw4",
 "venue": "HOD - House Of Dopamine Brewery LLP",
-"views": 46
+"views": 49
 },
 "tipsy-tuesday-wvpfqz9bxr": {
 "checked": "2026-12-22",
@@ -11723,7 +11493,7 @@
 "title": "Tipsy Tuesday",
 "url": "https://highape.com/bangalore/events/tipsy-tuesday-wvpfqz9bxr",
 "venue": "HYP3 - Nightclub",
-"views": 106
+"views": 107
 },
 "tollywood-takiles-8f4azvdqc5": {
 "checked": "2026-12-22",
@@ -11834,67 +11604,6 @@
 "url": "https://highape.com/bangalore/events/tuesday-trendz-u2k1tmqsqj",
 "venue": "BLURRED",
 "views": 483
-},
-"twin-christmas-party-32pwk6q0dm": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.961342",
-"lng": "77.732524",
-"locality": "Brookefield",
-"min_price": 600,
-"price": "₹600",
-"slots": [
-[
-"2026-12-25T19:00",
-"2026-12-25T23:00"
-]
-],
-"start": "2026-12-25T19:00:00+05:30",
-"tags": [
-"bangalore",
-"brookefield",
-"christmas",
-"dj night",
-"Lets Getaway",
-"ticketed",
-"URU - Whitefield"
-],
-"times": 1,
-"title": "Twin Christmas Party",
-"url": "https://highape.com/bangalore/events/twin-christmas-party-32pwk6q0dm",
-"venue": "URU - Whitefield",
-"views": 18
-},
-"twin-christmas-party-9uf35wwzix": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.905783",
-"lng": "77.601162",
-"locality": "J. P. Nagar",
-"min_price": 600,
-"price": "₹600",
-"slots": [
-[
-"2026-12-25T19:00",
-"2026-12-25T23:00"
-]
-],
-"start": "2026-12-25T19:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"christmas",
-"dj night",
-"J P Nagar",
-"Lets Getaway",
-"ticketed",
-"URU- JP Nagar"
-],
-"times": 1,
-"title": "Twin Christmas Party",
-"url": "https://highape.com/bangalore/events/twin-christmas-party-9uf35wwzix",
-"venue": "URU - JP Nagar",
-"views": 46
 },
 "understanding-your-inner-world-jytmwywpyf": {
 "checked": "2026-12-22",
@@ -12014,7 +11723,7 @@
 "title": "Unmask The Night New Year 2027 Fairfield By Marriott",
 "url": "https://highape.com/bangalore/events/unmask-the-night-new-year-2027-fairfield-by-marriott-d3byivyj3b",
 "venue": "Fairfield by Marriott Bengaluru Rajajinagar",
-"views": 2049
+"views": 2225
 },
 "unwind-2027-new-year-s-eve-celebration-om8973vlg5": {
 "checked": "2026-12-24",
@@ -12052,7 +11761,7 @@
 "title": "Unwind 2027 – New Year's Eve Celebration",
 "url": "https://highape.com/bangalore/events/unwind-2027-new-year-s-eve-celebration-om8973vlg5",
 "venue": "The Silk Route",
-"views": 22
+"views": 40
 },
 "unwind-into-2027-nye-at-kay-koy-dgeqw6gqhu": {
 "checked": "2026-12-22",
@@ -12094,7 +11803,7 @@
 "title": "Unwind Into 2027 – NYE at Kay Koy",
 "url": "https://highape.com/bangalore/events/unwind-into-2027-nye-at-kay-koy-dgeqw6gqhu",
 "venue": "KayKoy Bangalore",
-"views": 84
+"views": 92
 },
 "urbn-saturday-pixll6nwnb": {
 "checked": "2026-12-23",
@@ -12159,7 +11868,7 @@
 "title": "Uttari Betta Sunrise Trek With Water Activities by e2e",
 "url": "https://highape.com/bangalore/events/uttari-betta-sunrise-trek-with-water-activities-toqpp0veh3",
 "venue": "Uttari Betta",
-"views": 46
+"views": 49
 },
 "vegas-royale-2027-the-royal-night-experience-p0a29o6lbk": {
 "checked": "2026-12-22",
@@ -12192,7 +11901,7 @@
 "title": "Vegas Royale 2027 – The Royal Night Experience",
 "url": "https://highape.com/bangalore/events/vegas-royale-2027-the-royal-night-experience-p0a29o6lbk",
 "venue": "Mirror Pub",
-"views": 147
+"views": 155
 },
 "venetian-gala-night-new-year-celebration-at-alto-vino-uex6flt1ob": {
 "checked": "2026-12-23",
@@ -12229,7 +11938,7 @@
 "title": "Venetian Gala Night – New Year Celebration at Alto Vino",
 "url": "https://highape.com/bangalore/events/venetian-gala-night-new-year-celebration-at-alto-vino-uex6flt1ob",
 "venue": "Bengaluru Marriott Hotel Whitefield",
-"views": 40
+"views": 54
 },
 "vlr-network-national-conclave-expo-2027-lnis6z6gtu": {
 "checked": "2026-12-22",
@@ -12311,7 +12020,7 @@
 "title": "Wednesday Unwind at HOD Club | Koramangala",
 "url": "https://highape.com/bangalore/events/wednesday-unwind-at-hod-club-koramangala-hrueabxzeo",
 "venue": "HOD - House Of Dopamine Brewery LLP",
-"views": 66
+"views": 67
 },
 "welcome-2027-new-year-eve-terrea-by-wonderla-bengaluru-hwmgf3uz52": {
 "checked": "2026-12-22",
@@ -12351,7 +12060,7 @@
 "title": "Welcome 2027 – NYE Gala at Terrea by Wonderla",
 "url": "https://highape.com/bangalore/events/welcome-2027-new-year-eve-terrea-by-wonderla-bengaluru-hwmgf3uz52",
 "venue": "Wonderla Bangalore",
-"views": 241
+"views": 278
 },
 "whimsy-felt-wallet-art-workshop-hz165f1f0c": {
 "checked": "2026-12-22",
@@ -12383,7 +12092,7 @@
 "title": "Whimsy Felt Wallet - Art Workshop",
 "url": "https://highape.com/bangalore/events/whimsy-felt-wallet-art-workshop-hz165f1f0c",
 "venue": "Pinball",
-"views": 269
+"views": 317
 },
 "winter-glow-project-2027-90-day-group-health-fitness-tra-3w7kk2srtg": {
 "checked": "2026-12-22",
@@ -12413,7 +12122,39 @@
 "title": "Winter Glow Project 2027 – 90-Day Group Health & Fitness ",
 "url": "https://highape.com/bangalore/events/winter-glow-project-2027-90-day-group-health-fitness-tra-3w7kk2srtg",
 "venue": "Dimple Arcade",
-"views": 31
+"views": 32
+},
+"winter-spiti-valley-expedition-b34wv4wuqu": {
+"checked": "2026-12-26",
+"days": 1,
+"lat": "31.104829",
+"lng": "77.173390",
+"locality": "Spiti Valley",
+"min_price": 24999,
+"price": "₹24999",
+"slots": [
+[
+"2026-12-25T19:00",
+"2027-01-02T09:00"
+]
+],
+"start": "2026-12-25T19:00:00+05:30",
+"tags": [
+"bangalore",
+"Food & Drinks",
+"New Years Eve 2027",
+"Spiti Valley",
+"The Villa Circle",
+"ticketed",
+"Tour",
+"Travel",
+"Weekend Getaway"
+],
+"times": 1,
+"title": "Winter Spiti Valley Expedition 2026–27 – 7 Nights & 8 Days",
+"url": "https://highape.com/bangalore/events/winter-spiti-valley-expedition-b34wv4wuqu",
+"venue": "Spiti Valley",
+"views": 10
 },
 "women-unplugged-chntevh7sr": {
 "checked": "2026-12-22",
@@ -12442,7 +12183,7 @@
 "title": "Women Unplugged",
 "url": "https://highape.com/bangalore/events/women-unplugged-chntevh7sr",
 "venue": "Odyssey Vibes",
-"views": 20
+"views": 22
 },
 "wonderland-nye-2027-bengaluru-s-biggest-open-air-new-year-obs4fi4ect": {
 "checked": "2026-12-22",
@@ -12484,7 +12225,7 @@
 "title": "Wonderland NYE 2027 – Bengaluru’s Biggest Open-Air New Year ",
 "url": "https://highape.com/bangalore/events/wonderland-nye-2027-bengaluru-s-biggest-open-air-new-year-obs4fi4ect",
 "venue": "Nirantara Resort & Spa",
-"views": 4475
+"views": 5129
 },
 "wow-wednesday-6lnsgj1mk0": {
 "checked": "2026-12-22",
@@ -12519,78 +12260,6 @@
 "url": "https://highape.com/bangalore/events/wow-wednesday-6lnsgj1mk0",
 "venue": "Queen - The Club",
 "views": 56
-},
-"xmas-unwrapped-christmas-bash-ipl76u4h9b": {
-"checked": "2026-12-22",
-"days": 1,
-"lat": "12.970303",
-"lng": "77.610947",
-"locality": "Brigade Road",
-"min_price": null,
-"price": "₹0",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-"bangalore",
-"Bollywood Night",
-"Brigade Road",
-"christmas",
-"commercial",
-"dj esha",
-"dj night",
-"Nolimmits Lounge & Club",
-"NoLimmits Lounge and Club",
-"ticketed"
-],
-"times": 1,
-"title": "Xmas Unwrapped – Christmas Bash",
-"url": "https://highape.com/bangalore/events/xmas-unwrapped-christmas-bash-ipl76u4h9b",
-"venue": "NoLimmits Lounge and Club",
-"views": 52
-},
-"xmas-unwrapped-christmas-edition-z47jbgpuyu": {
-"checked": "2026-12-23",
-"days": 1,
-"lat": "12.934342",
-"lng": "77.615545",
-"locality": "Koramangala",
-"min_price": null,
-"price": "Free",
-"slots": [
-[
-"2026-12-25T20:00",
-"2026-12-26T01:00"
-]
-],
-"start": "2026-12-25T20:00:00+05:30",
-"tags": [
-" Parking Available",
-"bangalore",
-"Bollywood Night",
-"christmas",
-"commercial",
-"dance floor",
-"dj night",
-"Guestlist",
-"Koramangala",
-"KYZER",
-"Less Than 3500 for two",
-"stags allowed",
-"Sukant",
-"Unlimited Food & Drinks",
-"yeda republic",
-"Yeda Republic Bengaluru"
-],
-"times": 1,
-"title": "Xmas Unwrapped – Christmas Edition",
-"url": "https://highape.com/bangalore/events/xmas-unwrapped-christmas-edition-z47jbgpuyu",
-"venue": "Yeda Republic Bengaluru",
-"views": 25
 },
 "zero-fantasia-dapfy4wqu8": {
 "checked": "2026-12-23",
@@ -12630,7 +12299,7 @@
 "title": "Zero Fantasia",
 "url": "https://highape.com/bangalore/events/zero-fantasia-dapfy4wqu8",
 "venue": "Zero Degree On The Hill Brewery And Kitchen",
-"views": 89
+"views": 106
 },
 "zero-hour-nye-season-2-5mop7yqwny": {
 "checked": "2026-12-22",
@@ -12662,7 +12331,7 @@
 "title": "Zero Hour Seaon 2",
 "url": "https://highape.com/bangalore/events/zero-hour-nye-season-2-5mop7yqwny",
 "venue": "UrbanHop Mobility Parking",
-"views": 539
+"views": 589
 },
 "zevent-x-fat-owl-nye-2027-2pmky4qlx5": {
 "checked": "2026-12-25",
@@ -12698,7 +12367,7 @@
 "title": "ZEVENT x FAT OWL – NYE 2027",
 "url": "https://highape.com/bangalore/events/zevent-x-fat-owl-nye-2027-2pmky4qlx5",
 "venue": "Fat Owl - Gastropub",
-"views": 2
+"views": 12
 }
 }
 }
